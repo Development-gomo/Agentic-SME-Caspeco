@@ -1,0 +1,660 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "generated_at": "2026-12-07T12:00:00Z",
+    "sources": [
+      "https://www.caspeco.com/support",
+      "https://www.caspeco.com/en/support",
+      "https://www.caspeco.com/no/support",
+      "https://www.caspeco.com/fr/assistance",
+      "https://www.caspeco.com/frbg/support",
+      "https://www.caspeco.com/nl/support",
+      "https://www.caspeco.com/hjalpcenter",
+      "https://www.caspeco.com/en/help-center",
+      "https://www.caspeco.com/no/hjalpcenter",
+      "https://www.caspeco.com/gdpr",
+      "https://www.caspeco.com/en/gdpr",
+      "https://www.caspeco.com/no/gdpr",
+      "https://www.caspeco.com/fr/gdpr",
+      "https://www.caspeco.com/frbg/gdpr",
+      "https://www.caspeco.com/nl/gdpr",
+      "https://www.caspeco.com/en/document",
+      "https://www.caspeco.com/no/dokument",
+      "https://developers.caspeco.se",
+      "https://developers.caspeco.se/auth",
+      "https://developers.caspeco.se/integrations",
+      "https://www.caspeco.com/sitemap.xml"
+    ]
+  },
+  "items": [
+    {
+      "id": "support-customer-support",
+      "order": 1,
+      "kind": "support",
+      "audience": "customer",
+      "locales": {
+        "sv": {
+          "name": "Caspeco support",
+          "description": "Kontakta Caspecos support via e-post eller telefon (vardagar, med jourtelefon för akuta driftproblem utanför kontorstid), se systemstatus, ladda hem mjukvara som Business Control och läs kravspecifikationer för systemen.",
+          "url": "https://www.caspeco.com/support"
+        },
+        "en": {
+          "name": "Caspeco support",
+          "description": "Contact Caspeco support by email or phone (weekdays, with an emergency phone for acute operational problems outside office hours), check system status, download software such as Business Control and read the system requirement specifications.",
+          "url": "https://www.caspeco.com/en/support"
+        },
+        "no": {
+          "name": "Caspeco support",
+          "description": "Kontakt Caspeco support på e-post eller telefon (hverdager, med nødtelefon for akutte driftsproblemer utenom kontortid), se systemstatus, last ned programvare som Business Control og les kravspesifikasjoner for systemene.",
+          "url": "https://www.caspeco.com/no/support"
+        },
+        "fr": {
+          "name": "Assistance Caspeco",
+          "description": "Contactez l'assistance Caspeco par e-mail ou par téléphone (heures ouvrables, avec un téléphone d'urgence pour les problèmes opérationnels urgents en dehors des heures d'ouverture), consultez l'état du système, téléchargez des logiciels comme Business Control et consultez les spécifications système requises.",
+          "url": "https://www.caspeco.com/fr/assistance"
+        },
+        "frbg": {
+          "name": "Assistance Caspeco",
+          "description": "Contactez l'assistance Caspeco par e-mail ou par téléphone (jours ouvrables, avec un service d'urgence pour les pannes techniques urgentes en dehors des heures d'ouverture), consultez l'état du système, téléchargez Business Control et consultez la configuration requise.",
+          "url": "https://www.caspeco.com/frbg/support"
+        },
+        "nl": {
+          "name": "Caspeco support",
+          "description": "Neem contact op met Caspeco support via e-mail of telefoon (werkdagen, met een storingsdienst voor urgente technische storingen buiten kantooruren), bekijk de systeemstatus, download software zoals Business Control en raadpleeg de systeemvereisten.",
+          "url": "https://www.caspeco.com/nl/support"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/support",
+        "https://www.caspeco.com/en/support",
+        "https://www.caspeco.com/no/support",
+        "https://www.caspeco.com/fr/assistance",
+        "https://www.caspeco.com/frbg/support",
+        "https://www.caspeco.com/nl/support"
+      ]
+    },
+    {
+      "id": "support-help-center",
+      "order": 2,
+      "kind": "help-center",
+      "audience": "customer",
+      "locales": {
+        "sv": {
+          "name": "Hjälpcenter",
+          "description": "Caspecos vanligaste frågor med svar, bland annat om kassa, personal, bokning, analys, integrationer, hårdvara och priser.",
+          "url": "https://www.caspeco.com/hjalpcenter"
+        },
+        "en": {
+          "name": "Help Center",
+          "description": "The most common questions Caspeco gets, with answers, covering POS, staff, booking, analytics, integrations, hardware and pricing.",
+          "url": "https://www.caspeco.com/en/help-center"
+        },
+        "no": {
+          "name": "Hjelpesenter",
+          "description": "Caspecos vanligste spørsmål med svar, blant annet om kasse, personale, booking, analyse, integrasjoner, maskinvare og priser.",
+          "url": "https://www.caspeco.com/no/hjalpcenter"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/hjalpcenter",
+        "https://www.caspeco.com/en/help-center",
+        "https://www.caspeco.com/no/hjalpcenter"
+      ]
+    },
+    {
+      "id": "support-terms-gdpr",
+      "order": 3,
+      "kind": "documents",
+      "audience": "customer",
+      "locales": {
+        "sv": {
+          "name": "Villkor och GDPR",
+          "description": "Information om hur Caspeco arbetar med GDPR och villkor, med dokument att ladda ner: allmänna villkor, personuppgiftsbiträdesavtal, lista över underbiträden, hårdvaruvillkor och GDPR-lathund. Innehåller även sekretesspolicy för personalappen. Frågor om personuppgifter: dpo@caspeco.se.",
+          "url": "https://www.caspeco.com/gdpr"
+        },
+        "en": {
+          "name": "Terms & Conditions and GDPR",
+          "description": "Terms and conditions and GDPR documents to download (data protection guide for restaurateurs, GDPR information about Caspeco's services), plus the privacy policy for the staff app. Data protection enquiries: dpo@caspeco.se. The document titles on this page are partly in Swedish.",
+          "url": "https://www.caspeco.com/en/gdpr"
+        },
+        "no": {
+          "name": "Vilkår og GDPR",
+          "description": "Informasjon om hvordan Caspeco jobber med GDPR, med dokumenter å laste ned: generelle vilkår, databehandleravtale, liste over underdatabehandlere, leveringsvilkår for maskinvare og GDPR-veiledning. Inneholder også personvernerklæring for personalappen. Spørsmål om personopplysninger: dpo@caspeco.se.",
+          "url": "https://www.caspeco.com/no/gdpr"
+        },
+        "fr": {
+          "name": "Conditions générales et GDPR",
+          "description": "Informations sur la manière dont Caspeco applique le GDPR, avec des documents à télécharger : guide pratique GDPR, services Caspeco, conditions générales, accord de traitement des données, liste des sous-traitants et conditions de livraison du matériel, ainsi que la politique de confidentialité de l'application du personnel. Contact données personnelles : dpo@caspeco.se.",
+          "url": "https://www.caspeco.com/fr/gdpr"
+        },
+        "frbg": {
+          "name": "Terms & Conditions",
+          "description": "Documents sur les conditions et le GDPR à télécharger (guide GDPR pour les restaurateurs, services Caspeco) et politique de confidentialité de l'application du personnel. La page porte un titre en anglais. Contact données personnelles : dpo@caspeco.se.",
+          "url": "https://www.caspeco.com/frbg/gdpr"
+        },
+        "nl": {
+          "name": "Terms & Conditions",
+          "description": "Documenten over voorwaarden en GDPR om te downloaden (GDPR-gids voor restauranthouders, Caspeco-diensten) en het privacybeleid van de personeelsapp. De pagina draagt een Engelse titel. Contact voor persoonsgegevens: dpo@caspeco.se.",
+          "url": "https://www.caspeco.com/nl/gdpr"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/gdpr",
+        "https://www.caspeco.com/en/gdpr",
+        "https://www.caspeco.com/no/gdpr",
+        "https://www.caspeco.com/fr/gdpr",
+        "https://www.caspeco.com/frbg/gdpr",
+        "https://www.caspeco.com/nl/gdpr"
+      ]
+    },
+    {
+      "id": "support-documents",
+      "order": 4,
+      "kind": "documents",
+      "audience": "customer",
+      "locales": {
+        "en": {
+          "name": "Document",
+          "description": "Download documentation about Caspeco's services and products: general terms, GDPR documents and system requirement specifications for Business Control, Cloud and POS (PDF files).",
+          "url": "https://www.caspeco.com/en/document"
+        },
+        "no": {
+          "name": "Dokument",
+          "description": "Last ned dokumentasjon om Caspecos tjenester og produkter: alminnelige vilkår, GDPR-dokumenter og kravspesifikasjoner for Business Control, Cloud og kasse (PDF-filer).",
+          "url": "https://www.caspeco.com/no/dokument"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/en/document",
+        "https://www.caspeco.com/no/dokument"
+      ]
+    },
+    {
+      "id": "support-login-cloud",
+      "order": 5,
+      "kind": "login",
+      "audience": "customer",
+      "locales": {
+        "en": {
+          "name": "Caspeco Cloud login",
+          "description": "Login portal for existing Caspeco customers, linked from the 'Log in' menu of the site for POS, Staff management, Booking and Insights. Requires a customer account.",
+          "url": "https://rms.caspeco.se/cloud/auth/login"
+        },
+        "no": {
+          "name": "Innlogging Caspeco Cloud",
+          "description": "Innloggingsportal for eksisterende Caspeco-kunder, lenket fra 'Logg inn'-menyen på nettsiden for POS, Personale, Booking og Innsikt. Krever en kundekonto.",
+          "url": "https://rms.caspeco.se/cloud/auth/login"
+        },
+        "fr": {
+          "name": "Connexion Caspeco Cloud",
+          "description": "Portail de connexion pour les clients existants de Caspeco, accessible depuis le menu de connexion du site pour la caisse, la gestion du personnel, les réservations et les indicateurs. Nécessite un compte client.",
+          "url": "https://rms.caspeco.se/cloud/auth/login"
+        },
+        "frbg": {
+          "name": "Connexion Caspeco Cloud",
+          "description": "Portail de connexion pour les clients existants de Caspeco, accessible depuis le menu de connexion du site pour le système de caisse, la gestion du personnel, les réservations et l'analyse. Nécessite un compte client.",
+          "url": "https://rms.caspeco.se/cloud/auth/login"
+        },
+        "nl": {
+          "name": "Inloggen Caspeco Cloud",
+          "description": "Inlogportaal voor bestaande Caspeco-klanten, bereikbaar via het inlogmenu van de site voor kassa, personeelsbeheer, reservaties en inzichten. Vereist een klantaccount.",
+          "url": "https://rms.caspeco.se/cloud/auth/login"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/en",
+        "https://www.caspeco.com/no",
+        "https://www.caspeco.com/fr",
+        "https://www.caspeco.com/frbg",
+        "https://www.caspeco.com/nl"
+      ]
+    },
+    {
+      "id": "support-login-rms",
+      "order": 6,
+      "kind": "login",
+      "audience": "customer",
+      "locales": {
+        "sv": {
+          "name": "Logga in (rms.caspeco.se)",
+          "description": "Inloggningsportal för befintliga Caspeco-kunder, länkad från 'Logga in'-menyn på den svenska webbplatsen för Personal, Bokning och Kassa (analys länkar till rms.caspeco.se/checkout). Kräver kundkonto.",
+          "url": "https://rms.caspeco.se/cloud"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/"
+      ]
+    },
+    {
+      "id": "support-status-caspeco",
+      "order": 7,
+      "kind": "status",
+      "audience": "customer",
+      "locales": {
+        "sv": {
+          "name": "Caspeco status",
+          "description": "Statuspage för Caspecos system. Här kan du se aktuell status för våra system.",
+          "url": "https://caspeco.statuspage.io"
+        },
+        "en": {
+          "name": "Caspeco status",
+          "description": "Status page for Caspeco's systems. Shows the current status of Caspeco's systems. The English support page says the system status page will launch soon.",
+          "url": "https://caspeco.statuspage.io"
+        },
+        "no": {
+          "name": "Caspeco status",
+          "description": "Statusside for Caspecos systemer. Her kan du se gjeldende status for systemene våre.",
+          "url": "https://caspeco.statuspage.io"
+        },
+        "fr": {
+          "name": "Caspeco status",
+          "description": "Page d'état des systèmes Caspeco. Consultez ici l'état actuel de nos systèmes.",
+          "url": "https://caspeco.statuspage.io"
+        },
+        "frbg": {
+          "name": "Caspeco status",
+          "description": "Page d'état des systèmes Caspeco. Consultez ici l'état actuel de nos systèmes.",
+          "url": "https://caspeco.statuspage.io"
+        },
+        "nl": {
+          "name": "Caspeco status",
+          "description": "Statuspagina van de Caspeco-systemen. Bekijk hier de huidige status van onze systemen.",
+          "url": "https://caspeco.statuspage.io"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/support",
+        "https://www.caspeco.com/en/support",
+        "https://www.caspeco.com/no/support",
+        "https://www.caspeco.com/fr/assistance",
+        "https://www.caspeco.com/frbg/support",
+        "https://www.caspeco.com/nl/support"
+      ]
+    },
+    {
+      "id": "support-status-trivec",
+      "order": 8,
+      "kind": "status",
+      "audience": "customer",
+      "locales": {
+        "sv": {
+          "name": "Trivec status",
+          "description": "Statuspage för Trivecs system. Här kan du se aktuell status för våra system.",
+          "url": "https://status.trivecgroup.com"
+        },
+        "en": {
+          "name": "Trivec status",
+          "description": "Status page for Trivec's systems. Shows the current status of Trivec's systems.",
+          "url": "https://status.trivecgroup.com"
+        },
+        "no": {
+          "name": "Trivec status",
+          "description": "Statusside for Trivecs systemer. Her kan du se gjeldende status for systemene våre.",
+          "url": "https://status.trivecgroup.com"
+        },
+        "fr": {
+          "name": "Trivec status",
+          "description": "Page d'état des systèmes Trivec. Consultez ici l'état actuel de nos systèmes.",
+          "url": "https://status.trivecgroup.com"
+        },
+        "frbg": {
+          "name": "Trivec status",
+          "description": "Page d'état des systèmes Trivec. Consultez ici l'état actuel de nos systèmes.",
+          "url": "https://status.trivecgroup.com"
+        },
+        "nl": {
+          "name": "Trivec status",
+          "description": "Statuspagina van de Trivec-systemen. Bekijk hier de huidige status van onze systemen.",
+          "url": "https://status.trivecgroup.com"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/support",
+        "https://www.caspeco.com/en/support",
+        "https://www.caspeco.com/no/support",
+        "https://www.caspeco.com/fr/assistance",
+        "https://www.caspeco.com/frbg/support",
+        "https://www.caspeco.com/nl/support"
+      ]
+    },
+    {
+      "id": "support-remote-support-screenconnect",
+      "order": 9,
+      "kind": "other",
+      "audience": "customer",
+      "locales": {
+        "sv": {
+          "name": "ScreenConnect (fjärrsupport)",
+          "description": "Länk på supportsidan till ScreenConnect. Caspecos support använder ScreenConnect för att hjälpa kunder på distans, till exempel med att installera stämpelklockan; kontakta supporten först.",
+          "url": "https://caspeco.screenconnect.com"
+        },
+        "en": {
+          "name": "ScreenConnect (remote support)",
+          "description": "Link on the support page to ScreenConnect. Caspeco support uses remote sessions to help customers, for example to install the time clock (the English page names TeamViewer for this, the other pages name ScreenConnect); contact support first.",
+          "url": "https://caspeco.screenconnect.com"
+        },
+        "no": {
+          "name": "ScreenConnect (fjernsupport)",
+          "description": "Lenke på supportsiden til ScreenConnect. Caspeco support bruker ScreenConnect til å hjelpe kunder, for eksempel med å installere stempelklokken; kontakt support først.",
+          "url": "https://caspeco.screenconnect.com"
+        },
+        "fr": {
+          "name": "ScreenConnect (assistance à distance)",
+          "description": "Lien sur la page d'assistance vers ScreenConnect. L'assistance Caspeco utilise ScreenConnect pour aider les clients, par exemple à installer la pointeuse; contactez d'abord l'assistance.",
+          "url": "https://caspeco.screenconnect.com"
+        },
+        "frbg": {
+          "name": "ScreenConnect (assistance à distance)",
+          "description": "Lien sur la page d'assistance vers ScreenConnect. L'assistance Caspeco aide à installer la Pointeuse via ScreenConnect; contactez d'abord l'assistance.",
+          "url": "https://caspeco.screenconnect.com"
+        },
+        "nl": {
+          "name": "ScreenConnect (hulp op afstand)",
+          "description": "Link op de supportpagina naar ScreenConnect. De support van Caspeco helpt via ScreenConnect met het installeren van de Prikklok; neem eerst contact op met de support.",
+          "url": "https://caspeco.screenconnect.com"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/support",
+        "https://www.caspeco.com/en/support",
+        "https://www.caspeco.com/no/support",
+        "https://www.caspeco.com/fr/assistance",
+        "https://www.caspeco.com/frbg/support",
+        "https://www.caspeco.com/nl/support"
+      ]
+    },
+    {
+      "id": "support-developer-portal",
+      "order": 10,
+      "kind": "developer-portal",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Caspeco Developer Portal",
+          "description": "Documentation for building integrations with Caspeco's APIs: getting started, authentication, step-by-step guides per product area (Organizations, Article Management, Analytics, Webhooks, Booking widget), API reference and the classic (v1) APIs. Access to the APIs requires a partner account that Caspeco sets up after an application; the documentation pages themselves are public.",
+          "url": "https://developers.caspeco.se"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se",
+        "https://www.caspeco.com/en/support"
+      ]
+    },
+    {
+      "id": "support-developer-auth",
+      "order": 11,
+      "kind": "api-docs",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Authentication (Developer Portal)",
+          "description": "All new Caspeco APIs use the OAuth 2.0 Client Credentials flow: a Client ID and Client Secret from the Integrations page are exchanged at the token endpoint for a bearer access token (short-lived, scope publicAPI) that is sent in the Authorization header. Requires a Caspeco developer or partner account.",
+          "url": "https://developers.caspeco.se/auth"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se/auth"
+      ]
+    },
+    {
+      "id": "support-developer-integrations",
+      "order": 12,
+      "kind": "developer-portal",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Integrations (Developer Portal credentials)",
+          "description": "Login-protected page of the developer portal where partners view their integrations (created by Caspeco), generate and manage Client Secrets, and see permissions and members for each integration. Webhook subscriptions are also managed here. Requires an approved partner account.",
+          "url": "https://developers.caspeco.se/integrations"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se/integrations",
+        "https://developers.caspeco.se"
+      ]
+    },
+    {
+      "id": "support-api-organizations-overview",
+      "order": 13,
+      "kind": "api-docs",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Organizations API: Overview",
+          "description": "The Organizations API gives programmatic access to the organizational structure associated with an integration (Organization, Brand, Company, Location, Area). It currently exposes Company, Location and Area resources. Requires OAuth 2.0 credentials from a Caspeco partner account; only data the integration has been granted access to is returned.",
+          "url": "https://developers.caspeco.se/v2/guides/organization/overview/"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se/v2/guides/organization/overview/"
+      ]
+    },
+    {
+      "id": "support-api-organizations-area",
+      "order": 14,
+      "kind": "api-docs",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Organizations API: Area",
+          "description": "An Area is a section within a Location (for example a bar, dining room or terrace) and can have sub-areas. Documents GET /v1/locations/{id}/areas (paginated list) and GET /v1/areas/{id}. Requires authentication and granted access.",
+          "url": "https://developers.caspeco.se/v2/guides/organization/area/"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se/v2/guides/organization/area/"
+      ]
+    },
+    {
+      "id": "support-api-organizations-company",
+      "order": 15,
+      "kind": "api-docs",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Organizations API: Company",
+          "description": "A Company is the legal entity operating under an Organization, identified by its registration number. Documents GET /v1/companies (paginated) and GET /v1/companies/{id}. Requires authentication and granted access.",
+          "url": "https://developers.caspeco.se/v2/guides/organization/company/"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se/v2/guides/organization/company/"
+      ]
+    },
+    {
+      "id": "support-api-organizations-location",
+      "order": 16,
+      "kind": "api-docs",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Organizations API: Location",
+          "description": "A Location is a physical site that belongs to a Company and operates under a Brand. Documents GET /v1/companies/{id}/locations (paginated) and GET /v1/locations/{id}. Requires authentication and granted access.",
+          "url": "https://developers.caspeco.se/v2/guides/organization/location/"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se/v2/guides/organization/location/"
+      ]
+    },
+    {
+      "id": "support-api-article-management-overview",
+      "order": 17,
+      "kind": "api-docs",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Article Management API: Overview",
+          "description": "Caspeco's API for managing the menu content in a system: create and update articles (menu items such as food and beverages, including names, descriptions and pricing) and categories. The reference lists batch create and update plus read operations. Requires authentication through a partner account.",
+          "url": "https://developers.caspeco.se/v2/guides/article-management/overview/"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se/v2/guides/article-management/overview/"
+      ]
+    },
+    {
+      "id": "support-api-analytics-overview",
+      "order": 18,
+      "kind": "api-docs",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Analytics API: Overview",
+          "description": "The Analytics API returns sales data (one sales line per sold article, grouped by business day, completed sales only) for the companies and locations an integration has access to. Needs the sales view permission (api_analytics_sales_view) granted by Caspeco, OAuth 2.0 authentication, and is limited to 1000 requests per minute per integration.",
+          "url": "https://developers.caspeco.se/v2/guides/analytics/overview/"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se/v2/guides/analytics/overview/"
+      ]
+    },
+    {
+      "id": "support-api-analytics-sales",
+      "order": 19,
+      "kind": "api-docs",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Analytics API: Sales",
+          "description": "Retrieves the sales lines for one business day, for a company (GET /sales/v2/company/{companyId}/{date}) or a location; the date is formatted YYYY-MM-DD. Receipt-level fields are repeated on each line. Requires a bearer token and the sales view permission.",
+          "url": "https://developers.caspeco.se/v2/guides/analytics/sales/"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se/v2/guides/analytics/sales/"
+      ]
+    },
+    {
+      "id": "support-api-webhooks-overview",
+      "order": 20,
+      "kind": "api-docs",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Webhooks: Overview",
+          "description": "Webhooks notify an integration in real time when events occur in Caspeco, delivered as JSON to a customer-provided HTTPS URL; failed deliveries are retried up to 8 times with exponential back-off. Subscriptions are created on the Integrations page against a webhook definition and an Origin (location, company, organization or brand) and need the required API permissions.",
+          "url": "https://developers.caspeco.se/v2/guides/webhooks/overview/"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se/v2/guides/webhooks/overview/"
+      ]
+    },
+    {
+      "id": "support-api-webhooks-securing",
+      "order": 21,
+      "kind": "api-docs",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Webhooks: Securing Webhooks",
+          "description": "Every webhook request carries the headers X-CASPECO-TIMESTAMP and X-CASPECO-SIGNATURE (HMAC-SHA256, Base64 encoded) so the receiver can verify authenticity using the subscription's secret.",
+          "url": "https://developers.caspeco.se/v2/guides/webhooks/securing-webhooks/"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se/v2/guides/webhooks/securing-webhooks/"
+      ]
+    },
+    {
+      "id": "support-api-booking-widget-quick-start",
+      "order": 22,
+      "kind": "api-docs",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Booking widget: Quick Start",
+          "description": "The Caspeco Booking SDK embeds Caspeco's booking system in a web page, recommended as a modal opened from an element with the class caspeco-booking-widget, loaded from booking.caspeco.net/sdk. Needs the customer's booking system id and unit id (found in the Booking back office); it is a widget, not an OAuth-protected API.",
+          "url": "https://developers.caspeco.se/v2/guides/booking-widget/quick-start/"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se/v2/guides/booking-widget/quick-start/"
+      ]
+    },
+    {
+      "id": "support-api-booking-widget-advanced-modal",
+      "order": 23,
+      "kind": "api-docs",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Booking widget: Advanced Modal Usage",
+          "description": "How to open the booking modal from JavaScript with window.caspecoBooking.openModal(options) once the SDK has loaded, for cases such as route-driven modals. Not the recommended usage; requires the booking system id and unit id.",
+          "url": "https://developers.caspeco.se/v2/guides/booking-widget/advanced-modal/"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se/v2/guides/booking-widget/advanced-modal/"
+      ]
+    },
+    {
+      "id": "support-api-booking-widget-attributes-reference",
+      "order": 24,
+      "kind": "api-docs",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Booking widget: Attributes Reference",
+          "description": "Reference for the booking widget attributes (system and unit are required; lang, section-ids, tag and others are optional). The interface language defaults to sv-SE and supports en-GB, sv-SE, nb-NO, da-DK, fi-FI, es-ES, fr-FR, fr-BE, nl-NL, nl-BE, de-DE, de-BE, et-EE, lt-LT and lv-LV.",
+          "url": "https://developers.caspeco.se/v2/guides/booking-widget/attributes-reference/"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se/v2/guides/booking-widget/attributes-reference/"
+      ]
+    },
+    {
+      "id": "support-api-classic-booking",
+      "order": 25,
+      "kind": "api-docs",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Classic API: Booking API (v1)",
+          "description": "Classic (v1) Booking API documentation: guides (overview, creating a Personal Access Token, how to use, article group type, statuses, test methods) and a reference with operations for web bookings, articles, campaigns, contacts, customers and more. The portal says classic APIs remain supported for existing integrations but recommends the newest APIs for new projects. Requires credentials from Caspeco (a Personal Access Token is described in the guides).",
+          "url": "https://developers.caspeco.se/v1/api/booking/"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se/v1/api/booking/",
+        "https://developers.caspeco.se"
+      ]
+    },
+    {
+      "id": "support-api-classic-analytics",
+      "order": 26,
+      "kind": "api-docs",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Classic API: Analytics Storage API (v1)",
+          "description": "Classic (v1) Analytics Storage API reference: export of sales and sales-period data, import upload and updating article costs. Related classic guides cover the Import API, Export API, Forecast Import API, Raw Material API and Report API. Classic APIs remain supported for existing integrations; new projects are advised to use the newest APIs. Requires credentials from Caspeco.",
+          "url": "https://developers.caspeco.se/v1/api/analytics/"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se/v1/api/analytics/",
+        "https://developers.caspeco.se"
+      ]
+    },
+    {
+      "id": "support-api-classic-payment",
+      "order": 27,
+      "kind": "api-docs",
+      "audience": "developer",
+      "locales": {
+        "en": {
+          "name": "Classic API: Payment API (v1)",
+          "description": "Classic (v1) Payment API reference covering charges (create, capture, refund), invoices, subscription plans, subscriptions, authentications, customers, merchants and distributors. Classic APIs remain supported for existing integrations. Requires credentials from Caspeco; no further detail was harvested beyond the reference navigation.",
+          "url": "https://developers.caspeco.se/v1/api/payment/"
+        }
+      },
+      "sources": [
+        "https://developers.caspeco.se/v1/api/payment/",
+        "https://developers.caspeco.se"
+      ]
+    }
+  ]
+}

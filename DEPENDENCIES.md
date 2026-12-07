@@ -1,0 +1,45 @@
+# Dependencies of the agent layer
+
+Install in the Caspeco Next.js app (exact versions, checked on npm on 2026-12-02):
+
+```bash
+npm install --save-exact mcp-handler@2.4.0 @modelcontextprotocol/server@2.4.0 zod@4.6.7
+```
+
+| Package | Version | Released | Why |
+|---|---|---|---|
+| `mcp-handler` | **2.4.0** | 2026-11-12 | Vercel's MCP adapter. Turns the `caspeco` MCP server into a Web-standard `(Request) => Response` handler mounted at `app/mcp/route.ts`. 2.x is stateless, needs no Redis, serves MCP protocol **2026-07-28** natively and falls back to stateless Streamable HTTP for 2025-era clients. 2.5.0 (2026-12-01) exists but was one day old; take it after it has had some use. |
+| `@modelcontextprotocol/server` | **2.4.0** | 2026-10-23 | Required peer of `mcp-handler` 2.x (MCP SDK v2: `McpServer`, `registerTool`). Replaces `@modelcontextprotocol/sdk` 1.x. Do **not** also install `@modelcontextprotocol/sdk`. |
+| `zod` | **4.6.7** | 2026-10-12 | Validation for the demo request and the MCP tool input schemas (MCP SDK v2 needs zod `^4.2`). Pin the same version as the SDK resolves so there is only one copy of zod in the bundle (`npm ls zod` must show one version, deduped). |
+
+Already in the app: `next` (15.5 or 16.x), `react`, `typescript`. Verified with `next build` on **Next 16.4.6** (Turbopack) and **Next 15.5.29** (webpack), TypeScript 5.9 strict.
+
+No other runtime dependencies. Everything else uses Node built-ins (`node:crypto` for HMAC, lead ids and key hashing) and `fetch`.
+
+## Not needed (by design)
+
+| Package | Why we do not use it |
+|---|---|
+| `@modelcontextprotocol/sdk` 1.x | Only for `mcp-handler` 1.x. The 1.x options `basePath`, `disableSse`, `maxDuration`, `redisUrl` were removed in 2.0: the route is simply mounted at `app/mcp/route.ts`, and the timeout is the route segment export `export const maxDuration = 60`. |
+| `@upstash/ratelimit`, `@upstash/redis` | `lib/agent/rate-limit.ts` talks to Upstash Redis over its REST API with plain `fetch` (same weighted sliding-window algorithm as `@upstash/ratelimit`'s `slidingWindow`). An optional *dynamic import* of a package that may not be installed breaks Turbopack/webpack bundling and Vercel output tracing, so the adapter is dependency-free. If Caspeco prefers the SDKs anyway, the tested versions are `@upstash/ratelimit@2.2.1` and `@upstash/redis@1.41.0`. |
+| `redis` | `mcp-handler` 2.x is stateless and never uses Redis. |
+
+## Environment variables
+
+| Variable | Required | Purpose |
+|---|---|---|
+| `AGENT_LEADS_WP_ENDPOINT` | for leads | WordPress plugin endpoint, e.g. `https://<wp-backend-host>/wp-json/caspeco-agent/v1/demo-request`. Unset → demo requests answer 503 `not_configured`. |
+| `AGENT_LEADS_HMAC_SECRET` | for leads | Shared secret with the `caspeco-agent-leads` plugin (HMAC-SHA256 over `timestamp + "." + body`). Long random string. |
+| `AGENT_LEADS_ENABLED` | no | Set to `false` to switch the demo-request action off (503) without removing the config. |
+| `AGENT_RATE_LIMIT_SALT` | no | Salts the HMAC-SHA256 keys of the rate limiter. Unset → falls back to `AGENT_LEADS_HMAC_SECRET`; a dedicated value means rotating the HMAC secret does not reset the counters. Secret; e.g. `openssl rand -hex 32`. |
+| `AGENT_HUBSPOT_ENABLED` | no | `true` to also submit each accepted lead to the HubSpot Forms API (portal 144556501, eu1). |
+| `AGENT_HUBSPOT_FORM_GUID` | with HubSpot | GUID of a HubSpot form that has the fields `firstname, lastname, email, phone, company, country, message`. |
+| `UPSTASH_REDIS_REST_URL` + `UPSTASH_REDIS_REST_TOKEN` | no | Shared rate-limit store (Vercel KV's `KV_REST_API_URL` + `KV_REST_API_TOKEN` also work). Unset → best-effort in-memory limit per instance; the WP plugin applies the same two limits as Next (2 per 24 h per email and 30 per 10 minutes per IP). |
+
+## Next.js notes
+
+- The dynamic and JSON API routes (`mcp`, `demo-request.json`, `index.json`, `schema.json`, `[resource]` and `[resource]/[id]`) use `export const runtime = 'nodejs'`. The discovery and `/.well-known` routes only export `dynamic = 'force-static'`.
+- `index.json`, `schema.json`, the `/agent/v1` redirect and the discovery files (including `/.well-known/mcp/server-card.json`) are prerendered (`dynamic = 'force-static'`, GET only: exporting any other method makes a route handler dynamic). Collection and item routes read the query string, so they render per request and are cached by the Vercel CDN through `Cache-Control: public, s-maxage=3600, stale-while-revalidate=86400` (they export no `revalidate`).
+- If the app turns on `cacheComponents` (Next 16), route segment configs such as `dynamic` are not allowed: delete those exports from `app/agent/v1/**`, `app/mcp/**` and the discovery routes.
+- `tsconfig.json` needs `"resolveJsonModule": true` (Next's default) because `lib/agent/data.ts` imports `agent-data/*.json` statically, which is what makes Vercel bundle the data.
+- The site middleware must let agent paths through: see `lib/agent/passthrough.ts` (`middleware.ts` on Next 15, `proxy.ts` on Next 16).

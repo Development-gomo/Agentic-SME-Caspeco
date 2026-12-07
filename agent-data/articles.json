@@ -1,0 +1,2235 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "generated_at": "2026-12-02T12:00:00Z",
+    "sources": [
+      "https://www.caspeco.com/sitemap.xml",
+      "https://www.caspeco.com/nyheter",
+      "https://www.caspeco.com/en/news",
+      "https://www.caspeco.com/no/nyheter",
+      "https://www.caspeco.com/fr/articles",
+      "https://www.caspeco.com/frbg/articles",
+      "https://www.caspeco.com/nl/nieuws",
+      "https://www.caspeco.com/nl/artikelen/caspeco-vs-lightspeed-2",
+      "https://www.caspeco.com/artiklar/artificiell-intelligens-ai-hjalper-sanka-personalkostnader-genom-att-forutse-efterfragan-2"
+    ]
+  },
+  "items": [
+    {
+      "id": "article-ai-restaurang",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "AI:s roll i framtidens restaurang",
+          "summary": "Artificiell intelligens (AI) har gradvis gjort sitt intåg i restaurangbranschen och erbjuder krögare chansen till nya arbetssätt. För de verksamheter som kan dra nytta av teknologin och applicera den på rätt sätt, öppnar sig en rad möjligheter.",
+          "url": "https://www.caspeco.com/artiklar/ai-restaurang",
+          "date": "2026-11-20",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/ai-restaurang"
+      ]
+    },
+    {
+      "id": "article-analys-restaurangbranschen",
+      "locales": {
+        "sv": {
+          "title": "Intervju med Jonas Matsson – produktchef Analys",
+          "summary": "Jonas Mattsson är produktchef för Caspeco Analys. Med en examen i industriell ekonomi och köksvana från Paris är han som skapt för rollen. Det var helt enkelt en match made in heaven något Jonas 12 år på Caspeco vittnar om.",
+          "url": "https://www.caspeco.com/artiklar/analys-restaurangbranschen",
+          "date": "2026-11-20",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/analys-restaurangbranschen"
+      ]
+    },
+    {
+      "id": "article-bake-me-up",
+      "topics": [
+        "press"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Bake Me Up växer med Caspeco",
+          "summary": "Bageriraketen Bake Me Up väljer Caspecos restaurangsystem för att kunna fortsätta växa i den takt de önskar",
+          "url": "https://www.caspeco.com/artiklar/bake-me-up",
+          "date": "2026-11-18",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Bake Me Up grows with Caspeco",
+          "summary": "Bake Me Up chooses Caspeco's restaurant system to continue to grow at the pace they desire",
+          "url": "https://www.caspeco.com/en/articles/bake-me-up",
+          "date": "2026-11-20",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Bake Me Up vokser med Caspeco",
+          "summary": "Bakeriraketten Bake Me Up velger Caspecos restaurantsystem for å fortsette å vokse i det tempoet de ønsker",
+          "url": "https://www.caspeco.com/no/artikler/bake-me-up",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/bake-me-up",
+        "https://www.caspeco.com/en/articles/bake-me-up",
+        "https://www.caspeco.com/no/artikler/bake-me-up"
+      ]
+    },
+    {
+      "id": "article-beste-kassasystemen-voor-restaurants-in-2026",
+      "topics": [
+        "pos"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "nl": {
+          "title": "Beste kassasystemen voor restaurants in 2026",
+          "summary": "Het beste kassasysteem kiezen is een strategische prioriteit geworden voor horecaprofessionals in 2026. Een kassasysteem is dan ook veel meer dan alleen een hulpmiddel voor het verwerken van betalingen",
+          "url": "https://www.caspeco.com/nl/artikelen/beste-kassasystemen-voor-restaurants-in-2026",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/nl/artikelen/beste-kassasystemen-voor-restaurants-in-2026"
+      ]
+    },
+    {
+      "id": "article-brodernas-forst-i-branschen-att-lansera-digitala-kvitton",
+      "locales": {
+        "sv": {
+          "title": "Brödernas först i branschen – lanserar digitala kvitton!",
+          "summary": "5 miljoner svenskar har Kivra idag. De kan nu få sitt kvitto digitalt nästa gång de besöker någon av Brödernas restauranger eller någon av Caspecos kunder som anslutit sig till Kivra via kassan. Tidigare krävdes medlemskap hos butiker för att få digitala kvitton i Kivra.",
+          "url": "https://www.caspeco.com/artiklar/brodernas-forst-i-branschen-att-lansera-digitala-kvitton",
+          "date": "2026-11-20",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/brodernas-forst-i-branschen-att-lansera-digitala-kvitton"
+      ]
+    },
+    {
+      "id": "article-business-modules-restaurant-profitability",
+      "topics": [
+        "analytics",
+        "news",
+        "profitability",
+        "pos"
+      ],
+      "product_ids": [
+        "product-analytics",
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Vilka affärsnära moduler kan hjälpa din restaurang att bli mer lönsam?",
+          "summary": "Analys och data kan göra en restaurang mer lönsam eftersom de omvandlar vardagliga aktiviteter - bokningar, beställningar, betalningar, bemanning och gästflöden - till tydliga beslut du kan agera på.",
+          "url": "https://www.caspeco.com/artiklar/vilka-affarsnara-moduler-ar-viktiga-for-moderna-restauranger",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Which business modules can help your restaurant become more profitable?",
+          "summary": "Learn how analytics and data improve restaurant profitability: stop margin leaks, staff smarter, cut waste and run promotions.",
+          "url": "https://www.caspeco.com/en/articles/business-modules-restaurant-profitability",
+          "date": "2026-11-20",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Hvilke forretningsmoduler kan gjøre restauranten din mer lønnsom?",
+          "summary": "Analyse og data gjør en restaurant mer lønnsom ved å gjøre bestillinger, betalinger, bemanning og gjestestrøm om til tydelige beslutninger.",
+          "url": "https://www.caspeco.com/no/artikler/moduler-mer-lonnsom-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Quels modules métier peuvent rendre votre restaurant plus rentable ?",
+          "summary": "L’analyse et les données rendent un restaurant plus rentable en transformant réservations, commandes, paiements, personnel en décisions concrètes.",
+          "url": "https://www.caspeco.com/fr/articles/modules-metier-restaurant-plus-rentable",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Quels modules métier peuvent rendre votre restaurant plus rentable ?",
+          "summary": "L’analyse et les données rendent un restaurant plus rentable en transformant réservations, commandes, paiements, personnel en décisions concrètes.",
+          "url": "https://www.caspeco.com/frbg/articles/modules-metier-restaurant-plus-rentable",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Welke bedrijfsmodules kunnen je restaurant winstgevender maken?",
+          "summary": "Analyse en data maken een restaurant winstgevender door reservaties, bestellingen, betalingen en personeel om te zetten in concrete beslissingen.",
+          "url": "https://www.caspeco.com/nl/artikelen/modules-restaurant-winstgevender",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/vilka-affarsnara-moduler-ar-viktiga-for-moderna-restauranger",
+        "https://www.caspeco.com/en/articles/business-modules-restaurant-profitability",
+        "https://www.caspeco.com/no/artikler/moduler-mer-lonnsom-restaurant",
+        "https://www.caspeco.com/fr/articles/modules-metier-restaurant-plus-rentable",
+        "https://www.caspeco.com/frbg/articles/modules-metier-restaurant-plus-rentable",
+        "https://www.caspeco.com/nl/artikelen/modules-restaurant-winstgevender"
+      ]
+    },
+    {
+      "id": "article-caspeco-acquires-trivec",
+      "topics": [
+        "news",
+        "press"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Caspeco och Trivec går samman",
+          "summary": "Caspeco förvärvar Trivec och stärker sin position inom besöksnäringen. Med över 6 500 restauranger som kunder i europa.",
+          "url": "https://www.caspeco.com/artiklar/caspeco-och-trivec-gar-samman",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Caspeco acquires Trivec",
+          "summary": "Caspeco, a leading provider of restaurant management technology in the Nordics, join forces with Trivec. Combines for 6500 customers.",
+          "url": "https://www.caspeco.com/en/articles/caspeco-acquires-trivec",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Caspeco og Trivec går sammen",
+          "summary": "Caspeco overtar Trivec og styrker sin posisjon innenfor reiselivsnæringen. Med over 6 500 restauranter som kunder europa.",
+          "url": "https://www.caspeco.com/no/artikler/caspeco-og-trivec-gar-sammen",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Caspeco et Trivec unissent leurs forces",
+          "summary": "Uppsala, le 3 juin – Caspeco acquiert Trivec et renforce sa position dans le secteur de l’hôtellerie-restauration.",
+          "url": "https://www.caspeco.com/fr/articles/caspeco-och-trivec-gar-samman",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Caspeco et Trivec unissent leurs forces",
+          "summary": "3 juin 2025 – Caspeco fait l'acquisition de Trivec et renforce sa position dans l'hôtellerie-restauration. Plus de 6 500 restaurants clients en Europe.",
+          "url": "https://www.caspeco.com/frbg/articles/caspeco-et-trivec-unissent-leurs-forces",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Caspeco en Trivec gaan samen",
+          "summary": "Caspeco neemt Trivec over en versterkt zo zijn positie in de horecasector. Met meer dan 6 500 restaurants als klant in Europa.",
+          "url": "https://www.caspeco.com/nl/artikelen/caspeco-och-trivec-gar-samman",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/caspeco-och-trivec-gar-samman",
+        "https://www.caspeco.com/en/articles/caspeco-acquires-trivec",
+        "https://www.caspeco.com/no/artikler/caspeco-og-trivec-gar-sammen",
+        "https://www.caspeco.com/fr/articles/caspeco-och-trivec-gar-samman",
+        "https://www.caspeco.com/frbg/articles/caspeco-et-trivec-unissent-leurs-forces",
+        "https://www.caspeco.com/nl/artikelen/caspeco-och-trivec-gar-samman"
+      ]
+    },
+    {
+      "id": "article-caspeco-expresskassa",
+      "locales": {
+        "sv": {
+          "title": "Vad krävs för att bli ett godkänt kassasystem?",
+          "summary": "Vad krävs för att bli ett godkänt kassasystem hos Skatteverket? Enligt skatteförfarandelagen (SFL) ska ett kassaregister vara certifierat.",
+          "url": "https://www.caspeco.com/artiklar/caspeco-expresskassa",
+          "date": "2026-11-20",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/caspeco-expresskassa"
+      ]
+    },
+    {
+      "id": "article-caspeco-jamforelse-munu",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Caspeco vs. Munu",
+          "summary": "Caspeco POS vs Munu: se varför Caspeco är det bästa valet för din restaurang, med helhetslösning, support dygnet runt och driftsäkerhet.",
+          "url": "https://www.caspeco.com/artiklar/caspeco-jamforelse-munu",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Caspeco vs. Munu",
+          "summary": "Caspeco POS vs Munu: see why Caspeco is the best choice for your restaurant, with an all-in-one solution, round-the-clock support and reliable uptime.",
+          "url": "https://www.caspeco.com/en/articles/caspeco-jamforelse-munu",
+          "date": "2026-11-24",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/caspeco-jamforelse-munu",
+        "https://www.caspeco.com/en/articles/caspeco-jamforelse-munu"
+      ]
+    },
+    {
+      "id": "article-caspeco-ny-vd",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Caspeco siktar på vidare expansion med ny vd.",
+          "summary": "Efter tio år som vd för Caspeco lämnar KristerFingal över rollen till Mats Ferm, som tillträder den 1 september 2023.",
+          "url": "https://www.caspeco.com/artiklar/caspeco-ny-vd",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Caspeco aims for further expansion with new CEO.",
+          "summary": "After ten years as CEO of Caspeco, KristerFingal will hand over the role to Mats Ferm, who will take over on September 1, 2023.",
+          "url": "https://www.caspeco.com/en/articles/caspeco-ny-vd",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Caspeco satser på videre ekspansjon med ny administrerende direktør.",
+          "summary": "Etter ti år som konsernsjef i Caspeco overlater KristerFingal stillingen til Mats Ferm, som tar over 1. september 2023.",
+          "url": "https://www.caspeco.com/no/artikler/caspeco-ny-vd",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/caspeco-ny-vd",
+        "https://www.caspeco.com/en/articles/caspeco-ny-vd",
+        "https://www.caspeco.com/no/artikler/caspeco-ny-vd"
+      ]
+    },
+    {
+      "id": "article-caspeco-vs-lightspeed",
+      "topics": [
+        "pos"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "frbg": {
+          "title": "Caspeco vs. Lightspeed BE FR",
+          "summary": "Caspeco ou Lightspeed? Comparez caisse, réservations, analyse et support pour votre établissement horeca en Belgique.",
+          "url": "https://www.caspeco.com/frbg/articles/caspeco-vs-lightspeed",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Caspeco vs. Lightspeed",
+          "summary": "Caspeco of Lightspeed? Vergelijk kassa, reservaties, analyse en support voor je horecazaak in België. Eén systeem, één aanspreekpunt.",
+          "url": "https://www.caspeco.com/nl/artikelen/caspeco-vs-lightspeed-2",
+          "date": "2026-11-25",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/frbg/articles/caspeco-vs-lightspeed",
+        "https://www.caspeco.com/nl/artikelen/caspeco-vs-lightspeed-2"
+      ]
+    },
+    {
+      "id": "article-caspeco-vs-yabie-comparison",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Caspeco vs. Yabie",
+          "summary": "Caspeco POS vs Yabie: se varför Caspeco är det bästa valet för din restaurang, med helhetslösning, support dygnet runt och driftsäkerhet.",
+          "url": "https://www.caspeco.com/artiklar/jamforelse-caspeco-och-yabie",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Caspeco vs. Yabie",
+          "summary": "Caspeco POS vs Yabie: see why Caspeco is the best choice for your restaurant, with an all-in-one solution, round-the-clock support and reliability.",
+          "url": "https://www.caspeco.com/en/articles/caspeco-vs-yabie-comparison",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/jamforelse-caspeco-och-yabie",
+        "https://www.caspeco.com/en/articles/caspeco-vs-yabie-comparison",
+        "https://www.caspeco.com/frbg/articles/caspeco-vs-yabie-comparison",
+        "https://www.caspeco.com/nl/artikelen/caspeco-vs-yabie-comparison"
+      ]
+    },
+    {
+      "id": "article-caspecos-recept-for-okad-lonsamhet",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Nyhetsbrev – Caspecos recept för ökad lönsamhet",
+          "summary": "Vi tar tempen på branschen, lyfter produktnyheter och kommer med matnyttiga tips",
+          "url": "https://www.caspeco.com/artiklar/caspecos-recept-for-okad-lonsamhet",
+          "date": "2026-11-20",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/caspecos-recept-for-okad-lonsamhet"
+      ]
+    },
+    {
+      "id": "article-changed-vat-on-takeaway-a-guide-for-swedish-restaurateurs",
+      "topics": [
+        "pos",
+        "news",
+        "takeaway"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Ändrad moms på take away – guide inför 1 april",
+          "summary": "För verksamheter som erbjuder både servering och take away innebär detta att prissättning och kassainställningar behöver ses över",
+          "url": "https://www.caspeco.com/artiklar/andrad-moms-pa-take-away",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Changed VAT on Takeaway – A Guide for Swedish Restaurateurs",
+          "summary": "Starting April 1, 2026, a temporary reduction of VAT on food from 12% to 6% is proposed.",
+          "url": "https://www.caspeco.com/en/articles/changed-vat-on-takeaway-a-guide-for-swedish-restaurateurs",
+          "date": "2026-11-24",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/andrad-moms-pa-take-away",
+        "https://www.caspeco.com/en/articles/changed-vat-on-takeaway-a-guide-for-swedish-restaurateurs"
+      ]
+    },
+    {
+      "id": "article-checklista-vm",
+      "topics": [
+        "pos",
+        "news"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Checklista fotbolls VM",
+          "summary": "VM 2026 betyder fler gäster, högre tryck och längre öppettider. Maxa försäljningen och förbereda verksamheten inför avspark.",
+          "url": "https://www.caspeco.com/artiklar/checklista-vm",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/checklista-vm"
+      ]
+    },
+    {
+      "id": "article-comparison-mobile-stationary-pos",
+      "topics": [
+        "pos",
+        "news"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Mobilt kassasystem eller stationär kassa?",
+          "summary": "Mobil eller stationär kassa för din restaurang? Jämför fördelarna och se vilket kassasystem som passar bordsservering, uteservering och snabbmat bäst.",
+          "url": "https://www.caspeco.com/artiklar/jamforelse-mobilt-stationart-kassasystem-restaurang",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Mobile POS system or stationary POS?",
+          "summary": "Mobile or stationary pos? We have made a clear overview for you with advantages with a mobile pos as well as a stationary pos. Read more!",
+          "url": "https://www.caspeco.com/en/articles/comparison-mobile-stationary-pos",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Mobilt kassesystem eller stasjonær kasse?",
+          "summary": "Mobil eller stasjonær kasse for restauranten din? Sammenlign fordelene og se hvilket kassesystem som passer best for bordservering, uteservering og hurtigmat.",
+          "url": "https://www.caspeco.com/no/artikler/mobilt-eller-stasjonart-kassesystem-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Caisse mobile ou caisse fixe ?",
+          "summary": "Caisse mobile ou caisse fixe pour votre restaurant ? Comparez les avantages et découvrez quel système convient le mieux au service à table, en terrasse ou en restauration rapide.",
+          "url": "https://www.caspeco.com/fr/articles/caisse-mobile-ou-caisse-fixe-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Caisse mobile ou caisse fixe ?",
+          "summary": "Caisse mobile ou caisse fixe pour votre restaurant ? Comparez les avantages et découvrez quel système convient le mieux au service à table, en terrasse ou en restauration rapide.",
+          "url": "https://www.caspeco.com/frbg/articles/caisse-mobile-ou-caisse-fixe-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Mobiele kassa of vaste kassa?",
+          "summary": "Mobiele of vaste kassa voor je restaurant? Vergelijk de voordelen en ontdek welk systeem het best past bij tafelbediening, terras of quick service.",
+          "url": "https://www.caspeco.com/nl/artikelen/mobiele-of-vaste-kassa-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/jamforelse-mobilt-stationart-kassasystem-restaurang",
+        "https://www.caspeco.com/en/articles/comparison-mobile-stationary-pos",
+        "https://www.caspeco.com/no/artikler/mobilt-eller-stasjonart-kassesystem-restaurant",
+        "https://www.caspeco.com/fr/articles/caisse-mobile-ou-caisse-fixe-restaurant",
+        "https://www.caspeco.com/frbg/articles/caisse-mobile-ou-caisse-fixe-restaurant",
+        "https://www.caspeco.com/nl/artikelen/mobiele-of-vaste-kassa-restaurant"
+      ]
+    },
+    {
+      "id": "article-crispy-pizza-bistro",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Efter Leeroys plötsliga konkurs – Crispy Pizza Bistro väljer Caspeco som ny systemleverantör",
+          "summary": "Caspeco säkrar Crispy Pizza Bistros systemdrift efter Leeroys plötsliga konkurs. Det står nu klart efter förhandlingar där Caspeco blir ny systemleverantör till Crispy Pizza Bistros fyra enheter samt deras systerenhet Suris Street Food. Båda parter ser positiv",
+          "url": "https://www.caspeco.com/artiklar/crispy-pizza-bistro",
+          "date": "2026-11-18",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/crispy-pizza-bistro"
+      ]
+    },
+    {
+      "id": "article-digital-receipts-kivra",
+      "topics": [
+        "pos",
+        "news",
+        "press"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Caspeco och Kivra gör restaurangers kvitton digitala",
+          "summary": "Kvittona räcker runt Sverige sju varv – nu gör Caspeco och Kivra dem digitala.Varje vecka skrivs över 1,5 miljoner kvitton ut i restauranger som använder kassasystem från Caspeco och Trivec.",
+          "url": "https://www.caspeco.com/artiklar/digitala-kvitton-kivra",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Receipts Could Circle Sweden Seven Times — Now Caspeco and Kivra Are Making Them Digital",
+          "summary": "Every week, more than 1.5 million receipts are printed in restaurants using point-of-sale systems from Caspeco and Trivec. Over the course of a year, that amounts to nearly 19,000 km (11,800 miles) of paper — enough to circle Sweden’s entire border almost seven times.",
+          "url": "https://www.caspeco.com/en/articles/digital-receipts-kivra",
+          "date": "2026-11-24",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Kivra digitala kvitton PM",
+          "summary": "Hver uke skrives det ut over 1,5 millioner kvitteringer i restauranter som bruker kassesystemer fra Caspeco og Trivec.",
+          "url": "https://www.caspeco.com/no/artikler/digitala-kvitton-kivra",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/digitala-kvitton-kivra",
+        "https://www.caspeco.com/en/articles/digital-receipts-kivra",
+        "https://www.caspeco.com/no/artikler/digitala-kvitton-kivra"
+      ]
+    },
+    {
+      "id": "article-digitala-kvitton-med-caspeco",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Digitala kvitton hos Caspeco",
+          "summary": "Erbjud digitala kvitton på din restaurang Caspeco är först ut i branschen att erbjuda digitala kvitton till restaurangernas gäster via Kivras app. När gästen blippar sitt betalkort känner kortterminalen av att kortet är registrerat hos Kivra och skickar ut ett digitalt kvitto till gästens telefon.",
+          "url": "https://www.caspeco.com/artiklar/digitala-kvitton-med-caspeco",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/digitala-kvitton-med-caspeco"
+      ]
+    },
+    {
+      "id": "article-een-vlotte-bediening-op-je-terras-en-omzetgroei-zo",
+      "topics": [
+        "pos"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "nl": {
+          "title": "Een vlotte bediening op je terras én omzetgroei? Zo!",
+          "summary": "Reservaties, een tool van Caspeco, brengt alle reserveringen samen op één plek en helpt je capaciteit optimaal in te zetten. Zo behoud je inzicht en controle, zelfs wanneer het tempo hoog ligt.",
+          "url": "https://www.caspeco.com/nl/artikelen/een-vlotte-bediening-op-je-terras-en-omzetgroei-zo",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/nl/artikelen/een-vlotte-bediening-op-je-terras-en-omzetgroei-zo"
+      ]
+    },
+    {
+      "id": "article-filmstaden-qr-bestallningar",
+      "topics": [
+        "news",
+        "press"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Filmstaden gör biobesöket smakrikt med QR-beställningar",
+          "summary": "Filmstadens biobesökare kan beställa mat, dryck & snacks direkt till biosalongen genom att använda Caspecos QR-beställningar.",
+          "url": "https://www.caspeco.com/artiklar/filmstaden-qr-bestallningar",
+          "date": "2026-11-20",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Filmstaden gjør kinobesøket smakfullt med QR-bestillinger.",
+          "summary": "ODEON Kino gjør kinobesøket smakfullt med QR-bestillinger. Samarbeidet gjør det mulig for besøkende å bestille mat, drikke og snacks til kinosalen",
+          "url": "https://www.caspeco.com/no/artikler/filmstaden-qr-bestallningar",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/filmstaden-qr-bestallningar",
+        "https://www.caspeco.com/no/artikler/filmstaden-qr-bestallningar"
+      ]
+    },
+    {
+      "id": "article-hawaii-poke-valjer-caspeco",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Hawaii Poké väljer Caspeco som ny systemleverantör",
+          "summary": "Caspeco säkrar Hawaii Pokés systemdrift efter Leeroys konkurs. Caspeco kommer tillsammans med sin lojalitetspartner Piggy leverera ett komplett systemstöd gällande systemdrift till Hawaii Poké",
+          "url": "https://www.caspeco.com/artiklar/hawaii-poke-valjer-caspeco",
+          "date": "2026-11-18",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/hawaii-poke-valjer-caspeco"
+      ]
+    },
+    {
+      "id": "article-how-can-a-pos-system-increase-restaurant-margins",
+      "topics": [
+        "pos",
+        "news",
+        "blog",
+        "profitability"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Hur kan ett kassasystem öka marginalerna?",
+          "summary": "Med ett kassasystem ska du kunna göra mer än att ta beställningar och betalningar.",
+          "url": "https://www.caspeco.com/artiklar/hur-kan-ett-kassasystem-restaurang-oka-marginalerna",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "How can a POS system increase your margins?",
+          "summary": "A POS system should do more than take orders and payments. Learn how mobile POS, integrations and data can increase your restaurant's margins.",
+          "url": "https://www.caspeco.com/en/articles/how-can-a-pos-system-increase-restaurant-margins",
+          "date": "2026-11-19",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Hvordan kan et kassesystem øke marginene?",
+          "summary": "Et kassesystem skal gjøre mer enn å ta imot bestillinger og betalinger. Se hvordan det kan gi bedre effektivitet og høyere marginer.",
+          "url": "https://www.caspeco.com/no/artikler/kassesystem-restaurant-oke-marginene",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Comment un système de caisse peut-il augmenter vos marges ?",
+          "summary": "Un système de caisse doit faire bien plus que prendre des commandes et des paiements. Découvrez comment il peut améliorer votre efficacité et augmenter vos marges.",
+          "url": "https://www.caspeco.com/fr/articles/systeme-de-caisse-restaurant-augmenter-marges",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Comment un système de caisse peut-il augmenter vos marges ?",
+          "summary": "Un système de caisse doit faire bien plus que prendre des commandes et des paiements. Découvrez comment il peut améliorer votre efficacité et augmenter vos marges.",
+          "url": "https://www.caspeco.com/frbg/articles/systeme-de-caisse-restaurant-augmenter-marges",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Hoe kan een kassasysteem je marges verhogen?",
+          "summary": "Een kassasysteem moet veel meer doen dan bestellingen en betalingen verwerken. Ontdek hoe het je efficiëntie verbetert en je marges verhoogt.",
+          "url": "https://www.caspeco.com/nl/artikelen/kassasysteem-restaurant-marges-verhogen",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/hur-kan-ett-kassasystem-restaurang-oka-marginalerna",
+        "https://www.caspeco.com/en/articles/how-can-a-pos-system-increase-restaurant-margins",
+        "https://www.caspeco.com/no/artikler/kassesystem-restaurant-oke-marginene",
+        "https://www.caspeco.com/fr/articles/systeme-de-caisse-restaurant-augmenter-marges",
+        "https://www.caspeco.com/frbg/articles/systeme-de-caisse-restaurant-augmenter-marges",
+        "https://www.caspeco.com/nl/artikelen/kassasysteem-restaurant-marges-verhogen"
+      ]
+    },
+    {
+      "id": "article-how-much-does-a-pos-system-cost-per-month",
+      "topics": [
+        "pos",
+        "news"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Vad kostar ett kassasystem i månaden?",
+          "summary": "På frågan vad ett kassasystem kostar per månad, vet vi att de restauranger som samlar allt under samma tak kommer ner i månadskostnad.",
+          "url": "https://www.caspeco.com/artiklar/vad-kostar-ett-kassasystem-i-manaden",
+          "date": "2026-11-20",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "How much does a POS system cost per month?",
+          "summary": "How much does a POS system cost per month? Restaurants that bring everything under one roof lower their monthly cost. Here's what affects the price.",
+          "url": "https://www.caspeco.com/en/articles/how-much-does-a-pos-system-cost-per-month",
+          "date": "2026-11-24",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Hva koster et kassesystem per måned?",
+          "summary": "Hva koster et kassesystem per måned? Restauranter som samler alt under ett tak, får lavere månedskostnad. Her er det du bør vite.",
+          "url": "https://www.caspeco.com/no/artikler/hva-koster-et-kassesystem-per-maned",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Combien coûte un système de caisse par mois ?",
+          "summary": "Combien coûte un système de caisse par mois ? Les restaurants qui réunissent tout sous un même toit réduisent leur coût mensuel. Voici ce qu’il faut savoir.",
+          "url": "https://www.caspeco.com/fr/articles/combien-coute-un-systeme-de-caisse-par-mois",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Combien coûte un système de caisse par mois ?",
+          "summary": "Combien coûte un système de caisse par mois ? Les restaurants qui réunissent tout sous un même toit réduisent leur coût mensuel. Voici ce qu’il faut savoir.",
+          "url": "https://www.caspeco.com/frbg/articles/combien-coute-un-systeme-de-caisse-par-mois",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Wat kost een kassasysteem per maand?",
+          "summary": "Wat kost een kassasysteem per maand? Restaurants die alles onder één dak brengen, verlagen hun maandelijkse kosten. Dit moet je weten.",
+          "url": "https://www.caspeco.com/nl/artikelen/wat-kost-een-kassasysteem-per-maand",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/vad-kostar-ett-kassasystem-i-manaden",
+        "https://www.caspeco.com/en/articles/how-much-does-a-pos-system-cost-per-month",
+        "https://www.caspeco.com/no/artikler/hva-koster-et-kassesystem-per-maned",
+        "https://www.caspeco.com/fr/articles/combien-coute-un-systeme-de-caisse-par-mois",
+        "https://www.caspeco.com/frbg/articles/combien-coute-un-systeme-de-caisse-par-mois",
+        "https://www.caspeco.com/nl/artikelen/wat-kost-een-kassasysteem-per-maand"
+      ]
+    },
+    {
+      "id": "article-how-to-get-more-guests-to-your-restaurant",
+      "topics": [
+        "booking",
+        "news",
+        "guest-experience",
+        "pos"
+      ],
+      "product_ids": [
+        "product-booking",
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Hur får jag fler gäster på min restaurang?",
+          "summary": "Hur får du fler gäster till din restaurang? Läs våra bästa tips om koncept, synlighet och lojalitet för att locka fler gäster tillbaka.",
+          "url": "https://www.caspeco.com/artiklar/sa-for-du-fler-gaster-till-restaurangen",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "How do I get more guests to my restaurant?",
+          "summary": "How do you get more guests to your restaurant? Read our best tips on concept, visibility and loyalty to attract more guests and keep them coming back.",
+          "url": "https://www.caspeco.com/en/articles/how-to-get-more-guests-to-your-restaurant",
+          "date": "2026-11-19",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Hvordan får jeg flere gjester til restauranten min?",
+          "summary": "Hvordan får du flere gjester til restauranten din? Les våre beste tips om konsept, synlighet og lojalitet for å lokke flere gjester tilbake.",
+          "url": "https://www.caspeco.com/no/artikler/flere-gjester-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Comment attirer plus de clients dans mon restaurant ?",
+          "summary": "Comment attirer plus de clients dans votre restaurant ? Nos meilleurs conseils sur le concept, la visibilité et la fidélité pour faire revenir vos clients.",
+          "url": "https://www.caspeco.com/fr/articles/attirer-plus-de-clients-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Comment attirer plus de clients dans mon restaurant ?",
+          "summary": "Comment attirer plus de clients dans votre restaurant ? Nos meilleurs conseils sur le concept, la visibilité et la fidélité pour faire revenir vos clients.",
+          "url": "https://www.caspeco.com/frbg/articles/attirer-plus-de-clients-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Hoe trek ik meer gasten naar mijn restaurant?",
+          "summary": "Hoe trek je meer gasten naar je restaurant? Onze beste tips over concept, zichtbaarheid en loyaliteit om gasten te laten terugkomen.",
+          "url": "https://www.caspeco.com/nl/artikelen/meer-gasten-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/sa-for-du-fler-gaster-till-restaurangen",
+        "https://www.caspeco.com/en/articles/how-to-get-more-guests-to-your-restaurant",
+        "https://www.caspeco.com/no/artikler/flere-gjester-restaurant",
+        "https://www.caspeco.com/fr/articles/attirer-plus-de-clients-restaurant",
+        "https://www.caspeco.com/frbg/articles/attirer-plus-de-clients-restaurant",
+        "https://www.caspeco.com/nl/artikelen/meer-gasten-restaurant"
+      ]
+    },
+    {
+      "id": "article-hur-en-leverantor-kan-oka-er-lonsamhet",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Hur en leverantör kan öka er lönsamhet",
+          "summary": "Vi på Caspeco vill hjälpa restaurang- och upplevelseindustrin till ökad lönsamhet. Här visar vi hur ni effektivt kan höja era intäkter och sänka era kostnader.",
+          "url": "https://www.caspeco.com/artiklar/hur-en-leverantor-kan-oka-er-lonsamhet",
+          "date": "2026-11-18",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/hur-en-leverantor-kan-oka-er-lonsamhet"
+      ]
+    },
+    {
+      "id": "article-hur-ett-personalsystem-kan-oka-lonsamheten",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Hur ett personalsystem kan öka lönsamheten",
+          "summary": "Vi på Caspeco vill hjälpa restaurang- och upplevelseindustrin till ökad lönsamhet. Här samlar vi råd och tips för hur ni kan höja intäkter och sänka kostnader.",
+          "url": "https://www.caspeco.com/artiklar/hur-ett-personalsystem-kan-oka-lonsamheten",
+          "date": "2026-11-18",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/hur-ett-personalsystem-kan-oka-lonsamheten"
+      ]
+    },
+    {
+      "id": "article-hur-kassasystemet-paverkar-er-lonsamhet",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Hur kassasystemet påverkar er lönsamhet",
+          "summary": "Lönsamhet handlar om sänka kostnaderna och höja intäkterna. Ett flexibelt kassasystem kan hjälpa er att göra både och.",
+          "url": "https://www.caspeco.com/artiklar/hur-kassasystemet-paverkar-er-lonsamhet",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/hur-kassasystemet-paverkar-er-lonsamhet"
+      ]
+    },
+    {
+      "id": "article-hur-valjer-man-analyssystem",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Hur väljer man analyssystem?",
+          "summary": "Företag inom besöksnäringen vill allt mer kunna analysera sin verksamhet för att kunna ta bättre beslut. Så här väljer ni rätt analyssystem för era behov.",
+          "url": "https://www.caspeco.com/artiklar/hur-valjer-man-analyssystem",
+          "date": "2026-11-18",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/hur-valjer-man-analyssystem"
+      ]
+    },
+    {
+      "id": "article-hur-valjer-man-bokningssystem",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Hur väljer man bokningssystem?",
+          "summary": "Ert bokningssystem är såväl ett viktigt internt arbetsverktyg och ett ansikte utåt för verksamheten. Så här väljer ni rätt system.",
+          "url": "https://www.caspeco.com/artiklar/hur-valjer-man-bokningssystem",
+          "date": "2026-11-18",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/hur-valjer-man-bokningssystem"
+      ]
+    },
+    {
+      "id": "article-hur-valjer-man-kassasystem",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Hur väljer man kassasystem?",
+          "summary": "Funderar ni på att byta kassasystem? Här är några saker att fundera på först.",
+          "url": "https://www.caspeco.com/artiklar/hur-valjer-man-kassasystem",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/hur-valjer-man-kassasystem"
+      ]
+    },
+    {
+      "id": "article-hur-valjer-man-leverantor-av-personalsystem",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Hur väljer man leverantör av personalsystem?",
+          "summary": "Personalsystem för restaurang och upplevelseindustrin är ett brett område. Här samsas ”hårda” frågor som schema och lön med ”mjuka” frågor kring rekrytering och trivsel.",
+          "url": "https://www.caspeco.com/artiklar/hur-valjer-man-leverantor-av-personalsystem",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/hur-valjer-man-leverantor-av-personalsystem"
+      ]
+    },
+    {
+      "id": "article-hur-valjer-man-system-leverantor",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Hur väljer man systemleverantör?",
+          "summary": "För entreprenörer inom besöksnäringen är valet av affärssystem centralt för att driva verksamheten framåt. Här är sex viktiga punkter att fundera över.",
+          "url": "https://www.caspeco.com/artiklar/hur-valjer-man-system-leverantor",
+          "date": "2026-11-18",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/hur-valjer-man-system-leverantor"
+      ]
+    },
+    {
+      "id": "article-inlosenavtal-restaurang",
+      "topics": [
+        "pos",
+        "news",
+        "profitability"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Kortinlösen och inlösenavtal – Så funkar det och så kan du spara pengar",
+          "summary": "Kortinlösen och inlösenavtal för restaurang. Prissättningen för inlösenavtal varierar beroende på din omsättning och snittköp",
+          "url": "https://www.caspeco.com/artiklar/inlosenavtal-restaurang",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Acquisition des paiements par carte et contrat d’acquisition pour les restaurants",
+          "summary": "Accepter les paiements par carte est aujourd’hui indispensable pour la plupart des entreprises. Pour cela, il est nécessaire de disposer à la fois d’un contrat d’acquisition des paiements et d’un terminal de paiement. Mais qu’est-ce qu’un contrat d’acquisition exactement et comment fonctionne-t-il ?",
+          "url": "https://www.caspeco.com/fr/articles/inlosenavtal-restaurang",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Acquisition des paiements par carte et contrat d’acquisition pour les restaurants",
+          "summary": "Acquisition des paiements par carte et contrat d'acquisition pour restaurant. Le tarif d'un contrat d'acquisition varie selon votre chiffre d'affaires et votre panier moyen.",
+          "url": "https://www.caspeco.com/frbg/articles/acquisition-paiements-carte-contrat-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/inlosenavtal-restaurang",
+        "https://www.caspeco.com/fr/articles/inlosenavtal-restaurang",
+        "https://www.caspeco.com/frbg/articles/acquisition-paiements-carte-contrat-restaurant"
+      ]
+    },
+    {
+      "id": "article-joakim-wiklander",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Är det världens mest expansiva krogkedja?",
+          "summary": "Joakim Wiklander är snutsonen från Sätra som tillsammans med sin bror gjort en expansion ingen trodde var möjlig. Idag är Brödernas en väletablerad restaurangkedja med en omsättning strax söder om en miljard och tankar finns också på en internationell satsning",
+          "url": "https://www.caspeco.com/artiklar/joakim-wiklander",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/joakim-wiklander"
+      ]
+    },
+    {
+      "id": "article-lett",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Norges grönaste restaurangkedja väljer svensk systemleverantör",
+          "summary": "Den norska restaurangkedjan LETT väljer Caspeco som systemleverantör på samtliga enheter. Ett samarbete som inbegriper 19 enheter i både Norge och Sverige",
+          "url": "https://www.caspeco.com/artiklar/lett",
+          "date": "2026-11-18",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/lett"
+      ]
+    },
+    {
+      "id": "article-mertid-caspeco",
+      "topics": [
+        "news",
+        "staff"
+      ],
+      "product_ids": [
+        "product-staff"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Allt du behöver veta om mertid – och hur Caspeco möter de nya kraven",
+          "summary": "Allt du behöver veta om mertid – Caspeco möter de nya kraven. Mertid för deltidsanställda ersätts likvärdigt med övertid.",
+          "url": "https://www.caspeco.com/artiklar/mertid-caspeco",
+          "date": "2026-11-18",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/mertid-caspeco"
+      ]
+    },
+    {
+      "id": "article-modernt-kassasystem-for-restaurang",
+      "topics": [
+        "pos",
+        "news"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Modernt kassasystem för restaurang – en guide",
+          "summary": "Modernt kassasystem för restaurang – en komplett guider. Här går vi igenom hur ett modernt kassasystem fungerar.",
+          "url": "https://www.caspeco.com/artiklar/modernt-kassasystem-for-restaurang",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Moderne kassesystem for restaurant – en guide",
+          "summary": "Moderne kassesystem for restaurant – en komplett guide. Her går vi gjennom hvordan et moderne kassesystem fungerer.",
+          "url": "https://www.caspeco.com/no/artikler/moderne-kassesystem-for-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/modernt-kassasystem-for-restaurang",
+        "https://www.caspeco.com/no/artikler/moderne-kassesystem-for-restaurant"
+      ]
+    },
+    {
+      "id": "article-naked-juicebar",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Caspeco levererar kassasystem till Naked Juicebars 27 franchisetagare",
+          "summary": "Naked Juicebar väljer Caspecos kassasystem efter Leeroys hastiga konkurs. Caspeco kommer tillsammans med sin lojalitetspartner Piggy leverera ett komplett systemstöd gällande kassadrift till Naked Juicebars franchisetagare.",
+          "url": "https://www.caspeco.com/artiklar/naked-juicebar",
+          "date": "2026-11-18",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Caspeco delivers POS system to Naked Juicebars’ 27 franchisees",
+          "summary": "Naked Juicebar chooses Caspeco's POS system after Leeroy's rapid bankruptcy. Caspeco, together with its loyalty partner Piggy, will deliver a complete system support for Naked Juicebar's franchisees.",
+          "url": "https://www.caspeco.com/en/articles/naked-juicebar",
+          "date": "2026-11-24",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Caspeco leverer POS-system til Naked Juicebars’ 27 franchisetakere",
+          "summary": "Naked Juicebar velger Caspecos POS-system etter Leeroys plutselige konkurs. Caspeco, sammen med sin lojalitetspartner Piggy, vil levere en komplett systemstøtte for Naked Juicebars franchisetakeres kassadrift.",
+          "url": "https://www.caspeco.com/no/artikler/naked-juicebar",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/naked-juicebar",
+        "https://www.caspeco.com/en/articles/naked-juicebar",
+        "https://www.caspeco.com/no/artikler/naked-juicebar"
+      ]
+    },
+    {
+      "id": "article-nattsudd-med-johan-jureskog",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Johan Jureskog och hans imperium",
+          "summary": "Johan Jureskog lämnar ingen oberörd. Han har kallat sig en enkel lökhackare från Sumpan men idag har han byggt upp ett mindre imperium med såser grillar och restauranger.",
+          "url": "https://www.caspeco.com/artiklar/nattsudd-med-johan-jureskog",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/nattsudd-med-johan-jureskog"
+      ]
+    },
+    {
+      "id": "article-nya-krav-pa-kassaregister-2027",
+      "topics": [
+        "pos",
+        "news"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Nya krav på kassaregister 2027",
+          "summary": "Nya krav på kassaregister gäller från 1 januari 2027. Har ni Caspeco är ni redan redo – vi har alltid koll på regeländringarna åt er.",
+          "url": "https://www.caspeco.com/artiklar/nya-krav-pa-kassaregister-2027",
+          "date": "2026-12-01",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/nya-krav-pa-kassaregister-2027"
+      ]
+    },
+    {
+      "id": "article-nya-regler-for-mertid-inom-restaurang-och-besoksnaringen",
+      "topics": [
+        "news",
+        "staff"
+      ],
+      "product_ids": [
+        "product-staff"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Nya regler för mertid inom restaurang- och besöksnäringen",
+          "summary": "Mertid för deltidsanställda inom restaurang- och besöksnäringen ersätts likvärdigt med övertid. Så hjälper Caspeco sina kunder.",
+          "url": "https://www.caspeco.com/artiklar/nya-regler-for-mertid-inom-restaurang-och-besoksnaringen",
+          "date": "2026-11-20",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/nya-regler-for-mertid-inom-restaurang-och-besoksnaringen"
+      ]
+    },
+    {
+      "id": "article-oka-personalmotivation",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Intranät i 2023: Tänd motivationens gnista minska kostnader och öka din produktivitet",
+          "summary": "Intranät i 2023: Tänd motivationens gnista, minska kostnader och öka din produktivitet",
+          "url": "https://www.caspeco.com/artiklar/oka-personalmotivation",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/oka-personalmotivation"
+      ]
+    },
+    {
+      "id": "article-olearys-restaurangsystem",
+      "topics": [
+        "news",
+        "press"
+      ],
+      "locales": {
+        "sv": {
+          "title": "O’Learys Groups nya ramavtal ska underlätta för 100-tals enheter världen över",
+          "summary": "Under våren signerade O’Learys Group ett nytt ramavtal med systemleverantören Caspeco. Avtalet ska förse samtliga enheter inom koncernen med ett komplett restaurangsystem.",
+          "url": "https://www.caspeco.com/artiklar/olearys-restaurangsystem",
+          "date": "2026-11-20",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "O’Learys Group picks Caspeco for 120 venues worldwide",
+          "summary": "In the spring, O'Learys Group signed a new framework agreement with the system supplier Caspeco. The agreement will provide all units within the group with a complete restaurant system.",
+          "url": "https://www.caspeco.com/en/articles/olearys-restaurangsystem",
+          "date": "2026-11-19",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "O’Learys Groups nye rammeavtale skal gjøre det enklere for hundrevis av enheter over hele verden",
+          "summary": "O'Learys Group inngikk i vår en ny rammeavtale med systemleverandøren Caspeco. Avtalen innebærer at alle enhetene i konsernet får et komplett restaurantsystem.",
+          "url": "https://www.caspeco.com/no/artikler/olearys-restaurangsystem",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/olearys-restaurangsystem",
+        "https://www.caspeco.com/en/articles/olearys-restaurangsystem",
+        "https://www.caspeco.com/no/artikler/olearys-restaurangsystem"
+      ]
+    },
+    {
+      "id": "article-pinchos-personalsystem",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Restaurangkedjan Pinchos förlänger sitt samarbete med Caspeco",
+          "summary": "Pinchos, en av Sveriges största restaurangkedjor konstaterar nu att de förlänger sitt samarbete med Caspeco. Samarbetet, som sträcker sig tillbaka flera år, har resulterat i ett lönsamt samarbete som parterna nu väljer att för",
+          "url": "https://www.caspeco.com/artiklar/pinchos-personalsystem",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/pinchos-personalsystem"
+      ]
+    },
+    {
+      "id": "article-pontus-frithiof",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Pontus Pontus Pontus!",
+          "summary": "Han började som prao hos Erik Lallerstedt fortsatte som Jan Stenbecks protegé och idag utvecklar han ständigt nya affärskoncept inom sina restauranger.",
+          "url": "https://www.caspeco.com/artiklar/pontus-frithiof",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/pontus-frithiof"
+      ]
+    },
+    {
+      "id": "article-qr-bestallning-i-restaurangen",
+      "topics": [
+        "pos",
+        "profitability",
+        "news",
+        "online-ordering"
+      ],
+      "product_ids": [
+        "product-pos",
+        "product-online-ordering"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Så lyckas du med QR-beställning i restaurangen",
+          "summary": "Idag används QR-beställning i restaurangen för att möta personalbrist, höja effektiviteten och skapa smidigare gästupplevelser.",
+          "url": "https://www.caspeco.com/artiklar/qr-bestallning-i-restaurangen",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Slik lykkes du med QR-bestillinger i restauranten",
+          "summary": "I dag brukes QR-bestilling i restauranten for å møte bemanningsmangel, øke effektiviteten og skape smidigere gjesteopplevelser.",
+          "url": "https://www.caspeco.com/no/artikler/qr-bestilling-i-restauranten",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Comment réussir la mise en place de la commande par QR code dans votre restaurant",
+          "summary": "Aujourd'hui, la commande par QR code en restaurant est utilisée pour faire face à la pénurie de personnel, améliorer l'efficacité et créer une expérience client plus fluide.",
+          "url": "https://www.caspeco.com/fr/articles/qr-bestallning-i-restaurangen",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Comment réussir la mise en place de la commande par QR code dans votre restaurant",
+          "summary": "Aujourd'hui, la commande par QR code en restaurant est utilisée pour faire face à la pénurie de personnel, améliorer l'efficacité et créer une expérience client plus fluide.",
+          "url": "https://www.caspeco.com/frbg/articles/qr-bestallning-i-restaurangen",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Zo lukt QR-bestellen op restaurant",
+          "summary": "Tegenwoordig wordt QR-bestellen in restaurants gebruikt om personeelstekorten op te vangen, de efficiëntie te verhogen en een soepelere gastbeleving te creëren.",
+          "url": "https://www.caspeco.com/nl/artikelen/qr-bestallning-i-restaurangen",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/qr-bestallning-i-restaurangen",
+        "https://www.caspeco.com/no/artikler/qr-bestilling-i-restauranten",
+        "https://www.caspeco.com/fr/articles/qr-bestallning-i-restaurangen",
+        "https://www.caspeco.com/frbg/articles/qr-bestallning-i-restaurangen",
+        "https://www.caspeco.com/nl/artikelen/qr-bestallning-i-restaurangen"
+      ]
+    },
+    {
+      "id": "article-ratt-kassasystem-restaurang",
+      "topics": [
+        "pos",
+        "news"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Välj rätt kassasystem för restaurang",
+          "summary": "Att välja rätt kassasystem för en restaurang är ett viktigt beslut och det finns flera faktorer att överväga för att hitta den bästa lösningen",
+          "url": "https://www.caspeco.com/artiklar/ratt-kassasystem-restaurang",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/ratt-kassasystem-restaurang"
+      ]
+    },
+    {
+      "id": "article-requirements-for-a-restaurant-pos-system",
+      "topics": [
+        "pos",
+        "news"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Vilka krav kan jag ställa på ett kassasystem för restaurang",
+          "summary": "Vilka krav bör jag ha på ett kassasystem för restauranger? Att driva restaurang innebär att hantera många delar samtidigt. Stigande råvaru- och energikostnader, no-shows, hög personalomsättning och ökade förväntningar från gästerna gör det allt viktigare att ha kontroll över verksamheten.",
+          "url": "https://www.caspeco.com/artiklar/vilka-krav-kan-jag-stalla-pa-kassasystem-for-restaurang",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "What requirements can I set for a restaurant POS system",
+          "summary": "What should you require from a restaurant POS system? See which features make your restaurant more efficient – from mobile POS to integrations.",
+          "url": "https://www.caspeco.com/en/articles/requirements-for-a-restaurant-pos-system",
+          "date": "2026-11-20",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Hvilke krav kan jeg stille til et kassesystem for restaurant?",
+          "summary": "Hvilke krav bør du stille til et kassesystem for restaurant? Mobilitet, tilkoblet kjøkken, integrasjoner og helhetsløsning – her er de viktigste punktene.",
+          "url": "https://www.caspeco.com/no/artikler/hvilke-krav-kassesystem-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Quelles exigences avoir envers un système de caisse pour restaurant ?",
+          "summary": "Quelles exigences fixer pour un système de caisse de restaurant ? Mobilité, cuisine connectée, intégrations et solution tout-en-un : les points clés à vérifier.",
+          "url": "https://www.caspeco.com/fr/articles/quelles-exigences-systeme-de-caisse-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Quelles exigences avoir envers un système de caisse pour restaurant ?",
+          "summary": "Quelles exigences fixer pour un système de caisse de restaurant ? Mobilité, cuisine connectée, intégrations et solution tout-en-un : les points clés à vérifier.",
+          "url": "https://www.caspeco.com/frbg/articles/quelles-exigences-systeme-de-caisse-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Welke eisen stel je aan een kassasysteem voor je restaurant?",
+          "summary": "Welke eisen stel je aan een kassasysteem voor je restaurant? Mobiliteit, een verbonden keuken, integraties en een alles-in-één-oplossing: de belangrijkste punten.",
+          "url": "https://www.caspeco.com/nl/artikelen/welke-eisen-kassasysteem-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/vilka-krav-kan-jag-stalla-pa-kassasystem-for-restaurang",
+        "https://www.caspeco.com/en/articles/requirements-for-a-restaurant-pos-system",
+        "https://www.caspeco.com/no/artikler/hvilke-krav-kassesystem-restaurant",
+        "https://www.caspeco.com/fr/articles/quelles-exigences-systeme-de-caisse-restaurant",
+        "https://www.caspeco.com/frbg/articles/quelles-exigences-systeme-de-caisse-restaurant",
+        "https://www.caspeco.com/nl/artikelen/welke-eisen-kassasysteem-restaurant"
+      ]
+    },
+    {
+      "id": "article-sa-forenklar-du-personaladministrationen-pa-din-restaurang-hotell-eller-cafe",
+      "topics": [
+        "news",
+        "profitability",
+        "pos"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Så förenklar du personaladministrationen på din restaurang, hotell eller café",
+          "summary": "Förenkla schemaläggning, onboarding, tidrapportering och lön på restaurang, hotell eller café med ett modernt personalsystem.",
+          "url": "https://www.caspeco.com/artiklar/sa-forenklar-du-personaladministrationen-pa-din-restaurang-hotell-eller-cafe",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Comment simplifier la gestion du personnel dans votre restaurant, hôtel ou café",
+          "summary": "Simplifiez le planning, l’onboarding, le suivi du temps de travail et la paie dans votre restaurant, hôtel ou café grâce à un logiciel de gestion du personnel moderne.",
+          "url": "https://www.caspeco.com/fr/articles/simplifier-gestion-du-personnel-restaurant-hotel-cafe",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Comment simplifier la gestion du personnel dans votre restaurant, hôtel ou café",
+          "summary": "Simplifiez le planning, l’onboarding, le suivi du temps de travail et la paie dans votre restaurant, hôtel ou café grâce à un logiciel de gestion du personnel moderne.",
+          "url": "https://www.caspeco.com/frbg/articles/simplifier-gestion-du-personnel-restaurant-hotel-cafe",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Zo vereenvoudig je het personeelsbeheer in je restaurant, hotel of café",
+          "summary": "Vereenvoudig planning, onboarding, tijdsregistratie en lonen in je restaurant, hotel of café met een modern personeelssysteem.",
+          "url": "https://www.caspeco.com/nl/artikelen/personeelsbeheer-vereenvoudigen-restaurant-hotel-cafe",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/sa-forenklar-du-personaladministrationen-pa-din-restaurang-hotell-eller-cafe",
+        "https://www.caspeco.com/fr/articles/simplifier-gestion-du-personnel-restaurant-hotel-cafe",
+        "https://www.caspeco.com/frbg/articles/simplifier-gestion-du-personnel-restaurant-hotel-cafe",
+        "https://www.caspeco.com/nl/artikelen/personeelsbeheer-vereenvoudigen-restaurant-hotel-cafe"
+      ]
+    },
+    {
+      "id": "article-skejtare-med-hemmakrog-i-danderyd",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Skejtare med hemmakrog i Danderyd",
+          "summary": "David Enmark är skejtaren från Boliden som nu öppnat restaurang i sitt eget hem på ön Tranholmen i Danderyd. Detta samtidigt som hans fru och tonårsbarn lever på övervåningen. Hur är detta möjligt? David at Home är bara en satsning på en lång och brokig resa ständigt på jakt efter något nytt.",
+          "url": "https://www.caspeco.com/artiklar/skejtare-med-hemmakrog-i-danderyd",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/skejtare-med-hemmakrog-i-danderyd"
+      ]
+    },
+    {
+      "id": "article-sommarkrog-tips",
+      "topics": [
+        "profitability",
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Så lyckas du med säsongskrog – kockens bästa tips från Öregrund",
+          "summary": "Med erfarenhet både från köket och verksamheten delar han här sina viktigaste lärdomar för dig som vill lyckas med säsongskrog",
+          "url": "https://www.caspeco.com/artiklar/sommarkrog-tips",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Réussir son restaurant saisonnier : les meilleurs conseils d’un chef à Öregrund",
+          "summary": "Fort de son expérience aussi bien en cuisine que dans la gestion d’établissement, il partage ici les enseignements les plus précieux pour tous ceux qui souhaitent réussir l’exploitation d’un restaurant saisonnier.",
+          "url": "https://www.caspeco.com/fr/articles/sommarkrog-tips",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Réussir son restaurant saisonnier : les meilleurs conseils d’un chef à Öregrund",
+          "summary": "Fort de son expérience aussi bien en cuisine que dans la gestion d’établissement, il partage ici les enseignements les plus précieux pour tous ceux qui souhaitent réussir l’exploitation d’un restaurant saisonnier.",
+          "url": "https://www.caspeco.com/frbg/articles/sommarkrog-tips",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/sommarkrog-tips",
+        "https://www.caspeco.com/fr/articles/sommarkrog-tips",
+        "https://www.caspeco.com/frbg/articles/sommarkrog-tips"
+      ]
+    },
+    {
+      "id": "article-stella",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Michelin-krog möter hämtpizza – Stella omdefinierar den moderna pizzerian",
+          "summary": "Tillsammans med sin partner Danny Falkeman har Jonas och Stella hittat en unik position på marknaden. Med noga utvalda råvaror erbjuder de premiumpizzor för runt hundralappen.",
+          "url": "https://www.caspeco.com/artiklar/stella",
+          "date": "2026-11-18",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Michelin-starred restaurant meets takeaway pizza – Stella redefines the modern pizzeria",
+          "summary": "Together with their partner Danny Falkeman, Jonas and Stella have found a unique position in the market. With carefully selected ingredients, they offer premium pizzas for around a hundred dollars.",
+          "url": "https://www.caspeco.com/en/articles/stella",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Michelin-restaurant møter takeaway-pizza – Stella omdefinerer den moderne pizzeriaen",
+          "summary": "Sammen med partneren Danny Falkeman har Jonas og Stella funnet en unik posisjon i markedet. Ved hjelp av nøye utvalgte ingredienser tilbyr de førsteklasses pizzaer til rundt hundrelappen.",
+          "url": "https://www.caspeco.com/no/artikler/stella",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/stella",
+        "https://www.caspeco.com/en/articles/stella",
+        "https://www.caspeco.com/no/artikler/stella"
+      ]
+    },
+    {
+      "id": "article-svenska-brasserier",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Svenska Brasserier investerar i Caspecos personalsystem.",
+          "summary": "Restaurangkoncernen Svenska Brasserier, moderbolag till några av Sveriges mest välkända restauranger, väljer Caspeco som systemleverantör. Krogimperiet investerar i ny funktionalitet och samlar samtliga restauranger under en leverantör.",
+          "url": "https://www.caspeco.com/artiklar/svenska-brasserier",
+          "date": "2026-11-18",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Svenska Brasserier invests in Caspeco’s personnel system.",
+          "summary": "The restaurant group Svenska Brasserier, parent company of some of Sweden's most well-known restaurants, chooses Caspeco as its system supplier. The restaurant empire invests in new functionality and gathers all restaurants under one supplier.",
+          "url": "https://www.caspeco.com/en/articles/svenska-brasserier",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Svenska Brasserier investerer i Caspecos personalsystem.",
+          "summary": "Restaurantkonsernet Svenska Brasserier, morselskapet til noen av Sveriges mest kjente restauranter, velger Caspeco som systemleverandør. Restaurantimperiet investerer i ny funksjonalitet og samler alle restaurantene under én leverandør.",
+          "url": "https://www.caspeco.com/no/artikler/svenska-brasserier",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/svenska-brasserier",
+        "https://www.caspeco.com/en/articles/svenska-brasserier",
+        "https://www.caspeco.com/no/artikler/svenska-brasserier"
+      ]
+    },
+    {
+      "id": "article-svenska-kocklandslagen",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Ett år kvar till OS – Svenska Kocklandslagen laddar upp med ny samarbetspartner",
+          "summary": "Caspeco Svenska Kocklandslaget och Juniorkocklandslaget inleder ett långsiktigt samarbete. Samarbetet innefattar ett systemstöd som ska hjälpa uppladdningen inför kommande OS-mästerskap 2024.",
+          "url": "https://www.caspeco.com/artiklar/svenska-kocklandslagen",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/svenska-kocklandslagen"
+      ]
+    },
+    {
+      "id": "article-sweden-food-vat-takeout-data",
+      "topics": [
+        "news",
+        "press",
+        "industry-data"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Sänkt livsmedelsmoms driver kraftig beteendeförändring – ny data från Caspeco visar +74% i take away-intäkter",
+          "summary": "Ny data från Caspeco visar att take away-intäkterna ökade 74 % i april 2026 efter sänkt livsmedelsmoms – tydlig beteendeförändring, inte marknadsuppgång.",
+          "url": "https://www.caspeco.com/artiklar/sankt-livsmedelsmoms-take-away-data",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Takeout Revenue +74% After Food VAT Cut",
+          "summary": "New Caspeco data shows takeout revenue surged 74% in April 2026 after Sweden cut food VAT to 6% – a clear behavioral shift, not a market upturn.",
+          "url": "https://www.caspeco.com/en/articles/sweden-food-vat-takeout-data",
+          "date": "2026-11-19",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/sankt-livsmedelsmoms-take-away-data",
+        "https://www.caspeco.com/en/articles/sweden-food-vat-takeout-data"
+      ]
+    },
+    {
+      "id": "article-waynes",
+      "topics": [
+        "news",
+        "press"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Waynes Coffee väljer Caspeco som ny systemleverantör!",
+          "summary": "Caspeco säkrar Waynes driftssystem efter Leeroys plötsliga konkurs. Det står nu klart efter förhandlingar där Caspeco blir ny systemleverantör till Waynes 72 enheter i Sverige i flera år framåt. Båda parter ser positivt på framtiden.",
+          "url": "https://www.caspeco.com/artiklar/waynes",
+          "date": "2026-11-18",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Waynes Coffee chooses Caspeco as new system supplier!",
+          "summary": "Caspeco secures Wayne's operating system after Leery's sudden bankruptcy. This is now clear after negotiations in which Caspeco will be the new system supplier to Wayne's 72 units in Sweden for several years to come. Both parties are positive about the future.",
+          "url": "https://www.caspeco.com/en/articles/waynes",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Waynes Coffee velger Caspeco som ny systemleverandør!",
+          "summary": "Caspeco sikrer Waynes operativsystem etter Leeroys plutselige konkurs. Det er nå klart etter forhandlinger hvor Caspeco blir ny systemleverandør for Waynes 72 enheter i Sverige i flere år fremover. Begge parter ser positivt på fremtiden.",
+          "url": "https://www.caspeco.com/no/artikler/waynes",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/waynes",
+        "https://www.caspeco.com/en/articles/waynes",
+        "https://www.caspeco.com/no/artikler/waynes"
+      ]
+    },
+    {
+      "id": "article-westpay-payment",
+      "topics": [
+        "news",
+        "press"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Westpay ny samarbetspartner",
+          "summary": "Snabba och smidiga betalningar med Westpays nya betalterminaler.",
+          "url": "https://www.caspeco.com/artiklar/westpay-betalning",
+          "date": "2025-01-28",
+          "date_kind": "published"
+        },
+        "en": {
+          "title": "Westpay new partner for swift payment solutions",
+          "summary": "Smooth and simple payments with Westpay.",
+          "url": "https://www.caspeco.com/en/articles/westpay-payment",
+          "date": "2025-01-28",
+          "date_kind": "published"
+        },
+        "no": {
+          "title": "Westpay ny samarbeidspartner for smidige betalingsløsninger",
+          "summary": "Uppsala, Sverige – 28. januar 2025 – Caspeco, en ledende leverandør av systemer for hotell-, restaurant- og opplevelsesindustrien, har inngått et langsiktig partnerskap med Westpay AB, en totalleverandør av fintech- og betalingsløsninger.",
+          "url": "https://www.caspeco.com/no/artikler/westpay-betalning",
+          "date": "2025-01-28",
+          "date_kind": "published"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/westpay-betalning",
+        "https://www.caspeco.com/en/articles/westpay-payment",
+        "https://www.caspeco.com/no/artikler/westpay-betalning"
+      ]
+    },
+    {
+      "id": "article-what-requirements-can-i-set-for-a-restaurant-pos-system",
+      "topics": [
+        "news",
+        "pos"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "en": {
+          "title": "What requirements can I set for a restaurant POS system",
+          "summary": "What should you require from a restaurant POS system? See which features make your restaurant more efficient – from mobile POS to integrations.",
+          "url": "https://www.caspeco.com/en/articles/what-requirements-can-i-set-for-a-restaurant-pos-system",
+          "date": "2026-11-30",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Hvilke krav kan jeg stille til et kassesystem for restaurant?",
+          "summary": "Hvilke krav bør du stille til et kassesystem for restaurant? Mobilitet, tilkoblet kjøkken, integrasjoner og helhetsløsning – her er de viktigste punktene.",
+          "url": "https://www.caspeco.com/no/artikler/hvilke-krav-kan-jeg-stille-til-et-kassesystem-for-restaurant",
+          "date": "2026-11-30",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Quelles exigences avoir envers un système de caisse pour restaurant ?",
+          "summary": "Quelles exigences fixer pour un système de caisse de restaurant ? Mobilité, cuisine connectée, intégrations et solution tout-en-un : les points clés à vérifier.",
+          "url": "https://www.caspeco.com/fr/articles/quelles-exigences-avoir-envers-un-systeme-de-caisse-pour-restaurant",
+          "date": "2026-11-30",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Quelles exigences avoir envers un système de caisse pour restaurant ?",
+          "summary": "Quelles exigences fixer pour un système de caisse de restaurant ? Mobilité, cuisine connectée, intégrations et solution tout-en-un : les points clés à vérifier.",
+          "url": "https://www.caspeco.com/frbg/articles/quelles-exigences-avoir-envers-un-systeme-de-caisse-pour-restaurant",
+          "date": "2026-11-30",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Welke eisen stel je aan een kassasysteem voor je restaurant?",
+          "summary": "Welke eisen stel je aan een kassasysteem voor je restaurant? Mobiliteit, een verbonden keuken, integraties en een alles-in-één-oplossing: de belangrijkste punten.",
+          "url": "https://www.caspeco.com/nl/artikelen/welke-eisen-stel-je-aan-een-kassasysteem-voor-je-restaurant",
+          "date": "2026-11-30",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/en/articles/what-requirements-can-i-set-for-a-restaurant-pos-system",
+        "https://www.caspeco.com/no/artikler/hvilke-krav-kan-jeg-stille-til-et-kassesystem-for-restaurant",
+        "https://www.caspeco.com/fr/articles/quelles-exigences-avoir-envers-un-systeme-de-caisse-pour-restaurant",
+        "https://www.caspeco.com/frbg/articles/quelles-exigences-avoir-envers-un-systeme-de-caisse-pour-restaurant",
+        "https://www.caspeco.com/nl/artikelen/welke-eisen-stel-je-aan-een-kassasysteem-voor-je-restaurant"
+      ]
+    },
+    {
+      "id": "article-what-should-a-modern-pos-system-be-able-to-do",
+      "topics": [
+        "pos",
+        "news",
+        "profitability"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Vad bör ett modernt kassasystem för restauranger klara av?",
+          "summary": "Vad bör ett modernt kassasystem för restauranger klara av? Läs om effektivitet, driftsäkerhet och användarvänlighet, och hur Caspeco levererar det.",
+          "url": "https://www.caspeco.com/artiklar/vad-bor-ett-modernt-kassasystem-klara-av",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "What should a modern restaurant POS system be able to do?",
+          "summary": "What should a modern restaurant POS system be able to do? Read about efficiency, reliability and usability, and how Caspeco delivers it.",
+          "url": "https://www.caspeco.com/en/articles/what-should-a-modern-pos-system-be-able-to-do",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Hva bør et moderne kassesystem for restauranter klare?",
+          "summary": "Hva bør et moderne kassesystem for restauranter klare? Les om effektivitet, driftssikkerhet og brukervennlighet, og hvordan Caspeco leverer det.",
+          "url": "https://www.caspeco.com/no/artikler/moderne-kassesystem-restaurant-krav",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Que doit savoir faire un système de caisse moderne pour restaurant ?",
+          "summary": "Que doit savoir faire un système de caisse moderne pour restaurant ? Efficacité, fiabilité et facilité d’utilisation : découvrez comment Caspeco y répond.",
+          "url": "https://www.caspeco.com/fr/articles/systeme-de-caisse-moderne-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Que doit savoir faire un système de caisse moderne pour restaurant ?",
+          "summary": "Que doit savoir faire un système de caisse moderne pour restaurant ? Efficacité, fiabilité et facilité d’utilisation : découvrez comment Caspeco y répond.",
+          "url": "https://www.caspeco.com/frbg/articles/systeme-de-caisse-moderne-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Wat moet een modern kassasysteem voor restaurants kunnen?",
+          "summary": "Wat moet een modern kassasysteem voor restaurants kunnen? Efficiëntie, betrouwbaarheid en gebruiksgemak: ontdek hoe Caspeco dat waarmaakt.",
+          "url": "https://www.caspeco.com/nl/artikelen/modern-kassasysteem-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/vad-bor-ett-modernt-kassasystem-klara-av",
+        "https://www.caspeco.com/en/articles/what-should-a-modern-pos-system-be-able-to-do",
+        "https://www.caspeco.com/no/artikler/moderne-kassesystem-restaurant-krav",
+        "https://www.caspeco.com/fr/articles/systeme-de-caisse-moderne-restaurant",
+        "https://www.caspeco.com/frbg/articles/systeme-de-caisse-moderne-restaurant",
+        "https://www.caspeco.com/nl/artikelen/modern-kassasysteem-restaurant"
+      ]
+    },
+    {
+      "id": "article-which-card-terminal-is-cheapest-for-my-restaurant",
+      "topics": [
+        "pos",
+        "news"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Vilken kortterminal är billigast för min restaurang?",
+          "summary": "Vilken kortterminal är billigast för din restaurang? Fokusera på avgifter och funktioner, inte bara priset. Se vad du bör tänka på innan du väljer.",
+          "url": "https://www.caspeco.com/artiklar/vilken-kortterminal-ar-billigast-for-min-restaurang",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Which card terminal is the cheapest for my restaurant?",
+          "summary": "Which card terminal is the cheapest for your restaurant? Focus on fees and features, not just the price. See what to consider before you choose.",
+          "url": "https://www.caspeco.com/en/articles/which-card-terminal-is-cheapest-for-my-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Hvilken betalingsterminal er billigst for restauranten min?",
+          "summary": "Hvilken betalingsterminal er billigst for restauranten din? Fokuser på gebyrer og funksjoner, ikke bare prisen. Se hva du bør tenke på før du velger.",
+          "url": "https://www.caspeco.com/no/artikler/billigste-betalingsterminal-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Quel terminal de paiement est le moins cher pour mon restaurant ?",
+          "summary": "Quel terminal de paiement est le moins cher pour votre restaurant ? Regardez les frais et les fonctionnalités, pas seulement le prix. Ce qu’il faut vérifier avant de choisir.",
+          "url": "https://www.caspeco.com/fr/articles/terminal-de-paiement-le-moins-cher-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Quel terminal de paiement est le moins cher pour mon restaurant ?",
+          "summary": "Quel terminal de paiement est le moins cher pour votre restaurant ? Regardez les frais et les fonctionnalités, pas seulement le prix. Ce qu’il faut vérifier avant de choisir.",
+          "url": "https://www.caspeco.com/frbg/articles/terminal-de-paiement-le-moins-cher-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Welke betaalterminal is het goedkoopst voor mijn restaurant?",
+          "summary": "Welke betaalterminal is het goedkoopst voor je restaurant? Kijk naar kosten en functies, niet alleen naar de prijs. Hierop let je voor je kiest.",
+          "url": "https://www.caspeco.com/nl/artikelen/goedkoopste-betaalterminal-restaurant",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/vilken-kortterminal-ar-billigast-for-min-restaurang",
+        "https://www.caspeco.com/en/articles/which-card-terminal-is-cheapest-for-my-restaurant",
+        "https://www.caspeco.com/no/artikler/billigste-betalingsterminal-restaurant",
+        "https://www.caspeco.com/fr/articles/terminal-de-paiement-le-moins-cher-restaurant",
+        "https://www.caspeco.com/frbg/articles/terminal-de-paiement-le-moins-cher-restaurant",
+        "https://www.caspeco.com/nl/artikelen/goedkoopste-betaalterminal-restaurant"
+      ]
+    },
+    {
+      "id": "article-which-integrations-are-important-for-modern-restaurants",
+      "topics": [
+        "news",
+        "staff",
+        "integrations",
+        "pos",
+        "profitability"
+      ],
+      "product_ids": [
+        "product-staff",
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Vilka integrationer är viktiga för moderna restauranger?",
+          "summary": "Det är mycket administration när du driver restaurang: från att ha koll på bokningar till att lägga personalscheman, lageruppföljning och mer.",
+          "url": "https://www.caspeco.com/artiklar/vilka-integrationer-ar-viktiga-for-moderna-restauranger",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Which integrations are important for modern restaurants?",
+          "summary": "Running a restaurant involves a lot of admin: from keeping track of bookings to building staff schedules, monitoring inventory and more.",
+          "url": "https://www.caspeco.com/en/articles/which-integrations-are-important-for-modern-restaurants",
+          "date": "2026-11-20",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Hvilke integrasjoner er viktige for moderne restauranter?",
+          "summary": "Det er mye administrasjon når du driver restaurant: bordbestillinger, vaktplaner, lageroppfølging og mer. Her er de viktigste integrasjonene.",
+          "url": "https://www.caspeco.com/no/artikler/viktige-integrasjoner-moderne-restauranter",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Quelles intégrations sont importantes pour les restaurants modernes ?",
+          "summary": "Gérer un restaurant implique beaucoup d’administration : réservations, plannings, suivi des stocks et plus encore. Voici les intégrations les plus importantes.",
+          "url": "https://www.caspeco.com/fr/articles/integrations-importantes-restaurants-modernes",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Quelles intégrations sont importantes pour les restaurants modernes ?",
+          "summary": "Gérer un restaurant implique beaucoup d’administration : réservations, plannings, suivi des stocks et plus encore. Voici les intégrations les plus importantes.",
+          "url": "https://www.caspeco.com/frbg/articles/integrations-importantes-restaurants-modernes",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Welke integraties zijn belangrijk voor moderne restaurants?",
+          "summary": "Een restaurant runnen brengt veel administratie met zich mee: reservaties, roosters, voorraadbeheer en meer. Dit zijn de belangrijkste integraties.",
+          "url": "https://www.caspeco.com/nl/artikelen/belangrijke-integraties-moderne-restaurants",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/vilka-integrationer-ar-viktiga-for-moderna-restauranger",
+        "https://www.caspeco.com/en/articles/which-integrations-are-important-for-modern-restaurants",
+        "https://www.caspeco.com/no/artikler/viktige-integrasjoner-moderne-restauranter",
+        "https://www.caspeco.com/fr/articles/integrations-importantes-restaurants-modernes",
+        "https://www.caspeco.com/frbg/articles/integrations-importantes-restaurants-modernes",
+        "https://www.caspeco.com/nl/artikelen/belangrijke-integraties-moderne-restaurants"
+      ]
+    },
+    {
+      "id": "article-which-pos-system-do-restaurants-use",
+      "topics": [
+        "pos"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Vilket kassasystem använder restauranger",
+          "summary": "Vilket kassasystem passar din restaurang bäst? Få en snabb överblick här, med länkar till fördjupning inom varje område. Boka en demo idag.",
+          "url": "https://www.caspeco.com/artiklar/vilket-kassasystem-anvander-restauranger",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Which POS system do restaurants use",
+          "summary": "Which POS system suits your restaurant best? Get a quick overview here, with links to in-depth articles on each topic. Book a demo today.",
+          "url": "https://www.caspeco.com/en/articles/which-pos-system-do-restaurants-use",
+          "date": "2026-11-24",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Hvilket kassesystem bruker restauranter?",
+          "summary": "Hvilket kassesystem passer best for restauranten din? Få en rask oversikt her, med lenker til fordypning innen hvert område. Book en demo i dag.",
+          "url": "https://www.caspeco.com/no/artikler/hvilket-kassesystem-bruker-restauranter",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Quel système de caisse utilisent les restaurants ?",
+          "summary": "Quel système de caisse convient le mieux à votre restaurant ? Un aperçu rapide, avec des liens pour approfondir chaque sujet. Réservez une démo dès aujourd’hui.",
+          "url": "https://www.caspeco.com/fr/articles/quel-systeme-de-caisse-enregistreuse-utilisent-les-restaurants",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Quel système de caisse utilisent les restaurants ?",
+          "summary": "Quel système de caisse convient le mieux à votre restaurant ? Un aperçu rapide, avec des liens pour approfondir chaque sujet. Réservez une démo dès aujourd’hui.",
+          "url": "https://www.caspeco.com/frbg/articles/quel-systeme-de-caisse-enregistreuse-utilisent-les-restaurants",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Welk kassasysteem gebruiken restaurants?",
+          "summary": "Welk kassasysteem past het best bij je restaurant? Een snel overzicht, met links om elk onderwerp verder uit te diepen. Boek vandaag nog een demo.",
+          "url": "https://www.caspeco.com/nl/artikelen/welk-kassasysteem-gebruiken-restaurants",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/vilket-kassasystem-anvander-restauranger",
+        "https://www.caspeco.com/en/articles/which-pos-system-do-restaurants-use",
+        "https://www.caspeco.com/no/artikler/hvilket-kassesystem-bruker-restauranter",
+        "https://www.caspeco.com/fr/articles/quel-systeme-de-caisse-enregistreuse-utilisent-les-restaurants",
+        "https://www.caspeco.com/frbg/articles/quel-systeme-de-caisse-enregistreuse-utilisent-les-restaurants",
+        "https://www.caspeco.com/nl/artikelen/welk-kassasysteem-gebruiken-restaurants"
+      ]
+    },
+    {
+      "id": "article-which-pos-system-do-restaurants-use-today",
+      "topics": [
+        "pos",
+        "news",
+        "profitability"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Vilket kassasystem använder restauranger idag?",
+          "summary": "Vilket kassasystem använder restauranger? Läs vad som gör ett kassasystem anpassat för restaurang och hur Caspeco hjälper dig växa.",
+          "url": "https://www.caspeco.com/artiklar/vilket-kassasystem-anvander-restauranger-idag",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Which POS system do restaurants use today?",
+          "summary": "Which POS system do restaurants use? Find out what makes a POS system built for restaurants and how Caspeco helps you grow.",
+          "url": "https://www.caspeco.com/en/articles/which-pos-system-do-restaurants-use-today",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Hvilket kassesystem bruker restauranter i dag?",
+          "summary": "Hvilket kassesystem bruker restauranter? Les hva som gjør et kassesystem tilpasset restaurant, og hvordan Caspeco hjelper deg å vokse.",
+          "url": "https://www.caspeco.com/no/artikler/hvilket-kassesystem-bruker-restauranter-i-dag",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Quel système de caisse utilisent les restaurants aujourd’hui ?",
+          "summary": "Quel système de caisse utilisent les restaurants ? Découvrez ce qui rend un système de caisse adapté à la restauration et comment Caspeco vous aide à grandir.",
+          "url": "https://www.caspeco.com/fr/articles/quel-systeme-de-caisse-utilisent-les-restaurants-aujourdhui",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Quel système de caisse utilisent les restaurants aujourd’hui ?",
+          "summary": "Quel système de caisse utilisent les restaurants ? Découvrez ce qui rend un système de caisse adapté à la restauration et comment Caspeco vous aide à grandir.",
+          "url": "https://www.caspeco.com/frbg/articles/quel-systeme-de-caisse-utilisent-les-restaurants-aujourdhui",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Welk kassasysteem gebruiken restaurants vandaag?",
+          "summary": "Welk kassasysteem gebruiken restaurants? Ontdek wat een kassasysteem geschikt maakt voor de horeca en hoe Caspeco je helpt groeien.",
+          "url": "https://www.caspeco.com/nl/artikelen/welk-kassasysteem-gebruiken-restaurants-vandaag",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/vilket-kassasystem-anvander-restauranger-idag",
+        "https://www.caspeco.com/en/articles/which-pos-system-do-restaurants-use-today",
+        "https://www.caspeco.com/no/artikler/hvilket-kassesystem-bruker-restauranter-i-dag",
+        "https://www.caspeco.com/fr/articles/quel-systeme-de-caisse-utilisent-les-restaurants-aujourdhui",
+        "https://www.caspeco.com/frbg/articles/quel-systeme-de-caisse-utilisent-les-restaurants-aujourdhui",
+        "https://www.caspeco.com/nl/artikelen/welk-kassasysteem-gebruiken-restaurants-vandaag"
+      ]
+    },
+    {
+      "id": "article-which-pos-system-is-best-for-restaurants",
+      "topics": [
+        "pos",
+        "news"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Vilket kassasystem för restaurang är bäst",
+          "summary": "Caspecos kassasystem är bäst för restauranger med bordsservering och restaurangkedjor med flera enheter.",
+          "url": "https://www.caspeco.com/artiklar/vilket-kassasystem-for-restaurang-ar-bast",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Which POS system is best for restaurants",
+          "summary": "Caspeco's POS system is best for restaurants with table service and restaurant chains with multiple locations.",
+          "url": "https://www.caspeco.com/en/articles/which-pos-system-is-best-for-restaurants",
+          "date": "2026-11-20",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Hvilket kassesystem er best for restauranter?",
+          "summary": "Caspecos kassesystem er best for restauranter med bordservering og restaurantkjeder med flere enheter.",
+          "url": "https://www.caspeco.com/no/artikler/hvilket-kassesystem-er-best-for-restauranter",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Quel système de caisse pour restaurant est le meilleur ?",
+          "summary": "Le système de caisse Caspeco est idéal pour les restaurants avec service à table et les chaînes de restaurants avec plusieurs établissements.",
+          "url": "https://www.caspeco.com/fr/articles/quel-systeme-de-caisse-pour-restaurant-est-le-meilleur",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Quel système de caisse pour restaurant est le meilleur ?",
+          "summary": "Le système de caisse Caspeco est idéal pour les restaurants avec service à table et les chaînes de restaurants avec plusieurs établissements.",
+          "url": "https://www.caspeco.com/frbg/articles/quel-systeme-de-caisse-pour-restaurant-est-le-meilleur",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Welk kassasysteem is het beste voor restaurants?",
+          "summary": "Het kassasysteem van Caspeco is ideaal voor restaurants met tafelbediening en restaurantketens met meerdere vestigingen.",
+          "url": "https://www.caspeco.com/nl/artikelen/welk-kassasysteem-is-het-beste-voor-restaurants",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/vilket-kassasystem-for-restaurang-ar-bast",
+        "https://www.caspeco.com/en/articles/which-pos-system-is-best-for-restaurants",
+        "https://www.caspeco.com/no/artikler/hvilket-kassesystem-er-best-for-restauranter",
+        "https://www.caspeco.com/fr/articles/quel-systeme-de-caisse-pour-restaurant-est-le-meilleur",
+        "https://www.caspeco.com/frbg/articles/quel-systeme-de-caisse-pour-restaurant-est-le-meilleur",
+        "https://www.caspeco.com/nl/artikelen/welk-kassasysteem-is-het-beste-voor-restaurants"
+      ]
+    },
+    {
+      "id": "article-which-pos-system-is-the-best-today",
+      "topics": [
+        "pos",
+        "news"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Vilket kassasystem för restaurang är bäst i driften?",
+          "summary": "Vilket kassasystem för restaurang är bäst? Se vad som kännetecknar ett bra system och varför Caspeco samlar kassa, personal och analys på ett ställe.",
+          "url": "https://www.caspeco.com/artiklar/vilket-kassasystem-for-restaurang-ar-bast-i-driften",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "en": {
+          "title": "Which restaurant POS system is best today",
+          "summary": "Choosing the right POS system is a strategic decision. It affects everything from how you take payments to how you schedule staff, analyse sales and build relationships with guests. The best system is one that both simplifies everyday work and helps you grow your business.",
+          "url": "https://www.caspeco.com/en/articles/which-pos-system-is-the-best-today",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "no": {
+          "title": "Hvilket kassasystem for restaurant er best?",
+          "summary": "Hvilket kassasystem for restaurant er best? Se hva som kjennetegner et godt system, og hvorfor Caspeco samler kasse, personal og analyse på ett sted.",
+          "url": "https://www.caspeco.com/no/artikler/hvilket-kassasystem-for-restaurant-er-best",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "fr": {
+          "title": "Quel système de caisse pour restaurant est le meilleur au quotidien ?",
+          "summary": "Quel est le meilleur système de caisse pour restaurant ? Découvrez ce qui caractérise un bon système et pourquoi Caspeco réunit caisse, personnel et analyse.",
+          "url": "https://www.caspeco.com/fr/articles/meilleur-systeme-de-caisse-restaurant-quotidien",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "frbg": {
+          "title": "Quel système de caisse pour restaurant est le meilleur au quotidien ?",
+          "summary": "Quel est le meilleur système de caisse pour restaurant ? Découvrez ce qui caractérise un bon système et pourquoi Caspeco réunit caisse, personnel et analyse.",
+          "url": "https://www.caspeco.com/frbg/articles/meilleur-systeme-de-caisse-restaurant-quotidien",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        },
+        "nl": {
+          "title": "Welk kassasysteem voor restaurants is het beste in de dagelijkse werking?",
+          "summary": "Welk kassasysteem is het beste voor je restaurant? Ontdek wat een goed systeem kenmerkt en waarom Caspeco kassa, personeel en analyse samenbrengt.",
+          "url": "https://www.caspeco.com/nl/artikelen/beste-kassasysteem-restaurant-dagelijkse-werking",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/vilket-kassasystem-for-restaurang-ar-bast-i-driften",
+        "https://www.caspeco.com/en/articles/which-pos-system-is-the-best-today",
+        "https://www.caspeco.com/no/artikler/hvilket-kassasystem-for-restaurant-er-best",
+        "https://www.caspeco.com/fr/articles/meilleur-systeme-de-caisse-restaurant-quotidien",
+        "https://www.caspeco.com/frbg/articles/meilleur-systeme-de-caisse-restaurant-quotidien",
+        "https://www.caspeco.com/nl/artikelen/beste-kassasysteem-restaurant-dagelijkse-werking"
+      ]
+    },
+    {
+      "id": "article-artificiell-intelligens-ai-hjalper-sanka-personalkostnader",
+      "topics": [
+        "news"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Artificiell intelligens (AI) hjälper sänka personalkostnader",
+          "summary": "Caspeco satsar på artificiell intelligens och hjälper till en början kunder inom restaurangbranschen att sänka personalkostnader genom att prognostisera efterfrågan med hjälp av intelligenta prognoser i ett nytt partnerskap med Binary Brains.",
+          "url": "https://www.caspeco.com/artiklar/artificiell-intelligens-ai-hjalper-sanka-personalkostnader-genom-att-forutse-efterfragan-2",
+          "date": "2026-10-31",
+          "date_kind": "lastmod"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/artiklar/artificiell-intelligens-ai-hjalper-sanka-personalkostnader-genom-att-forutse-efterfragan-2"
+      ]
+    }
+  ]
+}

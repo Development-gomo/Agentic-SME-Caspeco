@@ -1,0 +1,1782 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "generated_at": "2026-12-02T12:00:00Z",
+    "sources": [
+      "https://www.caspeco.com/sitemap.xml",
+      "https://www.caspeco.com/integrationer",
+      "https://www.caspeco.com/en/integrations",
+      "https://www.caspeco.com/no/integrationer",
+      "https://www.caspeco.com/fr/integrations",
+      "https://www.caspeco.com/frbg/integrations",
+      "https://www.caspeco.com/nl/integraties",
+      "https://www.caspeco.com/partner-category/bokforing",
+      "https://www.caspeco.com/partner-category/delivery",
+      "https://www.caspeco.com/partner-category/erp",
+      "https://www.caspeco.com/partner-category/fakturering",
+      "https://www.caspeco.com/partner-category/hardvara",
+      "https://www.caspeco.com/partner-category/hotell",
+      "https://www.caspeco.com/partner-category/inkop",
+      "https://www.caspeco.com/partner-category/inlosenavtal",
+      "https://www.caspeco.com/partner-category/inventering",
+      "https://www.caspeco.com/partner-category/konsultation",
+      "https://www.caspeco.com/partner-category/lojalitet",
+      "https://www.caspeco.com/partner-category/ovriga-partners",
+      "https://www.caspeco.com/partner-category/personal",
+      "https://www.caspeco.com/partner-category/pos",
+      "https://www.caspeco.com/partner-category/pos-till-analys",
+      "https://www.caspeco.com/en/partner-category/acquiring-agreement",
+      "https://www.caspeco.com/en/partner-category/consultation",
+      "https://www.caspeco.com/en/partner-category/delivery-en",
+      "https://www.caspeco.com/en/partner-category/erp-en",
+      "https://www.caspeco.com/en/partner-category/financial-services",
+      "https://www.caspeco.com/en/partner-category/hardware",
+      "https://www.caspeco.com/en/partner-category/hotel",
+      "https://www.caspeco.com/en/partner-category/other-partners",
+      "https://www.caspeco.com/en/partner-category/ovriga-partners",
+      "https://www.caspeco.com/en/partner-category/personal",
+      "https://www.caspeco.com/en/partner-category/pos-en",
+      "https://www.caspeco.com/en/partner-category/pos-to-analytics",
+      "https://www.caspeco.com/en/partner-category/staff-personnel",
+      "https://www.caspeco.com/no/partner-category/betalinger",
+      "https://www.caspeco.com/no/partner-category/delivery-no",
+      "https://www.caspeco.com/no/partner-category/fakturering-no",
+      "https://www.caspeco.com/no/partner-category/hotell-no",
+      "https://www.caspeco.com/no/partner-category/inlosningsavtale",
+      "https://www.caspeco.com/no/partner-category/innkjop",
+      "https://www.caspeco.com/no/partner-category/inversion",
+      "https://www.caspeco.com/no/partner-category/lojalitet-no",
+      "https://www.caspeco.com/no/partner-category/maskinvare",
+      "https://www.caspeco.com/no/partner-category/ovriga-partners-no",
+      "https://www.caspeco.com/no/partner-category/ovrige-partnere",
+      "https://www.caspeco.com/no/partner-category/personal-no",
+      "https://www.caspeco.com/no/partner-category/personale",
+      "https://www.caspeco.com/no/partner-category/pos-no",
+      "https://www.caspeco.com/no/partner-category/pos-til-analyse-2",
+      "https://www.caspeco.com/partner/todolo",
+      "https://www.caspeco.com/partner/softpay",
+      "https://www.caspeco.com/partner/deliverect-leverans",
+      "https://www.caspeco.com/partner/bjorn-lunden",
+      "https://www.caspeco.com/partner/leat",
+      "https://www.caspeco.com/partner/paytrim",
+      "https://www.caspeco.com/partner/westpay",
+      "https://www.caspeco.com/partner/heynow-kassa",
+      "https://www.caspeco.com/partner/fortnox-ekonomisystem",
+      "https://www.caspeco.com/partner/apple-hardvara",
+      "https://www.caspeco.com/partner/jobboffice-kassa",
+      "https://www.caspeco.com/partner/kivra",
+      "https://www.caspeco.com/partner/tripletex",
+      "https://www.caspeco.com/partner/purspot",
+      "https://www.caspeco.com/partner/ziik",
+      "https://www.caspeco.com/partner/oracle-kassa",
+      "https://www.caspeco.com/partner/sverigekassan",
+      "https://www.caspeco.com/partner/ubereats-leverans",
+      "https://www.caspeco.com/partner/kdr-stavanger-kassa",
+      "https://www.caspeco.com/partner/xite-natverk",
+      "https://www.caspeco.com/partner/hotsoft-hotellsystem",
+      "https://www.caspeco.com/partner/rebnis-hotellsystem",
+      "https://www.caspeco.com/partner/pubq-kassa",
+      "https://www.caspeco.com/partner/sms-scandinavia-kassa",
+      "https://www.caspeco.com/partner/trivec-kassa",
+      "https://www.caspeco.com/partner/hogia",
+      "https://www.caspeco.com/partner/es-kassa",
+      "https://www.caspeco.com/partner/truepos-kassa",
+      "https://www.caspeco.com/partner/tickster-evenemang",
+      "https://www.caspeco.com/partner/winpos-kassa",
+      "https://www.caspeco.com/partner/izettle-kassa",
+      "https://www.caspeco.com/partner/ancon-kassa",
+      "https://www.caspeco.com/partner/weiq-kassa",
+      "https://www.caspeco.com/partner/swedbank-betalning",
+      "https://www.caspeco.com/partner/elavon-betalning",
+      "https://www.caspeco.com/partner/icg-nordic-kassa",
+      "https://www.caspeco.com/partner/verifone-betalning",
+      "https://www.caspeco.com/partner/opera-cloud-hotellsystem",
+      "https://www.caspeco.com/partner/pinchos-integration",
+      "https://www.caspeco.com/partner/scrive-e-signering",
+      "https://www.caspeco.com/partner/spectra-hotellsystem",
+      "https://www.caspeco.com/partner/arbetsgivarintyg-nu-personal",
+      "https://www.caspeco.com/partner/oracle-suite8-hotellsystem",
+      "https://www.caspeco.com/partner/qvanti-inkop",
+      "https://www.caspeco.com/partner/accubar-inventering",
+      "https://www.caspeco.com/partner/open-kassa",
+      "https://www.caspeco.com/partner/preopening-konsultation",
+      "https://www.caspeco.com/partner/foodora-leverans",
+      "https://www.caspeco.com/partner/baemingo-kassa",
+      "https://www.caspeco.com/en/partner/todolo",
+      "https://www.caspeco.com/en/partner/softpay",
+      "https://www.caspeco.com/en/partner/westpay",
+      "https://www.caspeco.com/en/partner/heynow-pos",
+      "https://www.caspeco.com/en/partner/jobboffice-pos",
+      "https://www.caspeco.com/en/partner/apple-hardware",
+      "https://www.caspeco.com/en/partner/fortnox-financial-system",
+      "https://www.caspeco.com/en/partner/kivra",
+      "https://www.caspeco.com/en/partner/purspot",
+      "https://www.caspeco.com/en/partner/tripletex",
+      "https://www.caspeco.com/en/partner/ziik",
+      "https://www.caspeco.com/en/partner/sverigekassan",
+      "https://www.caspeco.com/en/partner/oracle-pos",
+      "https://www.caspeco.com/en/partner/visbook-hotel-system",
+      "https://www.caspeco.com/en/partner/maitres-bokning",
+      "https://www.caspeco.com/en/partner/kdr-stavanger-kassa",
+      "https://www.caspeco.com/en/partner/ubereats-delivery",
+      "https://www.caspeco.com/en/partner/xite-network",
+      "https://www.caspeco.com/en/partner/infor-hotel-system",
+      "https://www.caspeco.com/en/partner/hotsoft-hotel-system",
+      "https://www.caspeco.com/en/partner/rebnis-hotel-system",
+      "https://www.caspeco.com/en/partner/pubq-pos",
+      "https://www.caspeco.com/en/partner/sms-scandinavia-pos",
+      "https://www.caspeco.com/en/partner/hogia",
+      "https://www.caspeco.com/en/partner/trivec-pos",
+      "https://www.caspeco.com/en/partner/truepos-pos",
+      "https://www.caspeco.com/en/partner/es-pos",
+      "https://www.caspeco.com/en/partner/tickster-event",
+      "https://www.caspeco.com/en/partner/winpos-pos",
+      "https://www.caspeco.com/en/partner/izettle-pos",
+      "https://www.caspeco.com/en/partner/weiq-pos",
+      "https://www.caspeco.com/en/partner/ancon-pos",
+      "https://www.caspeco.com/en/partner/bambora-betalning",
+      "https://www.caspeco.com/en/partner/swedbank-pay",
+      "https://www.caspeco.com/en/partner/icg-nordic-pos",
+      "https://www.caspeco.com/en/partner/elavon-pay",
+      "https://www.caspeco.com/en/partner/opera-cloud-hotel-system",
+      "https://www.caspeco.com/en/partner/verifone-pay",
+      "https://www.caspeco.com/en/partner/pinchos-integration",
+      "https://www.caspeco.com/en/partner/scrive-e-sign",
+      "https://www.caspeco.com/en/partner/arbetsgivarintyg-nu-personal",
+      "https://www.caspeco.com/en/partner/spectra-hotel-system",
+      "https://www.caspeco.com/en/partner/oracle-suite8-hotel-system",
+      "https://www.caspeco.com/en/partner/deliverect-delivery",
+      "https://www.caspeco.com/en/partner/qvanti-purchasing",
+      "https://www.caspeco.com/en/partner/accubar-inversion",
+      "https://www.caspeco.com/en/partner/open-pos",
+      "https://www.caspeco.com/en/partner/foodora-delivery",
+      "https://www.caspeco.com/en/partner/preopening-consultation",
+      "https://www.caspeco.com/en/partner/baemingo-pos",
+      "https://www.caspeco.com/no/partner/todolo",
+      "https://www.caspeco.com/no/partner/softpay",
+      "https://www.caspeco.com/no/partner/wolt",
+      "https://www.caspeco.com/no/partner/bazaro",
+      "https://www.caspeco.com/no/partner/leat",
+      "https://www.caspeco.com/no/partner/edda",
+      "https://www.caspeco.com/no/partner/vinify",
+      "https://www.caspeco.com/no/partner/stockifi",
+      "https://www.caspeco.com/no/partner/unimicro",
+      "https://www.caspeco.com/no/partner/tripletex",
+      "https://www.caspeco.com/no/partner/poweroffice-go",
+      "https://www.caspeco.com/no/partner/westpay",
+      "https://www.caspeco.com/no/partner/bankaxept",
+      "https://www.caspeco.com/no/partner/lightspeed",
+      "https://www.caspeco.com/no/partner/apple-maskinvare",
+      "https://www.caspeco.com/no/partner/ziik",
+      "https://www.caspeco.com/no/partner/oracle-kassa",
+      "https://www.caspeco.com/no/partner/visbook-hotellsystem",
+      "https://www.caspeco.com/no/partner/kdr-stavanger-kassa",
+      "https://www.caspeco.com/no/partner/noll7noll",
+      "https://www.caspeco.com/no/partner/infor-hotellsystem",
+      "https://www.caspeco.com/no/partner/hotsoft-hotellsystem",
+      "https://www.caspeco.com/no/partner/sms-scandinavia-kassa",
+      "https://www.caspeco.com/no/partner/trivec-kassa",
+      "https://www.caspeco.com/no/partner/es-kassa",
+      "https://www.caspeco.com/no/partner/winpos-kassa",
+      "https://www.caspeco.com/no/partner/izettle-kassa",
+      "https://www.caspeco.com/no/partner/ancon-kassa",
+      "https://www.caspeco.com/no/partner/swedbank-betaling",
+      "https://www.caspeco.com/no/partner/elavon-betaling",
+      "https://www.caspeco.com/no/partner/opera-cloud-hotellsystem",
+      "https://www.caspeco.com/no/partner/verifone-betaling",
+      "https://www.caspeco.com/no/partner/scrive-e-signering",
+      "https://www.caspeco.com/no/partner/pinchos-integrasjon",
+      "https://www.caspeco.com/no/partner/spectra-hotellsystem",
+      "https://www.caspeco.com/no/partner/oracle-suite8-hotellsystem",
+      "https://www.caspeco.com/no/partner/deliverect-leveranse",
+      "https://www.caspeco.com/no/partner/accubar-inventering",
+      "https://www.caspeco.com/no/partner/qvanti-innkjop",
+      "https://www.caspeco.com/no/partner/open-kassa",
+      "https://www.caspeco.com/no/partner/foodora-leveranse",
+      "https://www.caspeco.com/no/partner/baemingo-kassa"
+    ]
+  },
+  "items": [
+    {
+      "id": "integration-accubar",
+      "category_ids": [
+        "integration-category-inventory"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Accubar",
+          "summary": "Integration mellan Caspeco och Accubar (kategori: Inventering).",
+          "url": "https://www.caspeco.com/partner/accubar-inventering"
+        },
+        "en": {
+          "name": "Accubar",
+          "summary": "Integration between Caspeco and Accubar.",
+          "url": "https://www.caspeco.com/en/partner/accubar-inversion"
+        },
+        "no": {
+          "name": "Accubar",
+          "summary": "Integrasjon mellom Caspeco og Accubar (kategori: Inversion).",
+          "url": "https://www.caspeco.com/no/partner/accubar-inventering"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/accubar-inventering",
+        "https://www.caspeco.com/en/partner/accubar-inversion",
+        "https://www.caspeco.com/no/partner/accubar-inventering"
+      ]
+    },
+    {
+      "id": "integration-ancon",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Ancon",
+          "summary": "Integration mellan Caspeco och Ancon (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/ancon-kassa"
+        },
+        "en": {
+          "name": "Ancon",
+          "summary": "Integration between Caspeco and Ancon (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/ancon-pos"
+        },
+        "no": {
+          "name": "Ancon",
+          "summary": "Integrasjon mellom Caspeco og Ancon (kategori: POS til Analyse).",
+          "url": "https://www.caspeco.com/no/partner/ancon-kassa"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/ancon-kassa",
+        "https://www.caspeco.com/en/partner/ancon-pos",
+        "https://www.caspeco.com/no/partner/ancon-kassa"
+      ]
+    },
+    {
+      "id": "integration-apple",
+      "category_ids": [
+        "integration-category-hardware"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Apple",
+          "summary": "Integration mellan Caspeco och Apple (kategori: Hårdvara).",
+          "url": "https://www.caspeco.com/partner/apple-hardvara"
+        },
+        "en": {
+          "name": "Apple",
+          "summary": "Integration between Caspeco and Apple (category: Hardware).",
+          "url": "https://www.caspeco.com/en/partner/apple-hardware"
+        },
+        "no": {
+          "name": "Apple",
+          "summary": "Integrasjon mellom Caspeco og Apple (kategori: Maskinvare).",
+          "url": "https://www.caspeco.com/no/partner/apple-maskinvare"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/apple-hardvara",
+        "https://www.caspeco.com/en/partner/apple-hardware",
+        "https://www.caspeco.com/no/partner/apple-maskinvare"
+      ]
+    },
+    {
+      "id": "integration-arbetsgivarintyg-nu",
+      "category_ids": [
+        "integration-category-staff"
+      ],
+      "product_ids": [
+        "product-staff"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Arbetsgivarintyg.nu",
+          "summary": "Integration mellan Caspeco och Arbetsgivarintyg.nu (kategori: Personal).",
+          "url": "https://www.caspeco.com/partner/arbetsgivarintyg-nu-personal"
+        },
+        "en": {
+          "name": "Arbetsgivarintyg.nu",
+          "summary": "Integration between Caspeco and Arbetsgivarintyg.nu (category: Staff / Personnel).",
+          "url": "https://www.caspeco.com/en/partner/arbetsgivarintyg-nu-personal"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/arbetsgivarintyg-nu-personal",
+        "https://www.caspeco.com/en/partner/arbetsgivarintyg-nu-personal"
+      ]
+    },
+    {
+      "id": "integration-baemingo",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Baemingo",
+          "summary": "Integration mellan Caspeco och Baemingo (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/baemingo-kassa"
+        },
+        "en": {
+          "name": "Baemingo",
+          "summary": "Integration between Caspeco and Baemingo (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/baemingo-pos"
+        },
+        "no": {
+          "name": "Baemingo",
+          "summary": "Integrasjon mellom Caspeco og Baemingo (kategori: POS til Analyse).",
+          "url": "https://www.caspeco.com/no/partner/baemingo-kassa"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/baemingo-kassa",
+        "https://www.caspeco.com/en/partner/baemingo-pos",
+        "https://www.caspeco.com/no/partner/baemingo-kassa"
+      ]
+    },
+    {
+      "id": "integration-bambora",
+      "category_ids": [],
+      "product_ids": [],
+      "locales": {
+        "en": {
+          "name": "Bambora",
+          "summary": "Integration between Caspeco and Bambora.",
+          "url": "https://www.caspeco.com/en/partner/bambora-betalning"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/en/partner/bambora-betalning"
+      ]
+    },
+    {
+      "id": "integration-bankaxept",
+      "category_ids": [
+        "integration-category-payments"
+      ],
+      "product_ids": [],
+      "partner_website": "https://bankaxept.no/",
+      "locales": {
+        "no": {
+          "name": "BankAxept",
+          "summary": "Med BankAxept kan du ta imot betalinger enkelt og trygt. Pengene får du på konto dagen etter. 8 av 10 transaksjoner i norske butikker er med BankAxept.",
+          "url": "https://www.caspeco.com/no/partner/bankaxept"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/no/partner/bankaxept"
+      ]
+    },
+    {
+      "id": "integration-bazaro",
+      "category_ids": [
+        "integration-category-other-partners"
+      ],
+      "product_ids": [],
+      "locales": {
+        "no": {
+          "name": "Bazaro",
+          "summary": "Integrasjon mellom Caspeco og Bazaro (kategori: Øvrige partnere).",
+          "url": "https://www.caspeco.com/no/partner/bazaro"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/no/partner/bazaro"
+      ]
+    },
+    {
+      "id": "integration-bjorn-lunden",
+      "category_ids": [
+        "integration-category-accounting"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Bjorn Lunden",
+          "summary": "Integrationen mellan Bjorn Lunden och Caspeco gör att systemen kan arbeta tillsammans. Informationen förs över automatiskt, vilket minskar manuellt arbete och skapar ett mer effektivt och okomplicerat arbetsflöde.",
+          "url": "https://www.caspeco.com/partner/bjorn-lunden"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/bjorn-lunden"
+      ]
+    },
+    {
+      "id": "integration-deliverect",
+      "category_ids": [
+        "integration-category-delivery"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Deliverect",
+          "summary": "Deliverect upprättar en koppling mellan dina online beställningar och leverans kanaler och ditt Caspeco kassasystem. Beställningar gjorda på en mängd olika leverans plattformar aggregeras sedan direkt till din kassa.",
+          "url": "https://www.caspeco.com/partner/deliverect-leverans"
+        },
+        "en": {
+          "name": "Deliverect",
+          "summary": "Integration between Caspeco and Deliverect (category: Delivery).",
+          "url": "https://www.caspeco.com/en/partner/deliverect-delivery"
+        },
+        "no": {
+          "name": "Deliverect",
+          "summary": "Deliverect oppretter en kobling mellom dine netthandelsbestillinger og leveringskanaler, og ditt Caspeco kassasystem. Bestillinger gjort på en rekke forskjellige leveringsplattformer samles deretter direkte i kassen din.",
+          "url": "https://www.caspeco.com/no/partner/deliverect-leveranse"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/deliverect-leverans",
+        "https://www.caspeco.com/en/partner/deliverect-delivery",
+        "https://www.caspeco.com/no/partner/deliverect-leveranse"
+      ]
+    },
+    {
+      "id": "integration-edda",
+      "category_ids": [
+        "integration-category-other-partners"
+      ],
+      "product_ids": [],
+      "locales": {
+        "no": {
+          "name": "Edda",
+          "summary": "Integrasjon mellom Caspeco og Edda (kategori: Øvrige partnere).",
+          "url": "https://www.caspeco.com/no/partner/edda"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/no/partner/edda"
+      ]
+    },
+    {
+      "id": "integration-elavon",
+      "category_ids": [
+        "integration-category-acquiring-agreement"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Elavon",
+          "summary": "Integration mellan Caspeco och Elavon (kategori: Inlösenavtal).",
+          "url": "https://www.caspeco.com/partner/elavon-betalning"
+        },
+        "en": {
+          "name": "Elavon",
+          "summary": "Integration between Caspeco and Elavon (category: Acquiring Agreement).",
+          "url": "https://www.caspeco.com/en/partner/elavon-pay"
+        },
+        "no": {
+          "name": "Elavon",
+          "summary": "Integrasjon mellom Caspeco og Elavon (kategori: Inløsningsavtale).",
+          "url": "https://www.caspeco.com/no/partner/elavon-betaling"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/elavon-betalning",
+        "https://www.caspeco.com/en/partner/elavon-pay",
+        "https://www.caspeco.com/no/partner/elavon-betaling"
+      ]
+    },
+    {
+      "id": "integration-es",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "ES",
+          "summary": "Integration mellan Caspeco och ES (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/es-kassa"
+        },
+        "en": {
+          "name": "ES",
+          "summary": "Integration between Caspeco and ES (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/es-pos"
+        },
+        "no": {
+          "name": "ES",
+          "summary": "Integrasjon mellom Caspeco og ES (kategori: POS til Analyse).",
+          "url": "https://www.caspeco.com/no/partner/es-kassa"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/es-kassa",
+        "https://www.caspeco.com/en/partner/es-pos",
+        "https://www.caspeco.com/no/partner/es-kassa"
+      ]
+    },
+    {
+      "id": "integration-foodora",
+      "category_ids": [
+        "integration-category-delivery"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Foodora",
+          "summary": "Integration mellan Caspeco och Foodora (kategori: Delivery).",
+          "url": "https://www.caspeco.com/partner/foodora-leverans"
+        },
+        "en": {
+          "name": "Foodora",
+          "summary": "Integration between Caspeco and Foodora (category: Delivery).",
+          "url": "https://www.caspeco.com/en/partner/foodora-delivery"
+        },
+        "no": {
+          "name": "Foodora",
+          "summary": "Integrasjon mellom Caspeco og Foodora (kategori: Delivery).",
+          "url": "https://www.caspeco.com/no/partner/foodora-leveranse"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/foodora-leverans",
+        "https://www.caspeco.com/en/partner/foodora-delivery",
+        "https://www.caspeco.com/no/partner/foodora-leveranse"
+      ]
+    },
+    {
+      "id": "integration-fortnox",
+      "category_ids": [
+        "integration-category-invoicing"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Fortnox",
+          "summary": "Med Fortnox blir företagslivet smidigare. Smarta funktioner hjälper dig med allt från bokföring och fakturering till att fatta rätt beslut. Även pengarna är nära om du vill investera eller stärka kassan. Det är så vi formar framgångsrika företag – tillsammans.",
+          "url": "https://www.caspeco.com/partner/fortnox-ekonomisystem"
+        },
+        "en": {
+          "name": "Fortnox",
+          "summary": "Integration between Caspeco and Fortnox (category: Financial Services).",
+          "url": "https://www.caspeco.com/en/partner/fortnox-financial-system"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/fortnox-ekonomisystem",
+        "https://www.caspeco.com/en/partner/fortnox-financial-system"
+      ]
+    },
+    {
+      "id": "integration-heynow",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Heynow",
+          "summary": "Integration mellan Caspeco och Heynow (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/heynow-kassa"
+        },
+        "en": {
+          "name": "Heynow",
+          "summary": "Integration between Caspeco and Heynow (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/heynow-pos"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/heynow-kassa",
+        "https://www.caspeco.com/en/partner/heynow-pos"
+      ]
+    },
+    {
+      "id": "integration-hogia",
+      "category_ids": [
+        "integration-category-erp",
+        "integration-category-invoicing"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Hogia",
+          "summary": "Integration mellan Caspeco och Hogia (kategori: ERP, Fakturering).",
+          "url": "https://www.caspeco.com/partner/hogia"
+        },
+        "en": {
+          "name": "Hogia",
+          "summary": "Integration between Caspeco and Hogia (category: ERP, Financial Services).",
+          "url": "https://www.caspeco.com/en/partner/hogia"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/hogia",
+        "https://www.caspeco.com/en/partner/hogia"
+      ]
+    },
+    {
+      "id": "integration-hotsoft",
+      "category_ids": [
+        "integration-category-hotel"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Hotsoft",
+          "summary": "Integration mellan Caspeco och Hotsoft (kategori: Hotell).",
+          "url": "https://www.caspeco.com/partner/hotsoft-hotellsystem"
+        },
+        "en": {
+          "name": "Hotsoft",
+          "summary": "Integration between Caspeco and Hotsoft (category: Hotel).",
+          "url": "https://www.caspeco.com/en/partner/hotsoft-hotel-system"
+        },
+        "no": {
+          "name": "Hotsoft",
+          "summary": "Integrasjon mellom Caspeco og Hotsoft (kategori: Hotell).",
+          "url": "https://www.caspeco.com/no/partner/hotsoft-hotellsystem"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/hotsoft-hotellsystem",
+        "https://www.caspeco.com/en/partner/hotsoft-hotel-system",
+        "https://www.caspeco.com/no/partner/hotsoft-hotellsystem"
+      ]
+    },
+    {
+      "id": "integration-icg-nordic",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "ICG Nordic",
+          "summary": "Integration mellan Caspeco och ICG Nordic (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/icg-nordic-kassa"
+        },
+        "en": {
+          "name": "ICG Nordic",
+          "summary": "Integration between Caspeco and ICG Nordic (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/icg-nordic-pos"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/icg-nordic-kassa",
+        "https://www.caspeco.com/en/partner/icg-nordic-pos"
+      ]
+    },
+    {
+      "id": "integration-infor",
+      "category_ids": [
+        "integration-category-hotel"
+      ],
+      "product_ids": [],
+      "locales": {
+        "en": {
+          "name": "Infor",
+          "summary": "Integration between Caspeco and Infor (category: Hotel).",
+          "url": "https://www.caspeco.com/en/partner/infor-hotel-system"
+        },
+        "no": {
+          "name": "Infor",
+          "summary": "Integrasjon mellom Caspeco og Infor (kategori: Hotell).",
+          "url": "https://www.caspeco.com/no/partner/infor-hotellsystem"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/en/partner/infor-hotel-system",
+        "https://www.caspeco.com/no/partner/infor-hotellsystem"
+      ]
+    },
+    {
+      "id": "integration-izettle",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "iZettle",
+          "summary": "Integration mellan Caspeco och iZettle (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/izettle-kassa"
+        },
+        "en": {
+          "name": "iZettle",
+          "summary": "Integration between Caspeco and iZettle (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/izettle-pos"
+        },
+        "no": {
+          "name": "iZettle",
+          "summary": "Integrasjon mellom Caspeco og iZettle (kategori: POS til Analyse).",
+          "url": "https://www.caspeco.com/no/partner/izettle-kassa"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/izettle-kassa",
+        "https://www.caspeco.com/en/partner/izettle-pos",
+        "https://www.caspeco.com/no/partner/izettle-kassa"
+      ]
+    },
+    {
+      "id": "integration-jobboffice",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Jobboffice",
+          "summary": "Integration mellan Caspeco och Jobboffice (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/jobboffice-kassa"
+        },
+        "en": {
+          "name": "Jobboffice",
+          "summary": "Integration between Caspeco and Jobboffice (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/jobboffice-pos"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/jobboffice-kassa",
+        "https://www.caspeco.com/en/partner/jobboffice-pos"
+      ]
+    },
+    {
+      "id": "integration-kdr-stavanger",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "KDR Stavanger",
+          "summary": "Integration mellan Caspeco och KDR Stavanger (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/kdr-stavanger-kassa"
+        },
+        "en": {
+          "name": "KDR Stavanger",
+          "summary": "Integration between Caspeco and KDR Stavanger (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/kdr-stavanger-kassa"
+        },
+        "no": {
+          "name": "KDR Stavanger",
+          "summary": "Integrasjon mellom Caspeco og KDR Stavanger (kategori: POS til Analyse).",
+          "url": "https://www.caspeco.com/no/partner/kdr-stavanger-kassa"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/kdr-stavanger-kassa",
+        "https://www.caspeco.com/en/partner/kdr-stavanger-kassa",
+        "https://www.caspeco.com/no/partner/kdr-stavanger-kassa"
+      ]
+    },
+    {
+      "id": "integration-kivra",
+      "category_ids": [
+        "integration-category-other-partners"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "KIVRA",
+          "summary": "Integration mellan Caspeco och KIVRA (kategori: Övriga partners).",
+          "url": "https://www.caspeco.com/partner/kivra"
+        },
+        "en": {
+          "name": "KIVRA",
+          "summary": "Integration between Caspeco and KIVRA (category: Other Partners).",
+          "url": "https://www.caspeco.com/en/partner/kivra"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/kivra",
+        "https://www.caspeco.com/en/partner/kivra"
+      ]
+    },
+    {
+      "id": "integration-leat",
+      "category_ids": [
+        "integration-category-loyalty",
+        "integration-category-other-partners"
+      ],
+      "product_ids": [
+        "product-pos"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Leat",
+          "summary": "Integrationen mellan Caspeco och Leat gör det möjligt att hantera lojalitet och kundengagemang direkt i kassan. Kundprofiler kan skapas och synkroniseras automatiskt, medlemmar identifieras via streckkod och kunder som saknar sitt kort får en lojalitetskod på kvittot.",
+          "url": "https://www.caspeco.com/partner/leat"
+        },
+        "no": {
+          "name": "Leat",
+          "summary": "Integrasjon mellom Caspeco og Leat (kategori: Lojalitet, Øvrige partnere).",
+          "url": "https://www.caspeco.com/no/partner/leat"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/leat",
+        "https://www.caspeco.com/no/partner/leat"
+      ]
+    },
+    {
+      "id": "integration-lightspeed",
+      "category_ids": [
+        "integration-category-invoicing"
+      ],
+      "product_ids": [],
+      "locales": {
+        "no": {
+          "name": "Lightspeed",
+          "summary": "Integrasjon mellom Caspeco og Lightspeed (kategori: Fakturering).",
+          "url": "https://www.caspeco.com/no/partner/lightspeed"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/no/partner/lightspeed"
+      ]
+    },
+    {
+      "id": "integration-maitres",
+      "category_ids": [],
+      "product_ids": [],
+      "locales": {
+        "en": {
+          "name": "Maitres",
+          "summary": "Integration between Caspeco and Maitres.",
+          "url": "https://www.caspeco.com/en/partner/maitres-bokning"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/en/partner/maitres-bokning"
+      ]
+    },
+    {
+      "id": "integration-open",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Open",
+          "summary": "Integration mellan Caspeco och Open (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/open-kassa"
+        },
+        "en": {
+          "name": "Open",
+          "summary": "Integration between Caspeco and Open (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/open-pos"
+        },
+        "no": {
+          "name": "Open",
+          "summary": "Integrasjon mellom Caspeco og Open (kategori: POS til Analyse).",
+          "url": "https://www.caspeco.com/no/partner/open-kassa"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/open-kassa",
+        "https://www.caspeco.com/en/partner/open-pos",
+        "https://www.caspeco.com/no/partner/open-kassa"
+      ]
+    },
+    {
+      "id": "integration-opera-cloud",
+      "category_ids": [
+        "integration-category-hotel"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Opera Cloud",
+          "summary": "Integration mellan Caspeco och Opera Cloud (kategori: Hotell).",
+          "url": "https://www.caspeco.com/partner/opera-cloud-hotellsystem"
+        },
+        "en": {
+          "name": "Opera Cloud",
+          "summary": "Integration between Caspeco and Opera Cloud (category: Hotel).",
+          "url": "https://www.caspeco.com/en/partner/opera-cloud-hotel-system"
+        },
+        "no": {
+          "name": "Opera Cloud",
+          "summary": "Integrasjon mellom Caspeco og Opera Cloud (kategori: Hotell).",
+          "url": "https://www.caspeco.com/no/partner/opera-cloud-hotellsystem"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/opera-cloud-hotellsystem",
+        "https://www.caspeco.com/en/partner/opera-cloud-hotel-system",
+        "https://www.caspeco.com/no/partner/opera-cloud-hotellsystem"
+      ]
+    },
+    {
+      "id": "integration-oracle",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Oracle",
+          "summary": "Integration mellan Caspeco och Oracle (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/oracle-kassa"
+        },
+        "en": {
+          "name": "Oracle",
+          "summary": "Integration between Caspeco and Oracle (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/oracle-pos"
+        },
+        "no": {
+          "name": "Oracle",
+          "summary": "Integrasjon mellom Caspeco og Oracle (kategori: POS til Analyse).",
+          "url": "https://www.caspeco.com/no/partner/oracle-kassa"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/oracle-kassa",
+        "https://www.caspeco.com/en/partner/oracle-pos",
+        "https://www.caspeco.com/no/partner/oracle-kassa"
+      ]
+    },
+    {
+      "id": "integration-oracle-suite8",
+      "category_ids": [
+        "integration-category-hotel"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Oracle Suite8",
+          "summary": "Integration mellan Caspeco och Oracle Suite8 (kategori: Hotell).",
+          "url": "https://www.caspeco.com/partner/oracle-suite8-hotellsystem"
+        },
+        "en": {
+          "name": "Oracle Suite8",
+          "summary": "Integration between Caspeco and Oracle Suite8 (category: Hotel).",
+          "url": "https://www.caspeco.com/en/partner/oracle-suite8-hotel-system"
+        },
+        "no": {
+          "name": "Oracle Suite8",
+          "summary": "Integrasjon mellom Caspeco og Oracle Suite8 (kategori: Hotell).",
+          "url": "https://www.caspeco.com/no/partner/oracle-suite8-hotellsystem"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/oracle-suite8-hotellsystem",
+        "https://www.caspeco.com/en/partner/oracle-suite8-hotel-system",
+        "https://www.caspeco.com/no/partner/oracle-suite8-hotellsystem"
+      ]
+    },
+    {
+      "id": "integration-paytrim",
+      "category_ids": [
+        "integration-category-acquiring-agreement"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Paytrim",
+          "summary": "Integration mellan Caspeco och Paytrim (kategori: Inlösenavtal).",
+          "url": "https://www.caspeco.com/partner/paytrim"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/paytrim"
+      ]
+    },
+    {
+      "id": "integration-pinchos",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Pinchos",
+          "summary": "Integration mellan Caspeco och Pinchos (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/pinchos-integration"
+        },
+        "en": {
+          "name": "Pinchos",
+          "summary": "Integration between Caspeco and Pinchos (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/pinchos-integration"
+        },
+        "no": {
+          "name": "Pinchos",
+          "summary": "Integrasjon mellom Caspeco og Pinchos (kategori: POS til Analyse).",
+          "url": "https://www.caspeco.com/no/partner/pinchos-integrasjon"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/pinchos-integration",
+        "https://www.caspeco.com/en/partner/pinchos-integration",
+        "https://www.caspeco.com/no/partner/pinchos-integrasjon"
+      ]
+    },
+    {
+      "id": "integration-poweroffice-go",
+      "category_ids": [
+        "integration-category-invoicing"
+      ],
+      "product_ids": [],
+      "locales": {
+        "no": {
+          "name": "PowerOffice Go",
+          "summary": "Integrasjon mellom Caspeco og PowerOffice Go (kategori: Fakturering).",
+          "url": "https://www.caspeco.com/no/partner/poweroffice-go"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/no/partner/poweroffice-go"
+      ]
+    },
+    {
+      "id": "integration-preopening",
+      "category_ids": [
+        "integration-category-consultation"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "PreOpening",
+          "summary": "Integration mellan Caspeco och PreOpening (kategori: Konsultation).",
+          "url": "https://www.caspeco.com/partner/preopening-konsultation"
+        },
+        "en": {
+          "name": "PreOpening",
+          "summary": "Integration between Caspeco and PreOpening (category: Consultation).",
+          "url": "https://www.caspeco.com/en/partner/preopening-consultation"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/preopening-konsultation",
+        "https://www.caspeco.com/en/partner/preopening-consultation"
+      ]
+    },
+    {
+      "id": "integration-pubq",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "PubQ",
+          "summary": "Integration mellan Caspeco och PubQ (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/pubq-kassa"
+        },
+        "en": {
+          "name": "PubQ",
+          "summary": "Integration between Caspeco and PubQ (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/pubq-pos"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/pubq-kassa",
+        "https://www.caspeco.com/en/partner/pubq-pos"
+      ]
+    },
+    {
+      "id": "integration-purspot",
+      "category_ids": [
+        "integration-category-acquiring-agreement",
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Purspot",
+          "summary": "Integration mellan Caspeco och Purspot (kategori: Inlösenavtal, POS till Analys).",
+          "url": "https://www.caspeco.com/partner/purspot"
+        },
+        "en": {
+          "name": "Purspot",
+          "summary": "Integration between Caspeco and Purspot (category: Acquiring Agreement, POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/purspot"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/purspot",
+        "https://www.caspeco.com/en/partner/purspot"
+      ]
+    },
+    {
+      "id": "integration-qvanti",
+      "category_ids": [
+        "integration-category-purchasing"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Qvanti",
+          "summary": "Integration mellan Caspeco och Qvanti (kategori: Inköp).",
+          "url": "https://www.caspeco.com/partner/qvanti-inkop"
+        },
+        "en": {
+          "name": "Qvanti",
+          "summary": "Integration between Caspeco and Qvanti.",
+          "url": "https://www.caspeco.com/en/partner/qvanti-purchasing"
+        },
+        "no": {
+          "name": "Qvanti",
+          "summary": "Integrasjon mellom Caspeco og Qvanti (kategori: Innkjøp).",
+          "url": "https://www.caspeco.com/no/partner/qvanti-innkjop"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/qvanti-inkop",
+        "https://www.caspeco.com/en/partner/qvanti-purchasing",
+        "https://www.caspeco.com/no/partner/qvanti-innkjop"
+      ]
+    },
+    {
+      "id": "integration-rebnis",
+      "category_ids": [
+        "integration-category-hotel"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Rebnis",
+          "summary": "Integration mellan Caspeco och Rebnis (kategori: Hotell).",
+          "url": "https://www.caspeco.com/partner/rebnis-hotellsystem"
+        },
+        "en": {
+          "name": "Rebnis",
+          "summary": "Integration between Caspeco and Rebnis (category: Hotel).",
+          "url": "https://www.caspeco.com/en/partner/rebnis-hotel-system"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/rebnis-hotellsystem",
+        "https://www.caspeco.com/en/partner/rebnis-hotel-system"
+      ]
+    },
+    {
+      "id": "integration-scrive",
+      "category_ids": [
+        "integration-category-staff"
+      ],
+      "product_ids": [
+        "product-staff"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Scrive",
+          "summary": "Integration mellan Caspeco och Scrive (kategori: Personal).",
+          "url": "https://www.caspeco.com/partner/scrive-e-signering"
+        },
+        "en": {
+          "name": "Scrive",
+          "summary": "Integration between Caspeco and Scrive (category: Staff / Personnel).",
+          "url": "https://www.caspeco.com/en/partner/scrive-e-sign"
+        },
+        "no": {
+          "name": "Scrive",
+          "summary": "Integrasjon mellom Caspeco og Scrive (kategori: Personale).",
+          "url": "https://www.caspeco.com/no/partner/scrive-e-signering"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/scrive-e-signering",
+        "https://www.caspeco.com/en/partner/scrive-e-sign",
+        "https://www.caspeco.com/no/partner/scrive-e-signering"
+      ]
+    },
+    {
+      "id": "integration-sms-scandinavia",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "SMS Scandinavia",
+          "summary": "Integration mellan Caspeco och SMS Scandinavia (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/sms-scandinavia-kassa"
+        },
+        "en": {
+          "name": "SMS Scandinavia",
+          "summary": "Integration between Caspeco and SMS Scandinavia (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/sms-scandinavia-pos"
+        },
+        "no": {
+          "name": "SMS Scandinavia",
+          "summary": "Integrasjon mellom Caspeco og SMS Scandinavia (kategori: POS til Analyse).",
+          "url": "https://www.caspeco.com/no/partner/sms-scandinavia-kassa"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/sms-scandinavia-kassa",
+        "https://www.caspeco.com/en/partner/sms-scandinavia-pos",
+        "https://www.caspeco.com/no/partner/sms-scandinavia-kassa"
+      ]
+    },
+    {
+      "id": "integration-softpay",
+      "category_ids": [
+        "integration-category-other-partners"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Softpay",
+          "summary": "Oberoende SoftPOS-lösning som möjliggör kontaktlösa betalningar med mobiltelefon, surfplatta eller företagsenhet via valfritt betalnätverk.",
+          "url": "https://www.caspeco.com/partner/softpay"
+        },
+        "en": {
+          "name": "Softpay",
+          "summary": "Independent SoftPOS solution that enables contactless payments using phone, tablet, or enterprise device with preferred payment network.",
+          "url": "https://www.caspeco.com/en/partner/softpay"
+        },
+        "no": {
+          "name": "Softpay",
+          "summary": "Integrasjon mellom Caspeco og Softpay (kategori: Øvrige partnere).",
+          "url": "https://www.caspeco.com/no/partner/softpay"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/softpay",
+        "https://www.caspeco.com/en/partner/softpay",
+        "https://www.caspeco.com/no/partner/softpay"
+      ]
+    },
+    {
+      "id": "integration-spectra",
+      "category_ids": [
+        "integration-category-hotel"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Spectra",
+          "summary": "Integration mellan Caspeco och Spectra (kategori: Hotell).",
+          "url": "https://www.caspeco.com/partner/spectra-hotellsystem"
+        },
+        "en": {
+          "name": "Spectra",
+          "summary": "Integration between Caspeco and Spectra (category: Hotel).",
+          "url": "https://www.caspeco.com/en/partner/spectra-hotel-system"
+        },
+        "no": {
+          "name": "Spectra",
+          "summary": "Integrasjon mellom Caspeco og Spectra (kategori: Hotell).",
+          "url": "https://www.caspeco.com/no/partner/spectra-hotellsystem"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/spectra-hotellsystem",
+        "https://www.caspeco.com/en/partner/spectra-hotel-system",
+        "https://www.caspeco.com/no/partner/spectra-hotellsystem"
+      ]
+    },
+    {
+      "id": "integration-stockifi",
+      "category_ids": [
+        "integration-category-other-partners"
+      ],
+      "product_ids": [],
+      "locales": {
+        "no": {
+          "name": "Stockifi",
+          "summary": "Integrasjon mellom Caspeco og Stockifi (kategori: Øvrige partnere).",
+          "url": "https://www.caspeco.com/no/partner/stockifi"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/no/partner/stockifi"
+      ]
+    },
+    {
+      "id": "integration-sverigekassan",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Sverigekassan",
+          "summary": "Integration mellan Caspeco och Sverigekassan (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/sverigekassan"
+        },
+        "en": {
+          "name": "Sverigekassan",
+          "summary": "Integration between Caspeco and Sverigekassan (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/sverigekassan"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/sverigekassan",
+        "https://www.caspeco.com/en/partner/sverigekassan"
+      ]
+    },
+    {
+      "id": "integration-swedbank",
+      "category_ids": [
+        "integration-category-acquiring-agreement"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Swedbank",
+          "summary": "Swedbanks Pays produkter och tjänster gör det enkelt för dig att ta betalt från dina kunder. De hjälper dig med både de praktiska bitarna, så som rätt utrustning och program, men också allt som händer bakom själva köpet, som att se till att pengar från kortköp hamnar på ditt konto.",
+          "url": "https://www.caspeco.com/partner/swedbank-betalning"
+        },
+        "en": {
+          "name": "Swedbank",
+          "summary": "Integration between Caspeco and Swedbank (category: Acquiring Agreement).",
+          "url": "https://www.caspeco.com/en/partner/swedbank-pay"
+        },
+        "no": {
+          "name": "Swedbank",
+          "summary": "Integrasjon mellom Caspeco og Swedbank (kategori: Inløsningsavtale).",
+          "url": "https://www.caspeco.com/no/partner/swedbank-betaling"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/swedbank-betalning",
+        "https://www.caspeco.com/en/partner/swedbank-pay",
+        "https://www.caspeco.com/no/partner/swedbank-betaling"
+      ]
+    },
+    {
+      "id": "integration-tickster",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Tickster",
+          "summary": "Integration mellan Caspeco och Tickster (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/tickster-evenemang"
+        },
+        "en": {
+          "name": "Tickster",
+          "summary": "Integration between Caspeco and Tickster (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/tickster-event"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/tickster-evenemang",
+        "https://www.caspeco.com/en/partner/tickster-event"
+      ]
+    },
+    {
+      "id": "integration-todolo",
+      "category_ids": [
+        "integration-category-staff"
+      ],
+      "product_ids": [
+        "product-staff"
+      ],
+      "partner_website": "https://www.todolo.io/integrations",
+      "locales": {
+        "sv": {
+          "name": "Todolo",
+          "summary": "Förenkla personalhanteringen med integrationen mellan Caspeco och Todolo. Automatisera konton och behörigheter och samla personalens dagliga rutiner på ett ställe.",
+          "url": "https://www.caspeco.com/partner/todolo"
+        },
+        "en": {
+          "name": "Todolo",
+          "summary": "Simplify staff management with the integration between Caspeco and Todolo. Automate user accounts and permissions, and bring your staff’s daily routines together in one place.",
+          "url": "https://www.caspeco.com/en/partner/todolo"
+        },
+        "no": {
+          "name": "Todolo",
+          "summary": "Forenkle personalhåndteringen med integrasjonen mellom Caspeco og Todolo. Automatiser brukerkontoer og tilganger, og samle de ansattes daglige rutiner på ett sted.",
+          "url": "https://www.caspeco.com/no/partner/todolo"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/todolo",
+        "https://www.caspeco.com/en/partner/todolo",
+        "https://www.caspeco.com/no/partner/todolo"
+      ]
+    },
+    {
+      "id": "integration-tripletex",
+      "category_ids": [
+        "integration-category-erp",
+        "integration-category-invoicing"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Tripletex",
+          "summary": "Integration mellan Caspeco och Tripletex (kategori: ERP).",
+          "url": "https://www.caspeco.com/partner/tripletex"
+        },
+        "en": {
+          "name": "Tripletex",
+          "summary": "Integration between Caspeco and Tripletex (category: ERP).",
+          "url": "https://www.caspeco.com/en/partner/tripletex"
+        },
+        "no": {
+          "name": "Tripletex",
+          "summary": "Integrasjon mellom Caspeco og Tripletex (kategori: Fakturering).",
+          "url": "https://www.caspeco.com/no/partner/tripletex"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/tripletex",
+        "https://www.caspeco.com/en/partner/tripletex",
+        "https://www.caspeco.com/no/partner/tripletex"
+      ]
+    },
+    {
+      "id": "integration-trivec",
+      "category_ids": [
+        "integration-category-pos"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Trivec",
+          "summary": "Integration mellan Caspeco och Trivec (kategori: POS).",
+          "url": "https://www.caspeco.com/partner/trivec-kassa"
+        },
+        "en": {
+          "name": "Trivec",
+          "summary": "Integration between Caspeco and Trivec (category: POS).",
+          "url": "https://www.caspeco.com/en/partner/trivec-pos"
+        },
+        "no": {
+          "name": "Trivec",
+          "summary": "Integrasjon mellom Caspeco og Trivec (kategori: POS).",
+          "url": "https://www.caspeco.com/no/partner/trivec-kassa"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/trivec-kassa",
+        "https://www.caspeco.com/en/partner/trivec-pos",
+        "https://www.caspeco.com/no/partner/trivec-kassa"
+      ]
+    },
+    {
+      "id": "integration-truepos",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Truepos",
+          "summary": "Integration mellan Caspeco och Truepos (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/truepos-kassa"
+        },
+        "en": {
+          "name": "Truepos",
+          "summary": "Integration between Caspeco and Truepos (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/truepos-pos"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/truepos-kassa",
+        "https://www.caspeco.com/en/partner/truepos-pos"
+      ]
+    },
+    {
+      "id": "integration-ubereats",
+      "category_ids": [
+        "integration-category-delivery"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "UberEats",
+          "summary": "Integration mellan Caspeco och UberEats (kategori: Delivery).",
+          "url": "https://www.caspeco.com/partner/ubereats-leverans"
+        },
+        "en": {
+          "name": "UberEats",
+          "summary": "Integration between Caspeco and UberEats (category: Delivery).",
+          "url": "https://www.caspeco.com/en/partner/ubereats-delivery"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/ubereats-leverans",
+        "https://www.caspeco.com/en/partner/ubereats-delivery"
+      ]
+    },
+    {
+      "id": "integration-unimicro",
+      "category_ids": [
+        "integration-category-invoicing"
+      ],
+      "product_ids": [],
+      "locales": {
+        "no": {
+          "name": "Unimicro",
+          "summary": "Integrasjon mellom Caspeco og Unimicro (kategori: Fakturering).",
+          "url": "https://www.caspeco.com/no/partner/unimicro"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/no/partner/unimicro"
+      ]
+    },
+    {
+      "id": "integration-verifone",
+      "category_ids": [
+        "integration-category-hardware"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Verifone",
+          "summary": "Integration mellan Caspeco och Verifone (kategori: Hårdvara).",
+          "url": "https://www.caspeco.com/partner/verifone-betalning"
+        },
+        "en": {
+          "name": "Verifone",
+          "summary": "Integration between Caspeco and Verifone (category: Hardware).",
+          "url": "https://www.caspeco.com/en/partner/verifone-pay"
+        },
+        "no": {
+          "name": "Verifone",
+          "summary": "Integrasjon mellom Caspeco og Verifone (kategori: Maskinvare).",
+          "url": "https://www.caspeco.com/no/partner/verifone-betaling"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/verifone-betalning",
+        "https://www.caspeco.com/en/partner/verifone-pay",
+        "https://www.caspeco.com/no/partner/verifone-betaling"
+      ]
+    },
+    {
+      "id": "integration-vinify",
+      "category_ids": [
+        "integration-category-other-partners"
+      ],
+      "product_ids": [],
+      "locales": {
+        "no": {
+          "name": "Vinify",
+          "summary": "Integrasjon mellom Caspeco og Vinify (kategori: Øvrige partnere).",
+          "url": "https://www.caspeco.com/no/partner/vinify"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/no/partner/vinify"
+      ]
+    },
+    {
+      "id": "integration-visbook",
+      "category_ids": [
+        "integration-category-hotel",
+        "integration-category-pos"
+      ],
+      "product_ids": [],
+      "locales": {
+        "en": {
+          "name": "Visbook",
+          "summary": "Integration between Caspeco and Visbook (category: Hotel).",
+          "url": "https://www.caspeco.com/en/partner/visbook-hotel-system"
+        },
+        "no": {
+          "name": "Visbook",
+          "summary": "Integrasjon mellom Caspeco og Visbook (kategori: Hotell, POS).",
+          "url": "https://www.caspeco.com/no/partner/visbook-hotellsystem"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/en/partner/visbook-hotel-system",
+        "https://www.caspeco.com/no/partner/visbook-hotellsystem"
+      ]
+    },
+    {
+      "id": "integration-weiq",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "WEIQ",
+          "summary": "Integration mellan Caspeco och WEIQ (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/weiq-kassa"
+        },
+        "en": {
+          "name": "WEIQ",
+          "summary": "Integration between Caspeco and WEIQ (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/weiq-pos"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/weiq-kassa",
+        "https://www.caspeco.com/en/partner/weiq-pos"
+      ]
+    },
+    {
+      "id": "integration-westpay",
+      "category_ids": [
+        "integration-category-hardware"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Westpay",
+          "summary": "Integration mellan Caspeco och Westpay (kategori: Hårdvara).",
+          "url": "https://www.caspeco.com/partner/westpay"
+        },
+        "en": {
+          "name": "Westpay",
+          "summary": "Integration between Caspeco and Westpay (category: Hardware).",
+          "url": "https://www.caspeco.com/en/partner/westpay"
+        },
+        "no": {
+          "name": "Westpay",
+          "summary": "Integrasjon mellom Caspeco og Westpay (kategori: Maskinvare).",
+          "url": "https://www.caspeco.com/no/partner/westpay"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/westpay",
+        "https://www.caspeco.com/en/partner/westpay",
+        "https://www.caspeco.com/no/partner/westpay"
+      ]
+    },
+    {
+      "id": "integration-winpos",
+      "category_ids": [
+        "integration-category-pos-to-analytics"
+      ],
+      "product_ids": [
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Winpos",
+          "summary": "Integration mellan Caspeco och Winpos (kategori: POS till Analys).",
+          "url": "https://www.caspeco.com/partner/winpos-kassa"
+        },
+        "en": {
+          "name": "Winpos",
+          "summary": "Integration between Caspeco and Winpos (category: POS to Analytics).",
+          "url": "https://www.caspeco.com/en/partner/winpos-pos"
+        },
+        "no": {
+          "name": "Winpos",
+          "summary": "Integrasjon mellom Caspeco og Winpos (kategori: POS til Analyse).",
+          "url": "https://www.caspeco.com/no/partner/winpos-kassa"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/winpos-kassa",
+        "https://www.caspeco.com/en/partner/winpos-pos",
+        "https://www.caspeco.com/no/partner/winpos-kassa"
+      ]
+    },
+    {
+      "id": "integration-wolt",
+      "category_ids": [
+        "integration-category-delivery"
+      ],
+      "product_ids": [],
+      "locales": {
+        "no": {
+          "name": "Wolt",
+          "summary": "Integrasjon mellom Caspeco og Wolt (kategori: Delivery).",
+          "url": "https://www.caspeco.com/no/partner/wolt"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/no/partner/wolt"
+      ]
+    },
+    {
+      "id": "integration-xite",
+      "category_ids": [
+        "integration-category-hardware"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "name": "Xite",
+          "summary": "Integration mellan Caspeco och Xite (kategori: Hårdvara).",
+          "url": "https://www.caspeco.com/partner/xite-natverk"
+        },
+        "en": {
+          "name": "Xite",
+          "summary": "Integration between Caspeco and Xite (category: Hardware).",
+          "url": "https://www.caspeco.com/en/partner/xite-network"
+        },
+        "no": {
+          "name": "Noll7Noll",
+          "summary": "Integrasjon mellom Caspeco og Noll7Noll (kategori: Maskinvare).",
+          "url": "https://www.caspeco.com/no/partner/noll7noll"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/xite-natverk",
+        "https://www.caspeco.com/en/partner/xite-network",
+        "https://www.caspeco.com/no/partner/noll7noll"
+      ]
+    },
+    {
+      "id": "integration-ziik",
+      "category_ids": [
+        "integration-category-staff"
+      ],
+      "product_ids": [
+        "product-staff"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Ziik",
+          "summary": "Integration mellan Caspeco och Ziik (kategori: Personal).",
+          "url": "https://www.caspeco.com/partner/ziik"
+        },
+        "en": {
+          "name": "Ziik",
+          "summary": "Integration between Caspeco and Ziik (category: Staff / Personnel).",
+          "url": "https://www.caspeco.com/en/partner/ziik"
+        },
+        "no": {
+          "name": "Ziik",
+          "summary": "Integrasjon mellom Caspeco og Ziik (kategori: Personale).",
+          "url": "https://www.caspeco.com/no/partner/ziik"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner/ziik",
+        "https://www.caspeco.com/en/partner/ziik",
+        "https://www.caspeco.com/no/partner/ziik"
+      ]
+    }
+  ]
+}

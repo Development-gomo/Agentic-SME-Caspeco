@@ -1,0 +1,387 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "generated_at": "2026-12-02T12:00:00Z",
+    "sources": [
+      "https://www.caspeco.com/sitemap.xml",
+      "https://www.caspeco.com/integrationer",
+      "https://www.caspeco.com/en/integrations",
+      "https://www.caspeco.com/no/integrationer",
+      "https://www.caspeco.com/fr/integrations",
+      "https://www.caspeco.com/frbg/integrations",
+      "https://www.caspeco.com/nl/integraties",
+      "https://www.caspeco.com/partner-category/bokforing",
+      "https://www.caspeco.com/partner-category/delivery",
+      "https://www.caspeco.com/partner-category/erp",
+      "https://www.caspeco.com/partner-category/fakturering",
+      "https://www.caspeco.com/partner-category/hardvara",
+      "https://www.caspeco.com/partner-category/hotell",
+      "https://www.caspeco.com/partner-category/inkop",
+      "https://www.caspeco.com/partner-category/inlosenavtal",
+      "https://www.caspeco.com/partner-category/inventering",
+      "https://www.caspeco.com/partner-category/konsultation",
+      "https://www.caspeco.com/partner-category/lojalitet",
+      "https://www.caspeco.com/partner-category/ovriga-partners",
+      "https://www.caspeco.com/partner-category/personal",
+      "https://www.caspeco.com/partner-category/pos",
+      "https://www.caspeco.com/partner-category/pos-till-analys",
+      "https://www.caspeco.com/en/partner-category/acquiring-agreement",
+      "https://www.caspeco.com/en/partner-category/consultation",
+      "https://www.caspeco.com/en/partner-category/delivery-en",
+      "https://www.caspeco.com/en/partner-category/erp-en",
+      "https://www.caspeco.com/en/partner-category/financial-services",
+      "https://www.caspeco.com/en/partner-category/hardware",
+      "https://www.caspeco.com/en/partner-category/hotel",
+      "https://www.caspeco.com/en/partner-category/other-partners",
+      "https://www.caspeco.com/en/partner-category/ovriga-partners",
+      "https://www.caspeco.com/en/partner-category/personal",
+      "https://www.caspeco.com/en/partner-category/pos-en",
+      "https://www.caspeco.com/en/partner-category/pos-to-analytics",
+      "https://www.caspeco.com/en/partner-category/staff-personnel",
+      "https://www.caspeco.com/no/partner-category/betalinger",
+      "https://www.caspeco.com/no/partner-category/delivery-no",
+      "https://www.caspeco.com/no/partner-category/fakturering-no",
+      "https://www.caspeco.com/no/partner-category/hotell-no",
+      "https://www.caspeco.com/no/partner-category/inlosningsavtale",
+      "https://www.caspeco.com/no/partner-category/innkjop",
+      "https://www.caspeco.com/no/partner-category/inversion",
+      "https://www.caspeco.com/no/partner-category/lojalitet-no",
+      "https://www.caspeco.com/no/partner-category/maskinvare",
+      "https://www.caspeco.com/no/partner-category/ovriga-partners-no",
+      "https://www.caspeco.com/no/partner-category/ovrige-partnere",
+      "https://www.caspeco.com/no/partner-category/personal-no",
+      "https://www.caspeco.com/no/partner-category/personale",
+      "https://www.caspeco.com/no/partner-category/pos-no",
+      "https://www.caspeco.com/no/partner-category/pos-til-analyse-2"
+    ]
+  },
+  "items": [
+    {
+      "id": "integration-category-accounting",
+      "locales": {
+        "sv": {
+          "name": "Bokföring",
+          "url": "https://www.caspeco.com/partner-category/bokforing"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner-category/bokforing"
+      ],
+      "order": 1
+    },
+    {
+      "id": "integration-category-acquiring-agreement",
+      "locales": {
+        "sv": {
+          "name": "Inlösenavtal",
+          "url": "https://www.caspeco.com/partner-category/inlosenavtal"
+        },
+        "en": {
+          "name": "Acquiring Agreement",
+          "url": "https://www.caspeco.com/en/partner-category/acquiring-agreement"
+        },
+        "no": {
+          "name": "Inløsningsavtale",
+          "url": "https://www.caspeco.com/no/partner-category/inlosningsavtale"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner-category/inlosenavtal",
+        "https://www.caspeco.com/en/partner-category/acquiring-agreement",
+        "https://www.caspeco.com/no/partner-category/inlosningsavtale"
+      ],
+      "order": 2
+    },
+    {
+      "id": "integration-category-consultation",
+      "locales": {
+        "sv": {
+          "name": "Konsultation",
+          "url": "https://www.caspeco.com/partner-category/konsultation"
+        },
+        "en": {
+          "name": "Consultation",
+          "url": "https://www.caspeco.com/en/partner-category/consultation"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner-category/konsultation",
+        "https://www.caspeco.com/en/partner-category/consultation"
+      ],
+      "order": 3
+    },
+    {
+      "id": "integration-category-delivery",
+      "locales": {
+        "sv": {
+          "name": "Delivery",
+          "url": "https://www.caspeco.com/partner-category/delivery"
+        },
+        "en": {
+          "name": "Delivery",
+          "url": "https://www.caspeco.com/en/partner-category/delivery-en"
+        },
+        "no": {
+          "name": "Delivery",
+          "url": "https://www.caspeco.com/no/partner-category/delivery-no"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner-category/delivery",
+        "https://www.caspeco.com/en/partner-category/delivery-en",
+        "https://www.caspeco.com/no/partner-category/delivery-no"
+      ],
+      "order": 4
+    },
+    {
+      "id": "integration-category-erp",
+      "locales": {
+        "sv": {
+          "name": "ERP",
+          "url": "https://www.caspeco.com/partner-category/erp"
+        },
+        "en": {
+          "name": "ERP",
+          "url": "https://www.caspeco.com/en/partner-category/erp-en"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner-category/erp",
+        "https://www.caspeco.com/en/partner-category/erp-en"
+      ],
+      "order": 5
+    },
+    {
+      "id": "integration-category-hardware",
+      "locales": {
+        "sv": {
+          "name": "Hårdvara",
+          "url": "https://www.caspeco.com/partner-category/hardvara"
+        },
+        "en": {
+          "name": "Hardware",
+          "url": "https://www.caspeco.com/en/partner-category/hardware"
+        },
+        "no": {
+          "name": "Maskinvare",
+          "url": "https://www.caspeco.com/no/partner-category/maskinvare"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner-category/hardvara",
+        "https://www.caspeco.com/en/partner-category/hardware",
+        "https://www.caspeco.com/no/partner-category/maskinvare"
+      ],
+      "order": 6
+    },
+    {
+      "id": "integration-category-hotel",
+      "locales": {
+        "sv": {
+          "name": "Hotell",
+          "url": "https://www.caspeco.com/partner-category/hotell"
+        },
+        "en": {
+          "name": "Hotel",
+          "url": "https://www.caspeco.com/en/partner-category/hotel"
+        },
+        "no": {
+          "name": "Hotell",
+          "url": "https://www.caspeco.com/no/partner-category/hotell-no"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner-category/hotell",
+        "https://www.caspeco.com/en/partner-category/hotel",
+        "https://www.caspeco.com/no/partner-category/hotell-no"
+      ],
+      "order": 7
+    },
+    {
+      "id": "integration-category-invoicing",
+      "locales": {
+        "sv": {
+          "name": "Fakturering",
+          "url": "https://www.caspeco.com/partner-category/fakturering"
+        },
+        "en": {
+          "name": "Financial Services",
+          "url": "https://www.caspeco.com/en/partner-category/financial-services"
+        },
+        "no": {
+          "name": "Fakturering",
+          "url": "https://www.caspeco.com/no/partner-category/fakturering-no"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner-category/fakturering",
+        "https://www.caspeco.com/en/partner-category/financial-services",
+        "https://www.caspeco.com/no/partner-category/fakturering-no"
+      ],
+      "order": 8
+    },
+    {
+      "id": "integration-category-inventory",
+      "locales": {
+        "sv": {
+          "name": "Inventering",
+          "url": "https://www.caspeco.com/partner-category/inventering"
+        },
+        "no": {
+          "name": "Inversion",
+          "url": "https://www.caspeco.com/no/partner-category/inversion"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner-category/inventering",
+        "https://www.caspeco.com/no/partner-category/inversion"
+      ],
+      "order": 9
+    },
+    {
+      "id": "integration-category-loyalty",
+      "locales": {
+        "sv": {
+          "name": "Lojalitet",
+          "url": "https://www.caspeco.com/partner-category/lojalitet"
+        },
+        "no": {
+          "name": "Lojalitet",
+          "url": "https://www.caspeco.com/no/partner-category/lojalitet-no"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner-category/lojalitet",
+        "https://www.caspeco.com/no/partner-category/lojalitet-no"
+      ],
+      "order": 10
+    },
+    {
+      "id": "integration-category-other-partners",
+      "locales": {
+        "sv": {
+          "name": "Övriga partners",
+          "url": "https://www.caspeco.com/partner-category/ovriga-partners"
+        },
+        "en": {
+          "name": "Other Partners",
+          "url": "https://www.caspeco.com/en/partner-category/other-partners"
+        },
+        "no": {
+          "name": "Øvrige partnere",
+          "url": "https://www.caspeco.com/no/partner-category/ovrige-partnere"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner-category/ovriga-partners",
+        "https://www.caspeco.com/en/partner-category/other-partners",
+        "https://www.caspeco.com/en/partner-category/ovriga-partners",
+        "https://www.caspeco.com/no/partner-category/ovriga-partners-no",
+        "https://www.caspeco.com/no/partner-category/ovrige-partnere"
+      ],
+      "order": 11
+    },
+    {
+      "id": "integration-category-payments",
+      "locales": {
+        "no": {
+          "name": "Betalinger",
+          "url": "https://www.caspeco.com/no/partner-category/betalinger"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/no/partner-category/betalinger"
+      ],
+      "order": 12
+    },
+    {
+      "id": "integration-category-pos",
+      "locales": {
+        "sv": {
+          "name": "POS",
+          "url": "https://www.caspeco.com/partner-category/pos"
+        },
+        "en": {
+          "name": "POS",
+          "url": "https://www.caspeco.com/en/partner-category/pos-en"
+        },
+        "no": {
+          "name": "POS",
+          "url": "https://www.caspeco.com/no/partner-category/pos-no"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner-category/pos",
+        "https://www.caspeco.com/en/partner-category/pos-en",
+        "https://www.caspeco.com/no/partner-category/pos-no"
+      ],
+      "order": 13
+    },
+    {
+      "id": "integration-category-pos-to-analytics",
+      "locales": {
+        "sv": {
+          "name": "POS till Analys",
+          "url": "https://www.caspeco.com/partner-category/pos-till-analys"
+        },
+        "en": {
+          "name": "POS to Analytics",
+          "url": "https://www.caspeco.com/en/partner-category/pos-to-analytics"
+        },
+        "no": {
+          "name": "POS til Analyse",
+          "url": "https://www.caspeco.com/no/partner-category/pos-til-analyse-2"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner-category/pos-till-analys",
+        "https://www.caspeco.com/en/partner-category/pos-to-analytics",
+        "https://www.caspeco.com/no/partner-category/pos-til-analyse-2"
+      ],
+      "order": 14
+    },
+    {
+      "id": "integration-category-purchasing",
+      "locales": {
+        "sv": {
+          "name": "Inköp",
+          "url": "https://www.caspeco.com/partner-category/inkop"
+        },
+        "no": {
+          "name": "Innkjøp",
+          "url": "https://www.caspeco.com/no/partner-category/innkjop"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner-category/inkop",
+        "https://www.caspeco.com/no/partner-category/innkjop"
+      ],
+      "order": 15
+    },
+    {
+      "id": "integration-category-staff",
+      "locales": {
+        "sv": {
+          "name": "Personal",
+          "url": "https://www.caspeco.com/partner-category/personal"
+        },
+        "en": {
+          "name": "Staff / Personnel",
+          "url": "https://www.caspeco.com/en/partner-category/staff-personnel"
+        },
+        "no": {
+          "name": "Personale",
+          "url": "https://www.caspeco.com/no/partner-category/personale"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/partner-category/personal",
+        "https://www.caspeco.com/en/partner-category/personal",
+        "https://www.caspeco.com/en/partner-category/staff-personnel",
+        "https://www.caspeco.com/no/partner-category/personal-no",
+        "https://www.caspeco.com/no/partner-category/personale"
+      ],
+      "order": 16
+    }
+  ]
+}

@@ -1,0 +1,628 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "generated_at": "2026-12-02T12:00:00Z",
+    "sources": [
+      "https://www.caspeco.com/solutions/oppnar-snart",
+      "https://www.caspeco.com/en/solutions/opening-soon",
+      "https://www.caspeco.com/no/solutions/apner-snart",
+      "https://www.caspeco.com/fr/solutions/ouverture-prochaine",
+      "https://www.caspeco.com/frbg/solutions/ouverture-prochaine",
+      "https://www.caspeco.com/nl/solutions/binnenkort-open",
+      "https://www.caspeco.com/solutions/dags-att-byta-system",
+      "https://www.caspeco.com/en/solutions/levelling-up",
+      "https://www.caspeco.com/no/solutions/tar-neste-steg",
+      "https://www.caspeco.com/fr/solutions/passer-a-la-vitesse-superieure",
+      "https://www.caspeco.com/frbg/solutions/changer-de-systemes",
+      "https://www.caspeco.com/nl/solutions/overstappen",
+      "https://www.caspeco.com/solutions/oppnar-fler-enheter",
+      "https://www.caspeco.com/en/solutions/adding-locations",
+      "https://www.caspeco.com/no/solutions/apner-flere-steder",
+      "https://www.caspeco.com/fr/solutions/ouverture-nouveaux-etablissements",
+      "https://www.caspeco.com/frbg/solutions/ouverture-nouveaux-etablissements",
+      "https://www.caspeco.com/nl/solutions/vestigingen-toevoegen",
+      "https://www.caspeco.com/solutions/driver-en-storre-verksamhet",
+      "https://www.caspeco.com/en/solutions/operating-at-scale",
+      "https://www.caspeco.com/no/solutions/driver-i-stor-skala",
+      "https://www.caspeco.com/fr/solutions/gestion-a-grande-echelle",
+      "https://www.caspeco.com/frbg/solutions/gestion-a-grande-echelle",
+      "https://www.caspeco.com/nl/solutions/op-grote-schaal-werken"
+    ]
+  },
+  "items": [
+    {
+      "id": "solution-opening-soon",
+      "order": 1,
+      "product_ids": [
+        "product-pos",
+        "product-staff",
+        "product-booking",
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Öppnar snart",
+          "summary": "Kassa, schema, bokning och analys på plats innan dörrarna öppnar. Vi ser till att du kommer igång och utbildar personalen. Lägg ditt fokus på första servicen, låt oss hjälpa dig att få flyt på golvet och ha koll på siffrorna när kvällen är över.",
+          "description": "Kassa, schema, bokning och analys på plats innan dörrarna öppnar. Vi ser till att du kommer igång och utbildar personalen. Lägg ditt fokus på första servicen, låt oss hjälpa dig att få flyt på golvet och ha koll på siffrorna när kvällen är över. Du har en meny att färdigställa och ett team att bygga. Kassan, schemat och bokningarna ska bara fungera.",
+          "benefits": [
+            "Ta beställningar och betalt vid varje bord",
+            "Lägga schemat efter förväntat bokningsläge",
+            "Registrera varje arbetad timme redan från första passet",
+            "Se försäljning och personalkostnad efter varje servering",
+            "Lägga till nya verktyg när de lönar sig, utan att byta leverantör",
+            "Inget skrivs in två gånger",
+            "Färre surfplattor och skrivare",
+            "Synkas automatiskt",
+            "Pass efter bokningsläget",
+            "Instämplingar klara för lön",
+            "Personalkostnaden bredvid försäljningen",
+            "Gästerna bokar där och när de vill",
+            "Bokningen följer med till notan",
+            "Bokade gäster styr schemat"
+          ],
+          "url": "https://www.caspeco.com/solutions/oppnar-snart"
+        },
+        "en": {
+          "name": "Opening soon",
+          "summary": "Set up your POS, staff scheduling, booking and analytics before the doors open, so the first Friday runs and the first month close shows what it earned. Start with what you need now, add more when it pays. We set it up with you and train your team.",
+          "description": "Set up your POS, staff scheduling, booking and analytics before the doors open, so the first Friday runs and the first month close shows what it earned. Start with what you need now, add more when it pays. We set it up with you and train your team. You have a menu to finish and a team to build. Your POS, schedule and bookings should just work.",
+          "benefits": [
+            "Take orders and payments at every table",
+            "Build the schedule on expected bookings",
+            "Track every hour worked from the very first shift",
+            "See sales and staff cost after every service",
+            "Add new tools when they pay off, without changing your supplier",
+            "Orders sync automatically",
+            "Fewer tablets and printers",
+            "Nothing typed in twice",
+            "Shifts planned on bookings",
+            "Clock-ins ready for payroll",
+            "Staff costs next to sales",
+            "Guests book any time",
+            "Bookings linked to the bill",
+            "Covers shape the schedule"
+          ],
+          "url": "https://www.caspeco.com/en/solutions/opening-soon"
+        },
+        "no": {
+          "name": "Åpner snart",
+          "summary": "Sett opp kassesystem, vaktplanlegging, booking og analyse før dørene åpner, slik at den første fredagen går som den skal og den første månedsavslutningen viser hva du tjente. Start med det du trenger nå, og legg til mer når det lønner seg.",
+          "description": "Sett opp kassesystem, vaktplanlegging, booking og analyse før dørene åpner, slik at den første fredagen går som den skal og den første månedsavslutningen viser hva du tjente. Start med det du trenger nå, og legg til mer når det lønner seg. Vi setter det opp sammen med deg og gir teamet ditt opplæring. Du har en meny å gjøre ferdig og et team å bygge. Kassen, vaktplanen og bestillingene bør bare fungere.",
+          "benefits": [
+            "Ta imot bestillinger og betaling ved hvert bord",
+            "Lage vaktplanen ut fra forventede bestillinger",
+            "Registrere hver arbeidstime fra aller første vakt",
+            "Se salg og personalkostnader etter hver servering",
+            "Legge til nye verktøy når det lønner seg, uten å bytte leverandør",
+            "Bestillinger synkroniseres automatisk",
+            "Ingenting tastes inn to ganger",
+            "Færre nettbrett og skrivere",
+            "Vakter planlagt ut fra bestillinger",
+            "Innstemplinger klare for lønnskjøring",
+            "Personalkostnader ved siden av salget",
+            "Gjestene bestiller når som helst",
+            "Bestillinger koblet til regningen",
+            "Antall kuverter former vaktplanen"
+          ],
+          "url": "https://www.caspeco.com/no/solutions/apner-snart"
+        },
+        "fr": {
+          "name": "Ouverture prochaine",
+          "summary": "Mettez en place la caisse, le planning du personnel, les réservations et l’analyse avant l’ouverture des portes, pour que le premier vendredi se passe bien et que la première clôture mensuelle montre ce que vous avez gagné.",
+          "description": "Mettez en place la caisse, le planning du personnel, les réservations et l’analyse avant l’ouverture des portes, pour que le premier vendredi se passe bien et que la première clôture mensuelle montre ce que vous avez gagné. Commencez par ce dont vous avez besoin maintenant et ajoutez des modules quand cela devient rentable. Nous mettons tout en place avec vous et formons votre équipe. Vous avez une carte à finaliser et une équipe à constituer. Votre caisse, votre planning et vos réservations doivent simplement fonctionner.",
+          "benefits": [
+            "Prendre les commandes et les paiements à chaque table",
+            "Construire le planning à partir des réservations attendues",
+            "Suivre chaque heure travaillée dès le premier service",
+            "Consulter les ventes et le coût du personnel après chaque service",
+            "Ajouter de nouveaux outils quand ils deviennent rentables, sans changer de fournisseur",
+            "Commandes synchronisées automatiquement",
+            "Rien n’est saisi deux fois",
+            "Moins de tablettes et d’imprimantes",
+            "Des services planifiés selon les réservations",
+            "Des pointages prêts pour la paie",
+            "Le coût du personnel à côté des ventes",
+            "Les clients réservent à toute heure",
+            "Des réservations reliées à l’addition",
+            "Les couverts guident le planning"
+          ],
+          "url": "https://www.caspeco.com/fr/solutions/ouverture-prochaine"
+        },
+        "frbg": {
+          "name": "Ouverture prochaine",
+          "summary": "Configurez votre caisse, le planning du personnel, les réservations et l’analyse avant l’ouverture des portes, pour que le premier vendredi se déroule bien et que la première clôture mensuelle montre ce que vous avez gagné.",
+          "description": "Configurez votre caisse, le planning du personnel, les réservations et l’analyse avant l’ouverture des portes, pour que le premier vendredi se déroule bien et que la première clôture mensuelle montre ce que vous avez gagné. Commencez par ce dont vous avez besoin maintenant et ajoutez-en d’autres à mesure que votre activité se développe. Nous configurons tout avec vous et formons votre équipe. Vous avez un menu à finaliser et une équipe à constituer. Votre caisse, votre planning et vos réservations doivent simplement fonctionner.",
+          "benefits": [
+            "Prendre les commandes et les paiements à chaque table",
+            "Établir le planning selon les réservations attendues",
+            "Suivre chaque heure travaillée dès le premier service",
+            "Consulter les ventes et le coût du personnel après chaque service",
+            "Ajouter de nouveaux outils à mesure que votre activité se développe, sans changer de fournisseur",
+            "Commandes synchronisées automatiquement",
+            "Moins de tablettes et d’imprimantes",
+            "Rien à saisir deux fois",
+            "Services planifiés selon les réservations",
+            "Pointages prêts pour la paie",
+            "Coût du personnel à côté des ventes",
+            "Les clients réservent à toute heure",
+            "Réservations liées à l’addition",
+            "Les couverts déterminent le planning"
+          ],
+          "url": "https://www.caspeco.com/frbg/solutions/ouverture-prochaine"
+        },
+        "nl": {
+          "name": "Binnenkort open",
+          "summary": "Zet je kassa, personeelsplanning, reservaties en analyse klaar voordat de deuren opengaan, zodat de eerste vrijdag vlot verloopt en de eerste maandafsluiting toont wat het heeft opgebracht. Begin met wat je nu nodig hebt en voeg meer toe naarmate je zaak groeit.",
+          "description": "Zet je kassa, personeelsplanning, reservaties en analyse klaar voordat de deuren opengaan, zodat de eerste vrijdag vlot verloopt en de eerste maandafsluiting toont wat het heeft opgebracht. Begin met wat je nu nodig hebt en voeg meer toe naarmate je zaak groeit. We installeren alles samen met jou en leiden je team op. Je moet nog een menu afwerken en een team samenstellen. Je kassa, uurroosters en reservaties moeten gewoon werken.",
+          "benefits": [
+            "Bestellingen worden automatisch gesynchroniseerd",
+            "Minder tablets en printers",
+            "Niets dubbel ingeven",
+            "Diensten gepland op basis van reservaties",
+            "Gewerkte uren klaar voor de loonadministratie",
+            "Personeelskosten naast je omzet",
+            "Gasten reserveren wanneer ze willen",
+            "Reservaties gekoppeld aan de rekening",
+            "Het aantal couverts bepaalt het uurrooster",
+            "Bestsellers en gemiddelde rekening",
+            "Personeelskosten in % per dag",
+            "Zie rustige avonden op tijd aankomen"
+          ],
+          "url": "https://www.caspeco.com/nl/solutions/binnenkort-open"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/solutions/oppnar-snart",
+        "https://www.caspeco.com/en/solutions/opening-soon",
+        "https://www.caspeco.com/no/solutions/apner-snart",
+        "https://www.caspeco.com/fr/solutions/ouverture-prochaine",
+        "https://www.caspeco.com/frbg/solutions/ouverture-prochaine",
+        "https://www.caspeco.com/nl/solutions/binnenkort-open"
+      ]
+    },
+    {
+      "id": "solution-levelling-up",
+      "order": 2,
+      "product_ids": [
+        "product-pos",
+        "product-staff",
+        "product-booking",
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Dags att byta system",
+          "summary": "Separata verktyg för kassa, schema och bokningar gör det svårt att se vad en fullsatt kväll faktiskt ger. Caspeco kopplar ihop kassa, schemaläggning, bokning och analys och visar försäljning och personalkostnader sida vid sida.",
+          "description": "Separata verktyg för kassa, schema och bokningar gör det svårt att se vad en fullsatt kväll faktiskt ger. Caspeco kopplar ihop kassa, schemaläggning, bokning och analys och visar försäljning och personalkostnader sida vid sida. Känner du igen dig? Då är det dags att byta. När du går över till Caspeco följer dina uppgifter med. Nödlösningarna gör det inte.",
+          "benefits": [
+            "Beställningarna synkas automatiskt",
+            "Inget skrivs in två gånger",
+            "Färre surfplattor och skrivare",
+            "Schema byggt på prognos och bokningsläge",
+            "Timmar och dricks går direkt till lön",
+            "Personalkostnad i procent varje dag",
+            "Gästerna bokar när de vill",
+            "Bokningar kopplade till notan",
+            "Påminnelser skickas till gästerna",
+            "Storsäljare och snittnota",
+            "Personalkostnad i procent per dag",
+            "Svaga kvällar syns tidigt"
+          ],
+          "url": "https://www.caspeco.com/solutions/dags-att-byta-system"
+        },
+        "en": {
+          "name": "Levelling up",
+          "summary": "Separate tools for the schedule, POS and bookings make it hard to see what a busy night actually earned. Caspeco connects POS, staff scheduling, booking and analytics, showing sales and staff costs side by side. Plus, we’ll help you move your data and train your team.",
+          "description": "Separate tools for the schedule, POS and bookings make it hard to see what a busy night actually earned. Caspeco connects POS, staff scheduling, booking and analytics, showing sales and staff costs side by side. Plus, we’ll help you move your data and train your team. Nodding at two or more? Time to upgrade. When you switch to Caspeco, your data comes with you.",
+          "benefits": [
+            "Orders sync automatically",
+            "Fewer tablets and printers",
+            "Nothing typed in twice",
+            "Schedules built on forecasts",
+            "Hours flow into payroll",
+            "Staff cost % every day",
+            "Guests book any time",
+            "Bookings linked to the bill",
+            "Reminders sent to guests",
+            "Top sellers and average bills",
+            "Staff cost % by day",
+            "Spot slow nights early"
+          ],
+          "url": "https://www.caspeco.com/en/solutions/levelling-up"
+        },
+        "no": {
+          "name": "Oppgraderer oppsettet",
+          "summary": "Separate verktøy for kassen, vaktplanen og bookingene gjør det vanskelig å se hva en travel kveld faktisk ga. Caspeco kobler sammen kassesystem, vaktplanlegging, bestilling og analyse, og viser salg og personalkostnader side om side.",
+          "description": "Separate verktøy for kassen, vaktplanen og bookingene gjør det vanskelig å se hva en travel kveld faktisk ga. Caspeco kobler sammen kassesystem, vaktplanlegging, bestilling og analyse, og viser salg og personalkostnader side om side. I tillegg hjelper vi deg å flytte dataene og gir teamet ditt opplæring. Nikker du til to eller flere? Da er det tid for å oppgradere. Når du bytter til Caspeco, blir dataene med deg. Nødløsningene blir igjen.",
+          "benefits": [
+            "Bestillinger synkroniseres automatisk",
+            "Ingenting tastes inn to ganger",
+            "Færre nettbrett og skrivere",
+            "Vaktplaner bygget på prognoser",
+            "Timene går rett inn i lønnskjøringen",
+            "Lønnsprosent hver dag",
+            "Gjestene bestiller når som helst",
+            "Bookinger koblet til regningen",
+            "Påminnelser sendt til gjestene",
+            "Bestselgere og snittregninger",
+            "Lønnsprosent per dag",
+            "Se stille kvelder tidlig"
+          ],
+          "url": "https://www.caspeco.com/no/solutions/tar-neste-steg"
+        },
+        "fr": {
+          "name": "Modernisation de vos outils",
+          "summary": "Des outils séparés pour la caisse, le planning et les réservations empêchent de voir ce qu’une soirée chargée a vraiment rapporté. Caspeco relie la caisse, le planning du personnel, les réservations et l’analyse, et affiche les ventes et le coût du personnel côte à côte.",
+          "description": "Des outils séparés pour la caisse, le planning et les réservations empêchent de voir ce qu’une soirée chargée a vraiment rapporté. Caspeco relie la caisse, le planning du personnel, les réservations et l’analyse, et affiche les ventes et le coût du personnel côte à côte. En plus, nous vous aidons à transférer vos données et à former votre équipe. Vous vous reconnaissez dans au moins deux de ces situations ? Il est temps de changer d’outils. En passant à Caspeco, vos données vous suivent. Les éparpillements, eux, restent derrière vous.",
+          "benefits": [
+            "Commandes synchronisées automatiquement",
+            "Rien n’est saisi deux fois",
+            "Moins de tablettes et d’imprimantes",
+            "Des plannings construits sur les prévisions",
+            "Les heures alimentent directement la paie",
+            "Le ratio de masse salariale chaque jour",
+            "Les clients réservent à toute heure",
+            "Des réservations reliées à l’addition",
+            "Rappels envoyés aux clients",
+            "Meilleures ventes et tickets moyens",
+            "Ratio de masse salariale par jour",
+            "Repérez tôt les soirées calmes"
+          ],
+          "url": "https://www.caspeco.com/fr/solutions/passer-a-la-vitesse-superieure"
+        },
+        "frbg": {
+          "name": "Changer de systèmes",
+          "summary": "Avec des outils séparés pour la caisse, le planning et les réservations, difficile de savoir ce qu’une soirée chargée a vraiment rapporté. Caspeco relie la caisse, le planning du personnel, les réservations et l’analyse, et affiche les ventes et le coût du personnel côte à côte.",
+          "description": "Avec des outils séparés pour la caisse, le planning et les réservations, difficile de savoir ce qu’une soirée chargée a vraiment rapporté. Caspeco relie la caisse, le planning du personnel, les réservations et l’analyse, et affiche les ventes et le coût du personnel côte à côte. En plus, nous vous aidons à transférer vos données et à former votre équipe. Vous vous reconnaissez dans au moins deux de ces situations? Il est temps de changer de système. Quand vous passez à Caspeco, vos données vous suivent. Les solutions bricolées, elles, restent derrière vous.",
+          "benefits": [
+            "Commandes synchronisées automatiquement",
+            "Moins de tablettes et d’imprimantes",
+            "Rien à saisir deux fois",
+            "Des plannings établis sur les prévisions",
+            "Les heures alimentent directement la paie",
+            "Coût du personnel en % chaque jour",
+            "Les clients réservent à toute heure",
+            "Réservations liées à l’addition",
+            "Rappels envoyés aux clients",
+            "Meilleures ventes et tickets moyens",
+            "Coût du personnel en % par jour",
+            "Repérez tôt les soirées calmes"
+          ],
+          "url": "https://www.caspeco.com/frbg/solutions/changer-de-systemes"
+        },
+        "nl": {
+          "name": "Je huidige systemen veranderen",
+          "summary": "Afzonderlijke systemen voor kassa, uurroosters en reservaties maken het moeilijk om te zien wat een drukke avond echt heeft opgebracht. Caspeco verbindt kassa, personeelsplanning, reservaties en analyse en toont omzet en personeelskosten naast elkaar.",
+          "description": "Afzonderlijke systemen voor kassa, uurroosters en reservaties maken het moeilijk om te zien wat een drukke avond echt heeft opgebracht. Caspeco verbindt kassa, personeelsplanning, reservaties en analyse en toont omzet en personeelskosten naast elkaar. Bovendien helpen we je om je gegevens over te zetten en je team op te leiden. Herken je er twee of meer? Tijd om over te stappen. Wanneer je naar Caspeco overstapt, gaan je gegevens mee. De noodoplossingen niet.",
+          "benefits": [
+            "Bestellingen worden automatisch gesynchroniseerd",
+            "Minder tablets en printers",
+            "Niets dubbel ingeven",
+            "Uurroosters op basis van prognoses",
+            "Uren gaan automatisch naar de loonadministratie",
+            "Personeelskosten in % elke dag",
+            "Gasten reserveren wanneer ze willen",
+            "Reservaties gekoppeld aan de rekening",
+            "Herinneringen naar je gasten",
+            "Bestsellers en gemiddelde rekeningen",
+            "Personeelskosten in % per dag",
+            "Zie rustige avonden op tijd aankomen"
+          ],
+          "url": "https://www.caspeco.com/nl/solutions/overstappen"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/solutions/dags-att-byta-system",
+        "https://www.caspeco.com/en/solutions/levelling-up",
+        "https://www.caspeco.com/no/solutions/tar-neste-steg",
+        "https://www.caspeco.com/fr/solutions/passer-a-la-vitesse-superieure",
+        "https://www.caspeco.com/frbg/solutions/changer-de-systemes",
+        "https://www.caspeco.com/nl/solutions/overstappen"
+      ]
+    },
+    {
+      "id": "solution-adding-locations",
+      "order": 3,
+      "product_ids": [
+        "product-pos",
+        "product-staff",
+        "product-booking",
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Öppnar fler enheter",
+          "summary": "Restaurang nummer två, tre eller fem förändrar arbetet. Fler team, fler chefer, fler siffror att hålla koll på. Caspeco kopplar ihop försäljning, personal och bokningar på alla enheter, så att du kan jämföra dem och agera på det du ser, inte på det du hör på måndagen.",
+          "description": "Restaurang nummer två, tre eller fem förändrar arbetet. Fler team, fler chefer, fler siffror att hålla koll på. Caspeco kopplar ihop försäljning, personal och bokningar på alla enheter, så att du kan jämföra dem och agera på det du ser, inte på det du hör på måndagen. Det som fungerade när du stod på golvet varje kväll fungerar inte alltid när du driver flera enheter. Frågorna förändras, men tillväxt ska inte betyda att fem restauranger drivs på fem olika sätt. Vilken enhet går egentligen bäst? Se försäljning, personalkostnad och marginal för varje enhet sida vid sida, så att du vet vilken som bär gruppen och varför. Varför är personalkostnaden högre där? Måste jag uppdatera menyer och priser restaurang för restaurang? Kan personalen jobba på flera enheter?",
+          "benefits": [
+            "Central meny med lokala justeringar",
+            "Lokal meny anpassad för varje enhet",
+            "Färre surfplattor och skrivare",
+            "Jämför försäljning och marginaler",
+            "Jämför enheterna med varandra",
+            "Upptäck trender i hela gruppen",
+            "Manuell administration Färre kalkylark och rapporter som skrivs in på nytt varje vecka.",
+            "Att lära personalen flera verktyg Ett system att lära sig, oavsett vilken enhet de jobbar på.",
+            "Att skriva in samma uppgifter två gånger Skriv in det en gång, så finns det överallt.",
+            "Gissningar Fatta beslut på varje enhets siffror, inte på magkänsla.",
+            "Tid med gästerna och teamet Mindre tid på kontoret, mer tid på golvet.",
+            "Beslut som bygger på verkliga siffror Personalkostnad och försäljning per enhet, varje dag.",
+            "Färre delar att hålla ihop Ett inlogg, en leverantör, oavsett hur många enheter.",
+            "En partner att vända sig till när du behöver hjälp Ett nummer att ringa. Om något går sönder lagar vi det."
+          ],
+          "url": "https://www.caspeco.com/solutions/oppnar-fler-enheter"
+        },
+        "en": {
+          "name": "Adding locations",
+          "summary": "Restaurant number two, three or five changes the job. More teams, more managers, more numbers to track. Caspeco connects sales, staff and bookings across every site, so you compare locations and act on what you see, not what you hear on Monday.",
+          "description": "Restaurant number two, three or five changes the job. More teams, more managers, more numbers to track. Caspeco connects sales, staff and bookings across every site, so you compare locations and act on what you see, not what you hear on Monday. What worked when you were on the floor every night doesn't always work when you're running several sites. The questions change. And growth shouldn't mean five restaurants run five different ways. Which location is actually performing best? See sales, staff costs and margins for every site side by side, so you know which one is carrying the group, and why. Why are labor costs higher there? Do I have to update menus and prices restaurant by restaurant? Can staff work across locations?",
+          "benefits": [
+            "Compare sales and margins",
+            "Benchmark between locations",
+            "Spot trends across the group",
+            "Central menu, local tweaks",
+            "Fewer tablets and printers",
+            "Manual admin. Fewer spreadsheets and re-keyed reports every week.",
+            "Training your team in multiple tools. One system to learn, whichever site they work at.",
+            "Entering the same information twice. Enter it once and it's there everywhere.",
+            "Guesswork. Decide on each site's numbers, not gut feelings.",
+            "Time with guests and your team. Less time in the office, more time on the floor.",
+            "Decisions backed by real data. Staff cost and sales per site, every day.",
+            "Fewer moving parts to manage. One login, one supplier, however many sites.",
+            "One partner to turn to when you need help. One number to call. If something breaks, we fix it.",
+            "Fragmented systems cost money. Every extra tool means another login, invoice and export."
+          ],
+          "url": "https://www.caspeco.com/en/solutions/adding-locations"
+        },
+        "no": {
+          "name": "Åpner flere steder",
+          "summary": "Den andre, tredje eller femte restauranten endrer jobben. Flere team, flere ledere, flere tall å følge med på. Caspeco kobler sammen salg, ansatte og bestillinger på tvers av alle steder, slik at du kan sammenligne stedene og handle ut fra det du ser, ikke det du hører på mandag.",
+          "description": "Den andre, tredje eller femte restauranten endrer jobben. Flere team, flere ledere, flere tall å følge med på. Caspeco kobler sammen salg, ansatte og bestillinger på tvers av alle steder, slik at du kan sammenligne stedene og handle ut fra det du ser, ikke det du hører på mandag. Det som fungerte da du sto på gulvet hver kveld, fungerer ikke alltid når du driver flere steder. Spørsmålene endrer seg. Og vekst bør ikke bety at fem restauranter drives på fem ulike måter. Hvilket sted gjør det faktisk best? Se salg, personalkostnader og marginer for hvert sted side om side, så du vet hvilket sted som bærer gruppen, og hvorfor. Hvorfor er lønnskostnadene høyere der? Må jeg oppdatere menyer og priser restaurant for restaurant? Kan ansatte jobbe på flere steder?",
+          "benefits": [
+            "Sammenlign salg og marginer",
+            "Sammenlign stedene med hverandre",
+            "Se trender i hele gruppen",
+            "Sentral meny, lokale tilpasninger",
+            "Ingenting tastes inn to ganger",
+            "Færre nettbrett og skrivere",
+            "Manuell administrasjon Færre regneark og rapporter som tastes inn på nytt hver uke.",
+            "Opplæring av teamet i flere verktøyEt system å lære, uansett hvilket sted de jobber på.",
+            "Å legge inn den samme informasjonen to ganger Legg den inn én gang, så finnes den overalt.",
+            "Tid med gjestene og teamet Mindre tid på kontoret, mer tid på gulvet.",
+            "Beslutninger basert på ekte data Personalkostnader og salg per sted, hver dag.",
+            "Færre ting å holde styr påÉn innlogging, én leverandør, uansett hvor mange steder.",
+            "Én partner å henvende seg til når du trenger hjelp Ett nummer å ringe. Hvis noe slutter å virke, fikser vi det.",
+            "Oppsplittede systemer koster penger Hvert ekstra verktøy betyr en innlogging, en faktura og en eksport til."
+          ],
+          "url": "https://www.caspeco.com/no/solutions/apner-flere-steder"
+        },
+        "fr": {
+          "name": "Ouverture de nouveaux établissements",
+          "summary": "Le deuxième, le troisième ou le cinquième restaurant change votre métier. Plus d’équipes, plus de responsables, plus de chiffres à suivre.",
+          "description": "Le deuxième, le troisième ou le cinquième restaurant change votre métier. Plus d’équipes, plus de responsables, plus de chiffres à suivre. Caspeco relie les ventes, le personnel et les réservations de tous vos sites, pour que vous compariez vos établissements et agissiez sur ce que vous voyez, pas sur ce que vous entendez le lundi. Ce qui fonctionnait quand vous étiez en salle tous les soirs ne fonctionne pas toujours quand vous gérez plusieurs sites. Les questions changent. Et grandir ne devrait pas vouloir dire cinq restaurants gérés de cinq façons différentes. Quel établissement est vraiment le plus performant ? Consultez côte à côte les ventes, le coût du personnel et les marges de chaque site, pour savoir lequel porte le groupe, et pourquoi. Pourquoi la masse salariale est-elle plus élevée là-bas ? Dois-je mettre à jour les cartes et les prix restaurant par restaurant ? Le personnel peut-il travailler sur plusieurs établissements ?",
+          "benefits": [
+            "Comparez les ventes et les marges",
+            "Comparez vos établissements entre eux",
+            "Repérez les tendances dans tout le groupe",
+            "Carte centrale, ajustements locaux",
+            "Rien n’est saisi deux fois",
+            "Moins de tablettes et d’imprimantes",
+            "D’administratif manuel Moins de tableurs et de rapports ressaisis chaque semaine.",
+            "De formations à plusieurs outilsUn seul système à apprendre, quel que soit le site où l’on travaille.",
+            "De double saisie Saisissez une fois, l’information est partout.",
+            "D’approximations Décidez à partir des chiffres de chaque site, pas à l’instinct.",
+            "De temps avec les clients et votre équipe Moins de temps au bureau, plus de temps en salle.",
+            "De décisions fondées sur des données réellesLe coût du personnel et les ventes par site, chaque jour.",
+            "Moins d’éléments à gérerUn identifiant, un fournisseur, quel que soit le nombre de sites.",
+            "Un partenaire vers qui se tourner quand vous avez besoin d’aideUn seul numéro à appeler. Si quelque chose ne fonctionne plus, nous le réparons."
+          ],
+          "url": "https://www.caspeco.com/fr/solutions/ouverture-nouveaux-etablissements"
+        },
+        "frbg": {
+          "name": "Ouverture de nouveaux établissements",
+          "summary": "Un deuxième, troisième ou cinquième restaurant change votre métier. Plus d’équipes, plus de responsables, plus de chiffres à suivre.",
+          "description": "Un deuxième, troisième ou cinquième restaurant change votre métier. Plus d’équipes, plus de responsables, plus de chiffres à suivre. Caspeco relie les ventes, le personnel et les réservations de tous vos établissements, pour que vous compariez vos sites et agissiez sur ce que vous voyez, pas sur ce que vous entendez le lundi. Ce qui fonctionnait quand vous étiez en salle tous les soirs ne fonctionne pas toujours quand vous gérez plusieurs établissements. Les questions changent. Et grandir ne devrait pas signifier que cinq restaurants fonctionnent de cinq façons différentes. Quel établissement est vraiment le plus performant? Consultez côte à côte les ventes, le coût du personnel et les marges de chaque établissement, pour savoir lequel porte le groupe, et pourquoi. Pourquoi le coût du personnel est-il plus élevé là-bas? Dois-je mettre à jour les menus et les prix restaurant par restaurant? Le personnel peut-il travailler dans plusieurs établissements?",
+          "benefits": [
+            "Comparez les ventes et les marges",
+            "Comparez les établissements entre eux",
+            "Repérez les tendances dans tout le groupe",
+            "Un menu central, des ajustements locaux",
+            "Moins de tablettes et d’imprimantes",
+            "L’administration manuelle Moins de tableurs et de rapports ressaisis chaque semaine.",
+            "La formation de votre équipe à plusieurs outilsUn seul système à apprendre, quel que soit l’établissement où ils travaillent.",
+            "La saisie des mêmes informations deux fois Saisissez-les une fois, elles sont disponibles partout.",
+            "Les approximations Décidez sur la base des chiffres de chaque établissement, pas à l’instinct.",
+            "Du temps avec vos clients et votre équipe Moins de temps au bureau, plus de temps en salle.",
+            "Des décisions fondées sur des données réellesLe coût du personnel et les ventes par établissement, chaque jour.",
+            "Moins d’éléments à gérerUn identifiant, un fournisseur, quel que soit le nombre d’établissements.",
+            "Un seul partenaire vers qui vous tourner quand vous avez besoin d’aideUn seul numéro à appeler. Si quelque chose ne fonctionne plus, nous le réparons.",
+            "Des systèmes éclatés coûtent de l’argent Chaque outil supplémentaire signifie un identifiant, une facture et un export de plus."
+          ],
+          "url": "https://www.caspeco.com/frbg/solutions/ouverture-nouveaux-etablissements"
+        },
+        "nl": {
+          "name": "Vestigingen toevoegen",
+          "summary": "Restaurant nummer twee, drie of vijf verandert je job. Meer teams, meer verantwoordelijken, meer cijfers om op te volgen. Caspeco verbindt omzet, personeel en reservaties over al je vestigingen heen, zodat je locaties vergelijkt en handelt op wat je ziet, niet op wat je maandag hoort.",
+          "description": "Restaurant nummer twee, drie of vijf verandert je job. Meer teams, meer verantwoordelijken, meer cijfers om op te volgen. Caspeco verbindt omzet, personeel en reservaties over al je vestigingen heen, zodat je locaties vergelijkt en handelt op wat je ziet, niet op wat je maandag hoort. Wat werkte toen je elke avond op de vloer stond, werkt niet altijd wanneer je meerdere vestigingen runt. De vragen veranderen. En groei mag niet betekenen dat vijf restaurants op vijf verschillende manieren draaien. Welke locatie presteert echt het best? Waarom zijn de personeelskosten daar hoger? Moet ik menu's en prijzen restaurant per restaurant bijwerken? Kunnen medewerkers op verschillende locaties werken?",
+          "benefits": [
+            "Vergelijk omzet en marges",
+            "Vergelijk locaties onderling",
+            "Zie trends in de hele groep",
+            "Centraal menu, lokale aanpassingen",
+            "Minder tablets en printers",
+            "Manuele administratie Minder spreadsheets en overgetypte rapporten, elke week.",
+            "Je team opleiden in meerdere tools Eén systeem om te leren, in welke vestiging ze ook werken.",
+            "Dezelfde informatie twee keer ingeven Geef het één keer in en het staat overal.",
+            "Giswerk Beslis op basis van de cijfers van elke vestiging, niet op gevoel.",
+            "Tijd met je gasten en je team Minder tijd op kantoor, meer tijd op de vloer.",
+            "Beslissingen op basis van echte gegevens Personeelskosten en omzet per vestiging, elke dag.",
+            "Minder losse onderdelen om te beheren Eén login, één leverancier, ongeacht het aantal vestigingen.",
+            "Eén partner bij wie je terecht kunt wanneer je hulp nodig hebt Eén telefoonnummer. Gaat er iets mis, dan lossen wij het op.",
+            "Versnipperde systemen kosten geld Elke extra tool betekent een extra login, factuur en export."
+          ],
+          "url": "https://www.caspeco.com/nl/solutions/vestigingen-toevoegen"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/solutions/oppnar-fler-enheter",
+        "https://www.caspeco.com/en/solutions/adding-locations",
+        "https://www.caspeco.com/no/solutions/apner-flere-steder",
+        "https://www.caspeco.com/fr/solutions/ouverture-nouveaux-etablissements",
+        "https://www.caspeco.com/frbg/solutions/ouverture-nouveaux-etablissements",
+        "https://www.caspeco.com/nl/solutions/vestigingen-toevoegen"
+      ]
+    },
+    {
+      "id": "solution-operating-at-scale",
+      "order": 4,
+      "product_ids": [
+        "product-pos",
+        "product-staff",
+        "product-booking",
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Driver en större verksamhet",
+          "summary": "Caspeco ger er bokning, försäljning, personalkostnad och lön från varje enhet i samma vy. Så att det blir enkelt att prata om hur det går, oavsett vilken roll du har.",
+          "description": "Caspeco ger er bokning, försäljning, personalkostnad och lön från varje enhet i samma vy. Så att det blir enkelt att prata om hur det går, oavsett vilken roll du har. Det som fungerar för fem restauranger kan börja knaka vid femton. Rapporterna kommer sent och varje enhet räknar på sitt eget sätt. Huvudkontoret behöver en tydlig översikt av siffrorna. Enheterna behöver verktyg som håller en fredagskväll. Se till att ni har båda. Vilken enhet går egentligen bäst? Försäljning, personalkostnad och marginal för varje enhet, sida vid sida. Varför är personalkostnaden högre där? Måste vi ändra menyer och priser restaurang för restaurang? Kan personalen jobba på flera enheter?",
+          "benefits": [
+            "Central hantering för minimal insats",
+            "Lokala variationer för maximal frihet",
+            "Oavsett modell, färre surfplattor och skrivare",
+            "Jämför försäljning och marginaler",
+            "Jämför enheterna med varandra",
+            "Upptäck trender i hela gruppen",
+            "Digitala avtal för många enheter",
+            "Personalkostnad i procent per enhet",
+            "Timmar och dricks går direkt till lön.",
+            "Bokningsöversikt för hela gruppen",
+            "Bokningar kopplade till notan",
+            "Bokade gäster styr schemat",
+            "Rapporter för grupp och enhet",
+            "Jämför enheter vecka för vecka"
+          ],
+          "url": "https://www.caspeco.com/solutions/driver-en-storre-verksamhet"
+        },
+        "en": {
+          "name": "Operating at scale",
+          "summary": "Caspeco connects both – with sales, staff costs and payroll from every venue in one view. We’ll handle the move.",
+          "description": "Caspeco connects both – with sales, staff costs and payroll from every venue in one view. We’ll handle the move. What works for five restaurants starts to strain at fifteen. Reports arrive late, and every venue counts things its own way. HQ needs one version of the numbers. The venues need tools that hold up on a Friday night. You need both. Which location is actually performing best? Compare sales, staff cost and margins for every venue side by side, in one view for the whole group. Why are labor costs higher there? Do I have to update menus and prices restaurant by restaurant? Can staff work across locations?",
+          "benefits": [
+            "Compare sales and margins",
+            "Benchmark between locations",
+            "Spot trends across the group",
+            "Central menu, local adjustments",
+            "Fewer tablets and printers",
+            "Staff cost % per venue",
+            "Schedules built on forecasts",
+            "Act before the month closes",
+            "Share staff between venues",
+            "Digital contracts",
+            "Hours ready for payroll",
+            "Copy the setup to a new venue",
+            "One number to call",
+            "Add more when it pays"
+          ],
+          "url": "https://www.caspeco.com/en/solutions/operating-at-scale"
+        },
+        "no": {
+          "name": "Driver i stor skala",
+          "summary": "Caspeco kobler sammen begge, med salg, personalkostnader og lønn fra hvert serveringssted i én oversikt. Vi tar oss av flyttingen.",
+          "description": "Caspeco kobler sammen begge, med salg, personalkostnader og lønn fra hvert serveringssted i én oversikt. Vi tar oss av flyttingen. Det som fungerer for fem restauranter, begynner å knake ved femten. Rapportene kommer sent, og hvert sted teller på sin egen måte. Hovedkontoret trenger én versjon av tallene. Serveringsstedene trenger verktøy som holder mål en fredagskveld. Du trenger begge deler. Hvilket sted gjør det faktisk best? Sammenlign salg, personalkostnader og marginer for hvert serveringssted side om side, i én oversikt for hele gruppen. Hvorfor er lønnskostnadene høyere der? Må jeg oppdatere menyer og priser restaurant for restaurant? Kan ansatte jobbe på flere steder?",
+          "benefits": [
+            "Sammenlign salg og marginer",
+            "Sammenlign stedene med hverandre",
+            "Se trender i hele gruppen",
+            "Sentral meny, lokale tilpasninger",
+            "Ingenting tastes inn to ganger",
+            "Færre nettbrett og skrivere",
+            "Lønnsprosent per serveringssted",
+            "Vaktplaner bygget på prognoser",
+            "Handle før måneden er avsluttet",
+            "Del ansatte mellom serveringssteder",
+            "Digitale kontrakter",
+            "Timer klare for lønnskjøring",
+            "Kopier oppsettet til et nytt serveringssted",
+            "Ett nummer å ringe"
+          ],
+          "url": "https://www.caspeco.com/no/solutions/driver-i-stor-skala"
+        },
+        "fr": {
+          "name": "Gestion à grande échelle",
+          "summary": "Caspeco relie les deux, avec les ventes, le coût du personnel et la paie de chaque établissement dans une même vue. Nous nous occupons du changement de système.",
+          "description": "Caspeco relie les deux, avec les ventes, le coût du personnel et la paie de chaque établissement dans une même vue. Nous nous occupons du changement de système. Ce qui fonctionne pour cinq restaurants commence à coincer à quinze. Les rapports arrivent en retard, et chaque établissement compte à sa façon. Le siège a besoin d’une seule version des chiffres. Les établissements ont besoin d’outils qui tiennent un vendredi soir. Il vous faut les deux. Quel établissement est vraiment le plus performant ? Comparez côte à côte les ventes, le coût du personnel et les marges de chaque établissement, dans une même vue pour tout le groupe. Pourquoi la masse salariale est-elle plus élevée là-bas ? Dois-je mettre à jour les cartes et les prix restaurant par restaurant ? Le personnel peut-il travailler sur plusieurs établissements ?",
+          "benefits": [
+            "Comparez les ventes et les marges",
+            "Comparez vos établissements entre eux",
+            "Repérez les tendances dans tout le groupe",
+            "Carte centrale, ajustements locaux",
+            "Rien n’est saisi deux fois",
+            "Moins de tablettes et d’imprimantes",
+            "Ratio de masse salariale par établissement",
+            "Des plannings construits sur les prévisions",
+            "Agissez avant la clôture du mois",
+            "Partagez le personnel entre les établissements",
+            "Contrats numériques",
+            "Des heures prêtes pour la paie",
+            "Copiez la configuration sur un nouvel établissement",
+            "Un seul numéro à appeler"
+          ],
+          "url": "https://www.caspeco.com/fr/solutions/gestion-a-grande-echelle"
+        },
+        "frbg": {
+          "name": "Gestion à grande échelle",
+          "summary": "Caspeco relie les deux, avec les ventes, le coût du personnel et la paie de chaque établissement dans une même vue. Nous nous occupons du changement de système.",
+          "description": "Caspeco relie les deux, avec les ventes, le coût du personnel et la paie de chaque établissement dans une même vue. Nous nous occupons du changement de système. Ce qui fonctionne pour cinq restaurants commence à coincer à quinze. Les rapports arrivent en retard et chaque établissement compte à sa façon. Le siège a besoin d’une seule version des chiffres. Les établissements ont besoin d’outils qui tiennent le coup un vendredi soir. Vous avez besoin des deux. Quel établissement est vraiment le plus performant? Comparez côte à côte les ventes, le coût du personnel et les marges de chaque établissement, dans une même vue pour tout le groupe. Pourquoi le coût du personnel est-il plus élevé là-bas? Dois-je mettre à jour les menus et les prix restaurant par restaurant? Le personnel peut-il travailler dans plusieurs établissements?",
+          "benefits": [
+            "Comparez les ventes et les marges",
+            "Comparez les établissements entre eux",
+            "Repérez les tendances dans tout le groupe",
+            "Des menus centralisés et des ajustements locaux",
+            "Moins de tablettes et d’imprimantes",
+            "Coût du personnel en % par établissement",
+            "Des plannings établis sur les prévisions",
+            "Agissez avant la clôture du mois",
+            "Partagez du personnel entre établissements",
+            "Contrats numériques",
+            "Heures prêtes pour la paie",
+            "Copiez la configuration dans un nouvel établissement",
+            "Un seul numéro à appeler",
+            "Ajoutez des modules à mesure que votre activité se développe"
+          ],
+          "url": "https://www.caspeco.com/frbg/solutions/gestion-a-grande-echelle"
+        },
+        "nl": {
+          "name": "Op grote schaal werken",
+          "summary": "Caspeco verbindt beide, met omzet, personeelskosten en loonadministratie van elke vestiging in één overzicht. Wij regelen de overstap.",
+          "description": "Caspeco verbindt beide, met omzet, personeelskosten en loonadministratie van elke vestiging in één overzicht. Wij regelen de overstap. Wat werkt voor vijf restaurants, begint te knellen bij vijftien. Rapporten komen te laat binnen en elke vestiging telt op haar eigen manier. Het hoofdkantoor heeft één versie van de cijfers nodig. De vestigingen hebben tools nodig die standhouden op een vrijdagavond. Jij hebt beide nodig. Welke locatie presteert echt het best? Vergelijk omzet, personeelskosten en marges van elke vestiging naast elkaar, in één overzicht voor de hele groep. Waarom zijn de personeelskosten daar hoger? Moet ik menu's en prijzen restaurant per restaurant bijwerken? Kunnen medewerkers op verschillende locaties werken?",
+          "benefits": [
+            "Vergelijk omzet en marges",
+            "Vergelijk locaties onderling",
+            "Zie trends in de hele groep",
+            "Centraal menu, lokale aanpassingen",
+            "Minder tablets en printers",
+            "Personeelskosten in % per vestiging",
+            "Uurroosters op basis van prognoses",
+            "Grijp in voordat de maand afgesloten is",
+            "Deel personeel tussen vestigingen",
+            "Digitale contracten",
+            "Uren klaar voor de loonadministratie",
+            "Kopieer de configuratie naar een nieuwe vestiging",
+            "Eén telefoonnummer",
+            "Voeg meer toe naarmate je zaak groeit"
+          ],
+          "url": "https://www.caspeco.com/nl/solutions/op-grote-schaal-werken"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/solutions/driver-en-storre-verksamhet",
+        "https://www.caspeco.com/en/solutions/operating-at-scale",
+        "https://www.caspeco.com/no/solutions/driver-i-stor-skala",
+        "https://www.caspeco.com/fr/solutions/gestion-a-grande-echelle",
+        "https://www.caspeco.com/frbg/solutions/gestion-a-grande-echelle",
+        "https://www.caspeco.com/nl/solutions/op-grote-schaal-werken"
+      ]
+    }
+  ]
+}

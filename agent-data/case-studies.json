@@ -1,0 +1,1174 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "generated_at": "2026-12-02T12:00:00Z",
+    "sources": [
+      "https://www.caspeco.com/sitemap.xml",
+      "https://www.caspeco.com/kundcase",
+      "https://www.caspeco.com/en/case-studies",
+      "https://www.caspeco.com/no/kasusstudier",
+      "https://www.caspeco.com/fr/etude-de-cas",
+      "https://www.caspeco.com/frbg/etude-de-cas",
+      "https://www.caspeco.com/nl/klantencases",
+      "https://www.caspeco.com/case/dahlboms",
+      "https://www.caspeco.com/case/mando-steakhouse",
+      "https://www.caspeco.com/case/noema",
+      "https://www.caspeco.com/case/radisson-blu-trysil",
+      "https://www.caspeco.com/case/freaks",
+      "https://www.caspeco.com/case/ess-group",
+      "https://www.caspeco.com/case/stars-and-stripes",
+      "https://www.caspeco.com/case/matmuren",
+      "https://www.caspeco.com/case/surflogiet",
+      "https://www.caspeco.com/case/bake-me-up",
+      "https://www.caspeco.com/case/tres-bien-hos-le-galopin",
+      "https://www.caspeco.com/case/joys-foodbar",
+      "https://www.caspeco.com/case/den-gyllene-raven",
+      "https://www.caspeco.com/case/restauranthuset-fagerasen",
+      "https://www.caspeco.com/en/case/radisson-blu-trysil",
+      "https://www.caspeco.com/en/case/freaks",
+      "https://www.caspeco.com/en/case/ess-group",
+      "https://www.caspeco.com/en/case/stars-and-stripes-work-continously-with-profit-optimization",
+      "https://www.caspeco.com/en/case/bake-me-up",
+      "https://www.caspeco.com/en/case/tres-bien-hos-le-galopin",
+      "https://www.caspeco.com/en/case/joys-foodbar",
+      "https://www.caspeco.com/en/case/den-gyllene-raven",
+      "https://www.caspeco.com/en/case/restauranthuset-fagerasen",
+      "https://www.caspeco.com/no/case/radisson-blu-trysil",
+      "https://www.caspeco.com/no/case/ess-group",
+      "https://www.caspeco.com/no/case/stars-and-stripes",
+      "https://www.caspeco.com/no/case/harlem",
+      "https://www.caspeco.com/no/case/bake-me-up",
+      "https://www.caspeco.com/no/case/tres-bien-hos-le-galopin",
+      "https://www.caspeco.com/no/case/joys-foodbar",
+      "https://www.caspeco.com/no/case/den-gyldne-ravn",
+      "https://www.caspeco.com/no/case/restaurang-fagerasen",
+      "https://www.caspeco.com/fr/case/radisson-blu-trysil",
+      "https://www.caspeco.com/fr/case/stars-and-stripes-optimisation-rentabilite",
+      "https://www.caspeco.com/fr/case/le-galopin",
+      "https://www.caspeco.com/fr/case/renard-dor",
+      "https://www.caspeco.com/frbg/case/radisson-blu-trysil",
+      "https://www.caspeco.com/frbg/case/stars-and-stripes-margin-13-pourcent",
+      "https://www.caspeco.com/frbg/case/tres-bien-chez-le-galopin",
+      "https://www.caspeco.com/frbg/case/le-renard-dor",
+      "https://www.caspeco.com/nl/case/noema",
+      "https://www.caspeco.com/nl/case/radisson-blu-trysil",
+      "https://www.caspeco.com/nl/case/tres-bien-bij-le-galopin"
+    ]
+  },
+  "items": [
+    {
+      "id": "case-bake-me-up",
+      "customer": {
+        "name": "Bake Me Up",
+        "country": "NO",
+        "city": "Oslo"
+      },
+      "industry_ids": [
+        "industry-cafes"
+      ],
+      "product_ids": [
+        "product-pos",
+        "product-staff",
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Smör, socker och ett komplett restaurangsystem",
+          "summary": "Mindre stress och ökad lönsamhet för Oslos mest välgräddade bagerikedja.",
+          "results": [],
+          "quote": {
+            "text": "Vi har fått lägre lönekostnad och ökat vår försäljning",
+            "author": "Christoffer Westby",
+            "role": "Drift chef"
+          },
+          "url": "https://www.caspeco.com/case/bake-me-up"
+        },
+        "en": {
+          "title": "Butter, sugar and a complete restaurant system",
+          "summary": "Less stress and increased profitability for Oslo's best-baked bakery chain.",
+          "results": [],
+          "quote": {
+            "text": "We have lowered our payroll costs and increased our sales",
+            "author": "Christoffer Westby",
+            "role": "Operations Manager"
+          },
+          "url": "https://www.caspeco.com/en/case/bake-me-up"
+        },
+        "no": {
+          "title": "Smør, sukker og et komplett restaurantsystem",
+          "summary": "Mindre stress og økt lønnsomhet for Oslos mest velsmakende bakerikjede.",
+          "results": [],
+          "quote": {
+            "text": "Vi har fått lavere lønnskostnad og økt omsetning.",
+            "author": "Christoffer Westby",
+            "role": "Driftsjef"
+          },
+          "url": "https://www.caspeco.com/no/case/bake-me-up"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/case/bake-me-up",
+        "https://www.caspeco.com/en/case/bake-me-up",
+        "https://www.caspeco.com/no/case/bake-me-up"
+      ],
+      "order": 1
+    },
+    {
+      "id": "case-dahlboms",
+      "customer": {
+        "name": "Dahlboms",
+        "country": "SE",
+        "city": "Linköping"
+      },
+      "industry_ids": [
+        "industry-restaurants"
+      ],
+      "product_ids": [],
+      "locales": {
+        "sv": {
+          "title": "Dahlboms vågar ta betalt och tjäna pengar",
+          "summary": "Radarparet som aldrig säger nej packade väskorna, flyttade till Linköping och öppnade Dahlboms – mitt under pandemin. GaIet? Kanske. Men också fantastiskt roligt och, enligt Pia och Jonas själva, ett av deras mest lönsamma beslut.",
+          "results": [
+            {
+              "metric": "Högre snitt/artikel",
+              "value": "50%",
+              "context": "Än liknande restauranger i Sverige"
+            },
+            {
+              "metric": "Högre försäljning/timme",
+              "value": "20%",
+              "context": "Än liknande restauranger i Sverige"
+            },
+            {
+              "metric": "Rekommendation",
+              "value": "100%",
+              "context": "Av Caspecos lösning"
+            },
+            {
+              "metric": "Nöjdhet",
+              "value": "100%",
+              "context": "Gäster, personal och ägare"
+            }
+          ],
+          "quote": {
+            "text": "Vi har en lösning som funkar svinbra för oss och jag rekommenderar Caspeco till 100%",
+            "author": "Pia",
+            "role": "Grundare och ägare, Dahlboms"
+          },
+          "url": "https://www.caspeco.com/case/dahlboms"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/case/dahlboms"
+      ],
+      "order": 2
+    },
+    {
+      "id": "case-den-gyllene-raven",
+      "customer": {
+        "name": "Den Gyllene Räven",
+        "country": "SE",
+        "city": "Norrtälje"
+      },
+      "industry_ids": [
+        "industry-restaurants"
+      ],
+      "product_ids": [
+        "product-pos",
+        "product-booking",
+        "product-staff",
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Succe hos Den Gyllene Räven",
+          "summary": "Upptäck hur den Gyllene Räven ökade sin försäljning med 50% och avsevärt minskade personalkostnaderna med Caspecos restaurangsystem.",
+          "results": [
+            {
+              "metric": "Ökad försäljning",
+              "value": "55%",
+              "context": "Jämfört med samma period förra året."
+            },
+            {
+              "metric": "Minskad löneprocent",
+              "value": "9%",
+              "context": "Efter att ha implementerat smart schemaläggning och analys."
+            },
+            {
+              "metric": "Färre fakturor",
+              "value": "66%",
+              "context": "Från tre systemleverantörer till en"
+            },
+            {
+              "metric": "Nöjdhet",
+              "value": "100%",
+              "context": "Från personal till ledning"
+            }
+          ],
+          "quote": {
+            "text": "Det går otroligt snabbt att dela upp notor och artiklar nu. Det är en stor skillnad i hur enkelt betalningsflödet är nu jämfört med innan Caspeco.",
+            "author": "Karin Schönberg",
+            "role": "Restaurangchef"
+          },
+          "url": "https://www.caspeco.com/case/den-gyllene-raven"
+        },
+        "en": {
+          "title": "A Success Story with Den Gyllene Räven",
+          "summary": "Discover how Den Gyllene Räven boosted their sales by 50% and significantly reduced staff costs with Caspeco’s restaurant system. Learn about their journey to smoother operations, happier staff, and increased profitability.",
+          "results": [
+            {
+              "metric": "Sales increased",
+              "value": "55%",
+              "context": "Compared to the same period last year."
+            },
+            {
+              "metric": "Reduced labor percentage",
+              "value": "9%",
+              "context": "After implementing smart scheduling and Analytics."
+            },
+            {
+              "metric": "Fewer invoices",
+              "value": "66%",
+              "context": "From three system providers to one"
+            },
+            {
+              "metric": "Satisfaction",
+              "value": "100%",
+              "context": "From staff to management"
+            }
+          ],
+          "quote": {
+            "text": "It is so incredibly fast to split checks and items. There is a big difference in how easy ordering and payment flow is now compared to before Caspeco.",
+            "author": "Karin Schönberg",
+            "role": "Restaurant manager"
+          },
+          "url": "https://www.caspeco.com/en/case/den-gyllene-raven"
+        },
+        "no": {
+          "title": "En suksesshistorie med Den Gyllene Räven",
+          "summary": "Oppdag hvordan Den Gyllene Räven økte salget med 50 % og reduserte personalkostnadene betydelig med Caspecos restaurantsystem. Lær om deres reise til jevnere drift, fornøydere ansatte og økt lønnsomhet.",
+          "results": [
+            {
+              "metric": "Salget økte",
+              "value": "55%",
+              "context": "Sammenlignet med samme periode i fjor."
+            },
+            {
+              "metric": "Redusert arbeidsprosent",
+              "value": "9%",
+              "context": "Etter implementering av smart planlegging og Analytics."
+            },
+            {
+              "metric": "Færre fakturaer",
+              "value": "66%",
+              "context": "Fra tre systemleverandører til én"
+            },
+            {
+              "metric": "Tilfredshet",
+              "value": "100%",
+              "context": "Fra ansatte til ledelse"
+            }
+          ],
+          "quote": {
+            "text": "Caspeco gir oss muligheten til å holde styr på viktige tall og nøkkelindikatorer i sanntid – noe som gjør at vi kan ta smartere beslutninger både når det gjelder kostnader og inntekter.",
+            "author": "Karin Schönberg",
+            "role": "Restaurantsjef"
+          },
+          "url": "https://www.caspeco.com/no/case/den-gyldne-ravn"
+        },
+        "fr": {
+          "title": "Le succès du Renard d’Or avec Caspeco",
+          "summary": "Découvrez comment Le Renard d’Or a boosté ses ventes de 50% et optimisé ses coûts de personnel grâce à la plateforme tout-en-un de Caspeco pour la restauration.",
+          "results": [
+            {
+              "metric": "Augmentation des ventes",
+              "value": "55%",
+              "context": "Par rapport à la même période l’année précédente."
+            },
+            {
+              "metric": "Réduction du taux de masse salariale",
+              "value": "9%",
+              "context": "Grâce à la mise en place de la planification intelligente et des outils d’analyse."
+            },
+            {
+              "metric": "Moins de factures",
+              "value": "66%",
+              "context": "Passage de trois fournisseurs de systèmes à un seul."
+            },
+            {
+              "metric": "Satisfaction accrue",
+              "value": "100%",
+              "context": "Des collaborateurs comme de la direction."
+            }
+          ],
+          "quote": {
+            "text": "Grâce à Caspeco, nous avons considérablement amélioré notre rentabilité!",
+            "author": "Karin Schönberg",
+            "role": "Directeur de restaurant"
+          },
+          "url": "https://www.caspeco.com/fr/case/renard-dor"
+        },
+        "frbg": {
+          "title": "Le succès du Renard d’Or avec Caspeco",
+          "summary": "Découvrez comment Le Renard d’Or a boosté ses ventes de 50% et optimisé ses coûts de personnel grâce à la plateforme tout-en-un de Caspeco pour la restauration.",
+          "results": [
+            {
+              "metric": "Augmentation des ventes",
+              "value": "55%",
+              "context": "Par rapport à la même période l’année précédente."
+            },
+            {
+              "metric": "Réduction du taux de masse salariale",
+              "value": "9%",
+              "context": "Grâce à la mise en place de la planification intelligente et des outils d’analyse."
+            },
+            {
+              "metric": "Moins de factures",
+              "value": "66%",
+              "context": "Passage de trois fournisseurs de systèmes à un seul."
+            },
+            {
+              "metric": "Satisfaction accrue",
+              "value": "100%",
+              "context": "Des collaborateurs comme de la direction."
+            }
+          ],
+          "quote": {
+            "text": "Grâce à Caspeco, nous avons considérablement amélioré notre rentabilité!",
+            "author": "Karin Schönberg",
+            "role": "Directeur de restaurant"
+          },
+          "url": "https://www.caspeco.com/frbg/case/le-renard-dor"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/case/den-gyllene-raven",
+        "https://www.caspeco.com/en/case/den-gyllene-raven",
+        "https://www.caspeco.com/no/case/den-gyldne-ravn",
+        "https://www.caspeco.com/fr/case/renard-dor",
+        "https://www.caspeco.com/frbg/case/le-renard-dor"
+      ],
+      "order": 3
+    },
+    {
+      "id": "case-ess-group",
+      "customer": {
+        "name": "ESS Group",
+        "website": "https://www.essgroup.se"
+      },
+      "industry_ids": [
+        "industry-hotels"
+      ],
+      "product_ids": [
+        "product-staff"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Effektivisering av HR- & löneprocesser med digitala lösningar",
+          "summary": "Med hjälp av våra verktyg och integrationer har ESS Group effektiviserat sina administrativa processer inom HR och lönehantering.",
+          "results": [
+            {
+              "metric": "Hantering av anställningsavtal före digitalisering",
+              "value": "5–10 avtal per dag",
+              "context": "Tidigare krävde hanteringen av anställningsavtal en heltidsanställd som administrerade 5–10 avtal per dag. Nu skickas avtalen digitalt och på distans."
+            }
+          ],
+          "quote": {
+            "text": "Caspeco och Scrive har gjort våra HR- och löneprocesser både snabbare och mer effektiva. Med digital signering sparar vi tid, skonar miljön och får bättre översikt över alla avtal och dokument.",
+            "author": "Mahlin Nylander",
+            "role": "HR-/Löneadministratör"
+          },
+          "url": "https://www.caspeco.com/case/ess-group"
+        },
+        "en": {
+          "title": "Streamlining HR and payroll processes with digital solutions.",
+          "summary": "With the help of our tools and integrations, ESS Group has streamlined its administrative processes within HR and payroll management.",
+          "results": [
+            {
+              "metric": "Employment agreements handled per day before digitalization",
+              "value": "5–10 agreements daily",
+              "context": "Previously, handling employment agreements required a dedicated full-time position managing 5–10 agreements daily. Now, agreements are sent remotely and digitally."
+            }
+          ],
+          "quote": {
+            "text": "Caspeco and Scrive has made our HR and payroll processes both faster and more efficient. With digital signing, we save time, protect the environment, and gain better oversight of all agreements and documentation.",
+            "author": "Mahlin Nylander",
+            "role": "HR/Payroll Administrator"
+          },
+          "url": "https://www.caspeco.com/en/case/ess-group"
+        },
+        "no": {
+          "title": "Effektivisering av HR- og lønnsprosesser med digitale løsninger",
+          "summary": "Med hjelp av våre verktøy og integrasjoner har ESS Group effektivisert sine administrative prosesser innen HR og lønnshåndtering.",
+          "results": [
+            {
+              "metric": "Håndtering av ansettelsesavtaler før digitalisering",
+              "value": "5–10 avtaler per dag",
+              "context": "Tidligere krevde håndteringen av ansettelsesavtaler en heltidsansatt som administrerte 5–10 avtaler per dag. Nå sendes avtalene digitalt og på avstand."
+            }
+          ],
+          "quote": {
+            "text": "Caspeco og Scrive har gjort våre HR- og lønnsprosesser både raskere og mer effektive. Med digital signering sparer vi tid, skåner miljøet og får bedre oversikt over alle avtaler og dokumenter.",
+            "author": "Mahlin Nylander",
+            "role": "HR/Lønningsadministrator"
+          },
+          "url": "https://www.caspeco.com/no/case/ess-group"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/case/ess-group",
+        "https://www.caspeco.com/en/case/ess-group",
+        "https://www.caspeco.com/no/case/ess-group"
+      ],
+      "order": 4
+    },
+    {
+      "id": "case-freaks",
+      "customer": {
+        "name": "Freaks",
+        "country": "SE",
+        "city": "Borlänge"
+      },
+      "industry_ids": [
+        "industry-restaurants"
+      ],
+      "product_ids": [
+        "product-pos",
+        "product-booking",
+        "product-staff",
+        "product-analytics",
+        "product-online-ordering"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Streetfood med attityd och smart styrning",
+          "summary": "När Freaks i Borlänge startades var visionen tydlig – skapa en unik restaurangupplevelse där streetfood, grymma drinkar och en avslappnad atmosfär möts. För att driva restaurangen har Freaks valt Caspeco som sitt restaurangsystem.",
+          "results": [],
+          "quote": {
+            "text": "Det bästa är att vi har en partner som lyssnar på oss. Vi har testat många system, men Caspeco har alltid varit lyhörda och hjälpt oss framåt. För oss är det en självklar helhetslösning.",
+            "author": "Pontus Ryding",
+            "role": "Grundare och delägare"
+          },
+          "url": "https://www.caspeco.com/case/freaks"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/case/freaks",
+        "https://www.caspeco.com/en/case/freaks"
+      ],
+      "order": 5
+    },
+    {
+      "id": "case-harlem",
+      "customer": {
+        "name": "Harlem",
+        "country": "NO",
+        "city": "Oslo"
+      },
+      "industry_ids": [
+        "industry-bars-nightclubs"
+      ],
+      "product_ids": [
+        "product-pos",
+        "product-booking",
+        "product-staff",
+        "product-analytics"
+      ],
+      "locales": {
+        "no": {
+          "title": "Shake, sip, repeat – Harlems oppskrift for økt lønnsomhet",
+          "summary": "Penere, enklere og mer lønnsomt, rett og slett.",
+          "results": [
+            {
+              "metric": "Reduserte personalkostnader",
+              "value": "18-20%",
+              "context": "Analysen har hjulpet oss med å redusere personalkostnadene med 18-20%."
+            }
+          ],
+          "quote": {
+            "text": "Analysen har hjulpet oss med å redusere personalkostnadene med 18-20%.",
+            "author": "Gurkirt Singh",
+            "role": "Eier"
+          },
+          "url": "https://www.caspeco.com/no/case/harlem"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/no/case/harlem"
+      ],
+      "order": 6
+    },
+    {
+      "id": "case-joys-foodbar",
+      "customer": {
+        "name": "Joy's Foodbar",
+        "country": "SE",
+        "city": "Uppsala"
+      },
+      "industry_ids": [
+        "industry-fast-food"
+      ],
+      "product_ids": [
+        "product-pos",
+        "product-staff",
+        "product-analytics",
+        "product-online-ordering"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Easy peasy hos Joy´s Foodbar",
+          "summary": "Att göra livet enklare för alla var drivkraften när Joy´s foodbar bytte till Caspeco´s restaurangsystem.",
+          "results": [],
+          "quote": {
+            "text": "Kör helhetslösningen från Caspeco så kommer din omsättning att öka!",
+            "author": "Aram Oraei",
+            "role": "Restaurangchef"
+          },
+          "url": "https://www.caspeco.com/case/joys-foodbar"
+        },
+        "en": {
+          "title": "Easy peasy at Joy’s Foodbar",
+          "summary": "Making life easier for everyone was the driving force when Joy’s Foodbar switched to Caspeco’s restaurant system.",
+          "results": [],
+          "quote": {
+            "text": "Use Caspeco’s restaurant system, and your turnover will increase!",
+            "author": "Aram Oraei",
+            "role": "Restaurant manager"
+          },
+          "url": "https://www.caspeco.com/en/case/joys-foodbar"
+        },
+        "no": {
+          "title": "Easy peasy på Joy’s Foodbar",
+          "summary": "Å gjøre livet enklere for alle var drivkraften da Joy’s Foodbar gikk over til Caspecos restaurantsystem.",
+          "results": [],
+          "quote": {
+            "text": "Kjør helhetsløsningen fra Caspeco så vil omsetningen din øke!",
+            "author": "Aram Oraei",
+            "role": "Restaurantsjef"
+          },
+          "url": "https://www.caspeco.com/no/case/joys-foodbar"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/case/joys-foodbar",
+        "https://www.caspeco.com/en/case/joys-foodbar",
+        "https://www.caspeco.com/no/case/joys-foodbar"
+      ],
+      "order": 7
+    },
+    {
+      "id": "case-le-galopin",
+      "customer": {
+        "name": "Le Galopin",
+        "country": "SE",
+        "city": "Täby"
+      },
+      "industry_ids": [
+        "industry-restaurants"
+      ],
+      "product_ids": [
+        "product-pos",
+        "product-booking",
+        "product-staff",
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Très bien hos Le Galopin",
+          "summary": "Ambitionen för Le Galopin var att hitta marknadens bästa systempartner.",
+          "results": [],
+          "quote": {
+            "text": "Caspeco är överlägsna på marknaden när det kommer till siffror och analys.",
+            "author": "Richard Djursén",
+            "role": "Ägare"
+          },
+          "url": "https://www.caspeco.com/case/tres-bien-hos-le-galopin"
+        },
+        "en": {
+          "title": "Très bien hos Le Galopin",
+          "summary": "The ambition for Le Galopin was to find the best system partner on the market.",
+          "results": [],
+          "quote": {
+            "text": "Caspeco is superior in the market when it comes to numbers and analysis.",
+            "author": "Richard Djursén",
+            "role": "Owner"
+          },
+          "url": "https://www.caspeco.com/en/case/tres-bien-hos-le-galopin"
+        },
+        "no": {
+          "title": "Très bien hos Le Galopin",
+          "summary": "Ambisjonen for Le Galopin var å finne den beste systempartneren på markedet.",
+          "results": [],
+          "quote": {
+            "text": "Caspeco er overlegen i markedet når det gjelder tall og analyser.",
+            "author": "Richard Djursén",
+            "role": "Eieren"
+          },
+          "url": "https://www.caspeco.com/no/case/tres-bien-hos-le-galopin"
+        },
+        "fr": {
+          "title": "Très bien chez Le Galopin",
+          "summary": "L’ambition de Le Galopin était de trouver le meilleur partenaire système du marché.",
+          "results": [],
+          "quote": {
+            "text": "Caspeco est imbattable sur le marché en matière de chiffres et d’analyse.",
+            "author": "Richard Djursén",
+            "role": "Propriétaire"
+          },
+          "url": "https://www.caspeco.com/fr/case/le-galopin"
+        },
+        "frbg": {
+          "title": "Très bien hos Le Galopin",
+          "summary": "L’ambition de Le Galopin était de trouver le meilleur partenaire système du marché.",
+          "results": [],
+          "quote": {
+            "text": "Caspeco est imbattable sur le marché en matière de chiffres et d’analyse.",
+            "author": "Richard Djursén",
+            "role": "Propriétaire"
+          },
+          "url": "https://www.caspeco.com/frbg/case/tres-bien-chez-le-galopin"
+        },
+        "nl": {
+          "title": "Très bien bij Le Galopin",
+          "summary": "De ambitie van Le Galopin was om de beste systeempartner op de markt te vinden.",
+          "results": [],
+          "quote": {
+            "text": "Caspeco is de onbetwiste marktleider als het gaat om cijfers en analyses.",
+            "author": "Richard Djursén",
+            "role": "Eigenaar"
+          },
+          "url": "https://www.caspeco.com/nl/case/tres-bien-bij-le-galopin"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/case/tres-bien-hos-le-galopin",
+        "https://www.caspeco.com/en/case/tres-bien-hos-le-galopin",
+        "https://www.caspeco.com/no/case/tres-bien-hos-le-galopin",
+        "https://www.caspeco.com/fr/case/le-galopin",
+        "https://www.caspeco.com/frbg/case/tres-bien-chez-le-galopin",
+        "https://www.caspeco.com/nl/case/tres-bien-bij-le-galopin"
+      ],
+      "order": 8
+    },
+    {
+      "id": "case-mando-steakhouse",
+      "customer": {
+        "name": "Mando Steakhouse",
+        "country": "SE",
+        "city": "Malmö"
+      },
+      "industry_ids": [
+        "industry-restaurants"
+      ],
+      "product_ids": [
+        "product-pos",
+        "product-booking",
+        "product-staff",
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "title": "80 000 kr i nya bokningar – så lyckas Mando Steakhouse med AI-receptionist",
+          "summary": "Sparar 27 timmar per månad med AI-receptionist kopplad till Caspeco.",
+          "results": [
+            {
+              "metric": "Nya bokningar sedan start",
+              "value": "80 000 kr",
+              "context": "Hittills bokat in 162 gäster fördelat på 39 bord vilket är 80tkr i bokningar baserat på 500kr/snitt per gäst."
+            },
+            {
+              "metric": "Sparad tid",
+              "value": "27 timmar per månad",
+              "context": "Sparar 27 timmar per månad med AI-receptionist kopplad till Caspeco."
+            },
+            {
+              "metric": "Samtal som AI-receptionisten tar emot",
+              "value": "400 samtal/mån i snitt",
+              "context": "Sedan live 9/3."
+            }
+          ],
+          "quote": {
+            "text": "Personalen kan nu fokusera på gästerna och ge bra service.",
+            "author": "Ulf Nordvall",
+            "role": "Restaurangchef"
+          },
+          "url": "https://www.caspeco.com/case/mando-steakhouse"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/case/mando-steakhouse"
+      ],
+      "order": 9
+    },
+    {
+      "id": "case-matmuren",
+      "customer": {
+        "name": "Matmuren",
+        "country": "SE",
+        "city": "Visby"
+      },
+      "industry_ids": [
+        "industry-restaurants",
+        "industry-bars-nightclubs"
+      ],
+      "product_ids": [
+        "product-pos",
+        "product-booking",
+        "product-staff",
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Upplev medeltidens magi med Matmuren",
+          "summary": "För dig som besöker någon av Matmurens verksamheter väntar en oförglömlig upplevelse. Välj mellan FRIMIS, Bistro Borgen och St: Nicolai - eller varför inte besöka alla?",
+          "results": [],
+          "url": "https://www.caspeco.com/case/matmuren"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/case/matmuren"
+      ],
+      "order": 10
+    },
+    {
+      "id": "case-noema",
+      "customer": {
+        "name": "Noema",
+        "country": "SE",
+        "city": "Stockholm"
+      },
+      "industry_ids": [
+        "industry-restaurants"
+      ],
+      "product_ids": [
+        "product-staff",
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Sofistikerad elegans och fokus på helheten",
+          "summary": "På Noema möts smak, atmosfär och elegans i perfekt balans. Omsorgsfullt valda detaljer skapar en elegant och genomtänkt helhet.",
+          "results": [],
+          "quote": {
+            "text": "Vi valde Caspeco och Trivec av en anledning!",
+            "author": "Johannes Brauer",
+            "role": "Restaurangchef"
+          },
+          "url": "https://www.caspeco.com/case/noema"
+        },
+        "nl": {
+          "title": "Verfijnde elegantie met oog voor het totaalplaatje",
+          "summary": "Bij Noema komen smaak, sfeer en elegantie samen in perfecte harmonie. Zorgvuldig geselecteerde details vormen een stijlvol en doordacht geheel.",
+          "results": [],
+          "quote": {
+            "text": "We hebben bewust gekozen voor Caspeco en Trivec!",
+            "author": "Johannes Brauer",
+            "role": "Restaurantmanager"
+          },
+          "url": "https://www.caspeco.com/nl/case/noema"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/case/noema",
+        "https://www.caspeco.com/nl/case/noema"
+      ],
+      "order": 11
+    },
+    {
+      "id": "case-radisson-blu-trysil",
+      "customer": {
+        "name": "Radisson Blu Trysil",
+        "country": "NO",
+        "city": "Trysil"
+      },
+      "industry_ids": [
+        "industry-hotels",
+        "industry-restaurants"
+      ],
+      "product_ids": [
+        "product-pos",
+        "product-booking",
+        "product-staff",
+        "product-analytics",
+        "product-online-ordering"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Smidigare drift på Radisson med Caspeco",
+          "summary": "Ett lyxigt och välkomnande hotell som kombinerar komfort, service och upplevelser – allt smidigt samlat under ett tak med Caspeco.",
+          "results": [],
+          "quote": {
+            "text": "Caspeco gör mitt jobb enklare tack vare ett smidigt system som är perfekt anpassat för hotellbranschen.",
+            "author": "Rafaela Nobre",
+            "role": "Assistant Restaurant Manager"
+          },
+          "url": "https://www.caspeco.com/case/radisson-blu-trysil"
+        },
+        "en": {
+          "title": "Smoother operations at Radisson Blu Resort with Caspeco",
+          "summary": "A luxurious and welcoming hotel that combines comfort, service, and experiences – all seamlessly brought together under one roof with Caspeco.",
+          "results": [],
+          "quote": {
+            "text": "Caspeco makes my job easier thanks to a seamless system that’s perfectly tailored for the hospitality industry.",
+            "author": "Rafaela Nobre",
+            "role": "Assistant Restaurant Manager"
+          },
+          "url": "https://www.caspeco.com/en/case/radisson-blu-trysil"
+        },
+        "no": {
+          "title": "Smidig drift på Radisson Blu Resort med Caspeco",
+          "summary": "Et luksuriøst og innbydende hotell som kombinerer komfort, service og opplevelser – alt sømløst samlet under ett tak med Caspeco.",
+          "results": [],
+          "quote": {
+            "text": "Caspeco gjør jobben min enklere takket være et smidig system som er perfekt tilpasset hotellbransjen.",
+            "author": "Rafaela Nobre",
+            "role": "Assistant Restaurant Manager"
+          },
+          "url": "https://www.caspeco.com/no/case/radisson-blu-trysil"
+        },
+        "fr": {
+          "title": "Une exploitation plus fluide au Radisson Blu Resort avec Caspeco",
+          "summary": "Un hôtel luxueux et chaleureux où confort, service et expériences vont de pair, avec Caspeco en coulisses.",
+          "results": [],
+          "quote": {
+            "text": "Caspeco me facilite le travail grâce à un système fluide, parfaitement adapté à l'hôtellerie-restauration.",
+            "author": "Rafaela Nobre",
+            "role": "Responsable de restaurant adjointe"
+          },
+          "url": "https://www.caspeco.com/fr/case/radisson-blu-trysil"
+        },
+        "frbg": {
+          "title": "Une exploitation plus fluide au Radisson Blu Resort avec Caspeco",
+          "summary": "Un hôtel luxueux et chaleureux où confort, service et expériences vont de pair, avec Caspeco en coulisses.",
+          "results": [],
+          "quote": {
+            "text": "Caspeco me facilite le travail grâce à un système fluide, parfaitement adapté à l'horeca.",
+            "author": "Rafaela Nobre",
+            "role": "Responsable de restaurant adjointe"
+          },
+          "url": "https://www.caspeco.com/frbg/case/radisson-blu-trysil"
+        },
+        "nl": {
+          "title": "Efficiëntere bedrijfsvoering bij Radisson Blu Resorts met Caspeco",
+          "summary": "Een luxe en gastvrij hotel dat comfort, service en beleving combineert – allemaal naadloos samengebracht onder één dak met Caspeco.",
+          "results": [],
+          "quote": {
+            "text": "Caspeco maakt mijn werk eenvoudiger dankzij een soepel systeem dat perfect is afgestemd op de hotelbranche.",
+            "author": "Rafaela Nobre",
+            "role": "Assistant Restaurant Manager"
+          },
+          "url": "https://www.caspeco.com/nl/case/radisson-blu-trysil"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/case/radisson-blu-trysil",
+        "https://www.caspeco.com/en/case/radisson-blu-trysil",
+        "https://www.caspeco.com/no/case/radisson-blu-trysil",
+        "https://www.caspeco.com/fr/case/radisson-blu-trysil",
+        "https://www.caspeco.com/frbg/case/radisson-blu-trysil",
+        "https://www.caspeco.com/nl/case/radisson-blu-trysil"
+      ],
+      "order": 12
+    },
+    {
+      "id": "case-restauranthuset-fagerasen",
+      "customer": {
+        "name": "Restauranthuset Fageråsen",
+        "country": "NO",
+        "city": "Trysil"
+      },
+      "industry_ids": [
+        "industry-restaurants"
+      ],
+      "product_ids": [
+        "product-booking",
+        "product-staff",
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Underlätta din lönehantering och bemanning med Caspeco",
+          "summary": "Med Caspecos effektiva och lättanvända personalsystem blir det enkelt för Restauranthuset Fageråsen att hantera sina fyra restauranger i Trysil.",
+          "results": [
+            {
+              "metric": "Träffsäkerhet på bemanning och förberedelser",
+              "value": "nära 90 procent",
+              "context": "Enligt Helen är träffsäkerheten på bemanning och förberedelser nära 90 procent."
+            }
+          ],
+          "quote": {
+            "text": "Det är gjort för restaurangbranschen, till skillnad från andra system vi använt. Små detaljer kan vara avgörande, och här har Caspeco verkligen lyckats.",
+            "author": "Helen Sturmhoefel",
+            "role": "Ekonomichef & HR"
+          },
+          "url": "https://www.caspeco.com/case/restauranthuset-fagerasen"
+        },
+        "no": {
+          "title": "Gjør lønnshåndtering og bemanning enklere på alle dine enheter – sammen med Caspeco",
+          "summary": "Med Caspecos effektive og brukervennlige personalsystem blir det enkelt for Restauranthuset Fageråsen å håndtere sine fire restauranter i Trysil.",
+          "results": [
+            {
+              "metric": "Treffsikkerhet på bemanning og forberedelser",
+              "value": "nær 90 prosent",
+              "context": "Ifølge økonomisjefen er treffsikkerheten på bemanning og forberedelser nær 90 prosent."
+            }
+          ],
+          "quote": {
+            "text": "Det er laget for restaurantbransjen, i motsetning til andre systemer vi har brukt. Små detaljer kan være avgjørende, og her har Caspeco virkelig lykkes.",
+            "author": "Helen Sturmhoefel",
+            "role": "Økonomisjef & HR"
+          },
+          "url": "https://www.caspeco.com/no/case/restaurang-fagerasen"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/case/restauranthuset-fagerasen",
+        "https://www.caspeco.com/en/case/restauranthuset-fagerasen",
+        "https://www.caspeco.com/no/case/restaurang-fagerasen"
+      ],
+      "order": 13
+    },
+    {
+      "id": "case-stars-and-stripes",
+      "customer": {
+        "name": "Stars & Stripes",
+        "country": "SE",
+        "city": "Karlskrona and Kalmar"
+      },
+      "industry_ids": [
+        "industry-restaurants",
+        "industry-bars-nightclubs"
+      ],
+      "product_ids": [
+        "product-booking",
+        "product-staff",
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "title": "13% marginal hos Stars & Stripes",
+          "summary": "Årsbudget och dagliga prognoser är vardagsmat för ledningen på Stars & Stripes som gärna delar med sig av sina verktyg för hur man driver en restaurang som vilket företag som helst!",
+          "results": [
+            {
+              "metric": "Marginal",
+              "value": "13%",
+              "context": "13% marginal hos Stars & Stripes"
+            },
+            {
+              "metric": "Löneprocent",
+              "value": "28%",
+              "context": "Det är 6% lägre än snittet för sportbarer."
+            },
+            {
+              "metric": "Högre försäljning/timme",
+              "value": "22%",
+              "context": "Än resten av Sveriges sportbarer."
+            },
+            {
+              "metric": "Budgeterad vinstmarginal",
+              "value": "10%",
+              "context": "Och den håller än så länge."
+            },
+            {
+              "metric": "Nöjdhet",
+              "value": "100%",
+              "context": "Från personal till ledning."
+            }
+          ],
+          "quote": {
+            "text": "Du måste driva din restaurang som vilket företag som helst och göra budget, dagliga prognoser och analysera utfallet. Med Caspeco blir det enkelt.",
+            "author": "Niklas Holgersson",
+            "role": "Grundare och ägare"
+          },
+          "url": "https://www.caspeco.com/case/stars-and-stripes"
+        },
+        "en": {
+          "title": "13% margin at Stars & Stripes",
+          "summary": "Annual budgets and daily forecasts are part of everyday life for the management at Stars & Stripes, who are happy to share their tools for running a restaurant like any other business!",
+          "results": [
+            {
+              "metric": "Margin",
+              "value": "13%",
+              "context": "13% margin at Stars & Stripes"
+            },
+            {
+              "metric": "Labor Percentage",
+              "value": "28%",
+              "context": "That’s 6% lower than the average for sports bars."
+            },
+            {
+              "metric": "Higher Sales Per Hour",
+              "value": "22%",
+              "context": "Compared to other sports bars in Sweden."
+            },
+            {
+              "metric": "Budgeted Profit Margin",
+              "value": "10%",
+              "context": "And it’s still holding strong."
+            },
+            {
+              "metric": "Satisfaction",
+              "value": "100%",
+              "context": "From staff to management."
+            }
+          ],
+          "quote": {
+            "text": "You need to run your restaurant like any other business, creating budgets, daily forecasts, and analyzing outcomes. With Caspeco, it becomes easy.",
+            "author": "Niklas Holgersson",
+            "role": "Founder and owner"
+          },
+          "url": "https://www.caspeco.com/en/case/stars-and-stripes-work-continously-with-profit-optimization"
+        },
+        "no": {
+          "title": "13% margin hos Stars & Stripes",
+          "summary": "Årsbudsjett og daglige prognoser er en selvfølge for ledelsen hos Stars & Stripes. De deler gjerne sine verktøy og erfaringer for hvordan man driver en restaurant, på samme måte som man driver enhver annen bedrift!",
+          "results": [
+            {
+              "metric": "Margin",
+              "value": "13%",
+              "context": "13% margin hos Stars & Stripes"
+            },
+            {
+              "metric": "Lønnsprosent",
+              "value": "28%",
+              "context": "Dette er 6 % lavere enn gjennomsnittet for sportsbarer."
+            },
+            {
+              "metric": "Høyere salg per time",
+              "value": "22%",
+              "context": "enn de fleste sportsbarene i Sverige."
+            },
+            {
+              "metric": "Budsjettert fortjenestemargin",
+              "value": "10%",
+              "context": "er fortsatt opprettholdt."
+            },
+            {
+              "metric": "Tilfredshet",
+              "value": "100%",
+              "context": "blant de ansatte og i ledelsen"
+            }
+          ],
+          "quote": {
+            "text": "Du må drive restauranten din som enhver annen bedrift og lage budsjett, daglige prognoser og analysere resultatene. Med Caspeco blir det enkelt.",
+            "author": "Niklas Holgersson",
+            "role": "Grunnlegger og eier"
+          },
+          "url": "https://www.caspeco.com/no/case/stars-and-stripes"
+        },
+        "fr": {
+          "title": "13% de marge chez Stars & Stripes",
+          "summary": "Les budgets annuels et les prévisions quotidiennes font partie du quotidien de la direction de Stars & Stripes, qui partage volontiers ses outils pour piloter un restaurant comme n’importe quelle autre entreprise!",
+          "results": [
+            {
+              "metric": "Marge",
+              "value": "13%",
+              "context": "13% de marge chez Stars & Stripes"
+            },
+            {
+              "metric": "Pourcentage de masse salariale",
+              "value": "28%",
+              "context": "Soit 6 points de moins que la moyenne des bars sportifs."
+            },
+            {
+              "metric": "Ventes horaires plus élevées",
+              "value": "22%",
+              "context": "Par rapport aux autres bars sportifs en Suède."
+            },
+            {
+              "metric": "Marge bénéficiaire budgétée",
+              "value": "10%",
+              "context": "Et elle continue de bien se maintenir."
+            },
+            {
+              "metric": "Satisfaction",
+              "value": "100%",
+              "context": "Du personnel à la direction."
+            }
+          ],
+          "quote": {
+            "text": "Il faut gérer son restaurant comme n’importe quelle autre entreprise, en établissant des budgets, des prévisions quotidiennes et en analysant les résultats. Avec Caspeco, cela devient simple.",
+            "author": "Niklas Holgersson",
+            "role": "Fondateur et propriétaire"
+          },
+          "url": "https://www.caspeco.com/fr/case/stars-and-stripes-optimisation-rentabilite"
+        },
+        "frbg": {
+          "title": "13% de marge chez Stars & Stripes",
+          "summary": "Les budgets annuels et les prévisions quotidiennes font partie du quotidien de la direction de Stars & Stripes, qui partage volontiers ses outils pour piloter un restaurant comme n’importe quelle autre entreprise!",
+          "results": [
+            {
+              "metric": "Marge",
+              "value": "13%",
+              "context": "13% de marge chez Stars & Stripes"
+            },
+            {
+              "metric": "Pourcentage de masse salariale",
+              "value": "28%",
+              "context": "Soit 6 points de moins que la moyenne des bars sportifs."
+            },
+            {
+              "metric": "Ventes horaires plus élevées",
+              "value": "22%",
+              "context": "Par rapport aux autres bars sportifs en Suède."
+            },
+            {
+              "metric": "Marge bénéficiaire budgétée",
+              "value": "10%",
+              "context": "Et elle continue de bien se maintenir."
+            },
+            {
+              "metric": "Satisfaction",
+              "value": "100%",
+              "context": "Du personnel à la direction."
+            }
+          ],
+          "quote": {
+            "text": "Il faut gérer son restaurant comme n’importe quelle autre entreprise, en établissant des budgets, des prévisions quotidiennes et en analysant les résultats. Avec Caspeco, cela devient simple.",
+            "author": "Niklas Holgersson",
+            "role": "Fondateur et propriétaire"
+          },
+          "url": "https://www.caspeco.com/frbg/case/stars-and-stripes-margin-13-pourcent"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/case/stars-and-stripes",
+        "https://www.caspeco.com/en/case/stars-and-stripes-work-continously-with-profit-optimization",
+        "https://www.caspeco.com/no/case/stars-and-stripes",
+        "https://www.caspeco.com/fr/case/stars-and-stripes-optimisation-rentabilite",
+        "https://www.caspeco.com/frbg/case/stars-and-stripes-margin-13-pourcent"
+      ],
+      "order": 14
+    },
+    {
+      "id": "case-surflogiet",
+      "customer": {
+        "name": "Surflogiet",
+        "country": "SE",
+        "city": "Gotland"
+      },
+      "industry_ids": [
+        "industry-restaurants",
+        "industry-hotels"
+      ],
+      "product_ids": [
+        "product-pos",
+        "product-booking",
+        "product-staff",
+        "product-analytics"
+      ],
+      "locales": {
+        "sv": {
+          "title": "Restaurang, Hotell & Wellness hos Surflogiet",
+          "summary": "Sol, värme, surfbrädor, hav och ett komplett system från Caspeco - allt som hör sommaren till, helt enkelt! Luta dig tillbaka och upplev sommaren en gång till innan du surfar vidare.",
+          "results": [],
+          "url": "https://www.caspeco.com/case/surflogiet"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/case/surflogiet"
+      ],
+      "order": 15
+    }
+  ]
+}

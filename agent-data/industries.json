@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "generated_at": "2026-12-02T12:00:00Z",
+    "sources": [
+      "https://www.caspeco.com/bransch/utsokt-funktionalitet-for-restaurang",
+      "https://www.caspeco.com/en/industry/refreshingly-easy-restaurant-managament",
+      "https://www.caspeco.com/no/bransje/forfriskende-enkelt-restaurant-administrasjon",
+      "https://www.caspeco.com/fr/bransch/logiciel-gestion-restaurant",
+      "https://www.caspeco.com/frbg/bransch/logiciel-gestion-restaurant",
+      "https://www.caspeco.com/nl/bransch/restaurantmanagementsoftware",
+      "https://www.caspeco.com/bransch/system-for-cafe",
+      "https://www.caspeco.com/en/industry/refreshingly-easy-cafe-managament",
+      "https://www.caspeco.com/no/bransje/forfriskende-enkelt-cafe-administrasjon",
+      "https://www.caspeco.com/fr/bransch/logiciel-gestion-cafe",
+      "https://www.caspeco.com/frbg/bransch/logiciel-gestion-cafe",
+      "https://www.caspeco.com/nl/bransch/cafebeheersoftware",
+      "https://www.caspeco.com/bransch/den-perfekta-mixen-for-barer-och-nattklubbar",
+      "https://www.caspeco.com/en/industry/the-perfect-mix-for-bars-and-nightclubs",
+      "https://www.caspeco.com/no/bransje/den-perfekte-mixen-for-barer-og-nattklubber",
+      "https://www.caspeco.com/fr/bransch/logiciel-gestion-bars-discotheques",
+      "https://www.caspeco.com/frbg/bransch/logiciel-gestion-bars-discotheques",
+      "https://www.caspeco.com/nl/bransch/bar-en-nachtclubsoftware",
+      "https://www.caspeco.com/bransch/system-med-plusmeny-for-snabbmat-och-take-away",
+      "https://www.caspeco.com/en/industry/system-with-plus-menu-for-fast-food-and-take-away",
+      "https://www.caspeco.com/no/bransje/system-med-plussmeny-for-hurtigmat-og-takeaway",
+      "https://www.caspeco.com/fr/bransch/logiciel-gestion-restauration-rapide",
+      "https://www.caspeco.com/frbg/bransch/logiciel-gestion-restauration-rapide",
+      "https://www.caspeco.com/nl/bransch/fastfoodrestaurantsoftware",
+      "https://www.caspeco.com/bransch/ett-komplett-system-for-hotell-och-hotellkedjor",
+      "https://www.caspeco.com/en/industry/check-out-a-complete-system-for-hotels-and-hotel-chains",
+      "https://www.caspeco.com/no/bransje/sjekk-ut-et-komplett-system-for-hoteller-og-hotellkjeder",
+      "https://www.caspeco.com/fr/bransch/logiciel-gestion-hotels",
+      "https://www.caspeco.com/frbg/bransch/logiciel-gestion-hotels",
+      "https://www.caspeco.com/nl/bransch/hotelmanagementsoftware",
+      "https://www.caspeco.com/bransch/effektiv-hantering-av-nojesparker-och-arenor",
+      "https://www.caspeco.com/en/industry/effortless-management-for-amusement-parks-and-arenas",
+      "https://www.caspeco.com/no/bransje/effektiv-handtering-av-fornoyelsesparker-og-arenaer",
+      "https://www.caspeco.com/fr/bransch/logiciel-gestion-parcs-attractions",
+      "https://www.caspeco.com/frbg/bransch/logiciel-gestion-parcs-attractions",
+      "https://www.caspeco.com/nl/bransch/pretparkmanagementsoftware",
+      "https://www.caspeco.com/bransch/sasongsverksamhet",
+      "https://www.caspeco.com/en/industry/a-system-for-hot-summer-days-and-snow-covered-mountaintops",
+      "https://www.caspeco.com/no/bransje/a-system-for-hot-summer-days-and-snow-covered-mountaintops",
+      "https://www.caspeco.com/fr/bransch/logiciel-gestion-restaurant-saisonnier",
+      "https://www.caspeco.com/frbg/bransch/logiciel-gestion-restaurant-saisonnier",
+      "https://www.caspeco.com/nl/bransch/software-seizoensrestaurantbeheer"
+    ]
+  },
+  "items": [
+    {
+      "id": "industry-restaurants",
+      "order": 1,
+      "product_ids": [
+        "product-pos",
+        "product-staff",
+        "product-booking",
+        "product-analytics"
+      ],
+      "solution_ids": [
+        "solution-opening-soon",
+        "solution-levelling-up",
+        "solution-adding-locations",
+        "solution-operating-at-scale"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Restauranger",
+          "summary": "Från första bokningen till sista lönebeskedet kopplar Caspeco ihop kassa, bokningar, personal och lön, så att du ser vad varje servering drar in. Byggt för restauranger med bordsservering, från en matsal till flera.",
+          "description": "Från första bokningen till sista lönebeskedet kopplar Caspeco ihop kassa, bokningar, personal och lön, så att du ser vad varje servering drar in. Byggt för restauranger med bordsservering, från en matsal till flera. Gästerna vill boka, beställa och betala som det passar dem. Dina system måste hänga med. Du behöver siffrorna medan det fortfarande går att ändra på något, vänta inte på månadens kalkylark. Fulla bord betyder inte alltid lönsamhet. Små läckor blir snabbt stora om de inte upptäcks i tid. Antalet gäster svänger och folk sjukanmäler sig. Du ska ha full kontroll hela vägen och kunna anpassa efter bokningsläget.",
+          "url": "https://www.caspeco.com/bransch/utsokt-funktionalitet-for-restaurang"
+        },
+        "en": {
+          "name": "Restaurants",
+          "summary": "From the first booking to the last payslip, Caspeco connects your POS, bookings, staff and payroll, so you see what every service earns. Built for full-service restaurants, from one dining room to several. Start with one part, add more when it pays.",
+          "description": "From the first booking to the last payslip, Caspeco connects your POS, bookings, staff and payroll, so you see what every service earns. Built for full-service restaurants, from one dining room to several. Start with one part, add more when it pays. Let guests choose. Guests book, order and pay when it suits them. Your systems need to keep up. Numbers now, not later. Month-end spreadsheets tell you what Friday cost when it's too late to change. Stay in control of margins. Food and staff take most of the revenue. Small leaks add up fast. Keep the schedule running. Covers shift, people call in sick and payroll takes hours you don't have.",
+          "url": "https://www.caspeco.com/en/industry/refreshingly-easy-restaurant-managament"
+        },
+        "no": {
+          "name": "Restauranter",
+          "summary": "Fra den første bestillingen til den siste lønnsslippen kobler Caspeco sammen kassesystem, booking, personale og lønn, så du ser hva hver servering tjener. Laget for restauranter med bordservering, fra én spisesal til flere. Start med én del, og legg til mer når det lønner seg.",
+          "description": "Fra den første bestillingen til den siste lønnsslippen kobler Caspeco sammen kassesystem, booking, personale og lønn, så du ser hva hver servering tjener. Laget for restauranter med bordservering, fra én spisesal til flere. Start med én del, og legg til mer når det lønner seg. Gjestene bestiller og betaler når det passer dem. Systemene dine må holde følge. Regnearkene ved månedsslutt forteller hva fredagen kostet når det er for sent å endre noe. Mat og personale tar mesteparten av inntektene. Små lekkasjer blir fort store. Antall kuverter endrer seg, folk melder seg syke, og lønnskjøringen tar timer du ikke har.",
+          "url": "https://www.caspeco.com/no/bransje/forfriskende-enkelt-restaurant-administrasjon"
+        },
+        "fr": {
+          "name": "Restaurants",
+          "summary": "De la première réservation à la dernière fiche de paie, Caspeco et ses intégrations permettent de relier votre caisse, vos réservations, votre personnel et votre paie, pour que vous voyiez ce que rapporte chaque service.",
+          "description": "De la première réservation à la dernière fiche de paie, Caspeco et ses intégrations permettent de relier votre caisse, vos réservations, votre personnel et votre paie, pour que vous voyiez ce que rapporte chaque service. Conçu pour la restauration traditionnelle, d’une salle à plusieurs établissements. Commencez par un module et ajoutez-en quand cela devient rentable. Les clients réservent, commandent et paient quand cela leur convient. Vos systèmes doivent suivre. Les tableurs de fin de mois vous disent ce qu’a coûté le vendredi quand il est trop tard pour changer quoi que ce soit. Les achats et le personnel absorbent l’essentiel du chiffre d’affaires. Les petites fuites s’additionnent vite. Le nombre de couverts change, des salariés se déclarent malades et la paie vous prend des heures que vous n’avez pas.",
+          "url": "https://www.caspeco.com/fr/bransch/logiciel-gestion-restaurant"
+        },
+        "frbg": {
+          "name": "Restaurants",
+          "summary": "De la première réservation à la dernière fiche de paie, Caspeco relie votre caisse, vos réservations, votre personnel et la paie, pour que vous voyiez ce que rapporte chaque service. Conçu pour les restaurants avec service à table, d’une seule salle à plusieurs établissements.",
+          "description": "De la première réservation à la dernière fiche de paie, Caspeco relie votre caisse, vos réservations, votre personnel et la paie, pour que vous voyiez ce que rapporte chaque service. Conçu pour les restaurants avec service à table, d’une seule salle à plusieurs établissements. Commencez par un module et ajoutez-en d’autres à mesure que votre activité se développe. Les clients réservent, commandent et paient quand ça leur convient. Vos systèmes doivent suivre. Les tableurs de fin de mois vous disent ce qu’a coûté le vendredi quand il est trop tard pour agir. Les marchandises et le personnel absorbent l’essentiel du chiffre d’affaires. Les petites fuites s’accumulent vite. Le nombre de couverts varie, des collaborateurs se déclarent malades et la paie prend des heures que vous n’avez pas.",
+          "url": "https://www.caspeco.com/frbg/bransch/logiciel-gestion-restaurant"
+        },
+        "nl": {
+          "name": "Restaurants",
+          "summary": "Van de eerste reservatie tot de laatste loonstrook: Caspeco verbindt je kassa, reservaties, personeel en loonadministratie, zodat je ziet wat elke service opbrengt. Gemaakt voor restaurants met volledige bediening, van één eetzaal tot meerdere.",
+          "description": "Van de eerste reservatie tot de laatste loonstrook: Caspeco verbindt je kassa, reservaties, personeel en loonadministratie, zodat je ziet wat elke service opbrengt. Gemaakt voor restaurants met volledige bediening, van één eetzaal tot meerdere. Begin met één onderdeel en voeg meer toe naarmate je zaak groeit. Gasten reserveren, bestellen en betalen wanneer het hun uitkomt. Je systemen moeten dat bijbenen. De spreadsheets aan het einde van de maand tonen wat vrijdag heeft gekost, wanneer je er niets meer aan kunt veranderen. Eten en personeel slorpen het grootste deel van de omzet op. Kleine lekken tellen snel op. Het aantal couverts schommelt, medewerkers melden zich ziek en de loonadministratie kost uren die je niet hebt.",
+          "url": "https://www.caspeco.com/nl/bransch/restaurantmanagementsoftware"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/bransch/utsokt-funktionalitet-for-restaurang",
+        "https://www.caspeco.com/en/industry/refreshingly-easy-restaurant-managament",
+        "https://www.caspeco.com/no/bransje/forfriskende-enkelt-restaurant-administrasjon",
+        "https://www.caspeco.com/fr/bransch/logiciel-gestion-restaurant",
+        "https://www.caspeco.com/frbg/bransch/logiciel-gestion-restaurant",
+        "https://www.caspeco.com/nl/bransch/restaurantmanagementsoftware"
+      ],
+      "case_study_ids": [
+        "case-dahlboms",
+        "case-den-gyllene-raven",
+        "case-freaks",
+        "case-le-galopin",
+        "case-mando-steakhouse",
+        "case-matmuren",
+        "case-noema",
+        "case-radisson-blu-trysil",
+        "case-restauranthuset-fagerasen",
+        "case-stars-and-stripes",
+        "case-surflogiet"
+      ]
+    },
+    {
+      "id": "industry-cafes",
+      "order": 2,
+      "product_ids": [
+        "product-pos",
+        "product-staff",
+        "product-booking",
+        "product-analytics"
+      ],
+      "solution_ids": [
+        "solution-opening-soon",
+        "solution-levelling-up",
+        "solution-adding-locations",
+        "solution-operating-at-scale"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Caféer",
+          "summary": "Klockan åtta ringlar kön ut genom dörren, vid elva är det lugnt. Caspeco ger ditt café en snabb kassa för disken och take away, ett schema som följer rusningen och tydlig koll på personalkostnaderna.",
+          "description": "Klockan åtta ringlar kön ut genom dörren, vid elva är det lugnt. Caspeco ger ditt café en snabb kassa för disken och take away, ett schema som följer rusningen och tydlig koll på personalkostnaderna. Varje sekund i kassan räknas när kön når ända till dörren. Gästerna beställer i förväg, via QR eller leveransappar. Allt måste landa någonstans. Att kunna planera personalkostnaden efter belastning gör att även en kaffe och bulle ger marginal. Fullt på förmiddagen, lugnt på eftermiddagen. Schemat måste följa gästerna, inte vanan.",
+          "url": "https://www.caspeco.com/bransch/system-for-cafe"
+        },
+        "en": {
+          "name": "Cafés",
+          "summary": "The line is out the door at 8, quiet by 11. Caspeco gives your café a fast POS for the counter and takeaway, a schedule that follows the rush and a clear view of staff costs. Start with the POS and add more when it pays.",
+          "description": "The line is out the door at 8, quiet by 11. Caspeco gives your café a fast POS for the counter and takeaway, a schedule that follows the rush and a clear view of staff costs. Start with the POS and add more when it pays. Keep the morning moving. Every second at the register counts when the line reaches the door. Make takeaways smooth. Guests order ahead, by QR or through delivery apps. All of it has to land somewhere. Small tickets add up. A coffee and a bun don't leave much margin. Staff cost decides the month. Get your shifts right. Busy mornings, quiet afternoons. The schedule has to follow the guests, not the habit.",
+          "url": "https://www.caspeco.com/en/industry/refreshingly-easy-cafe-managament"
+        },
+        "no": {
+          "name": "Kafeer",
+          "summary": "Køen står ut døren klokka 8, og ved 11 er det stille. Caspeco gir kafeen din et raskt kassesystem for disken og takeaway, en vaktplan som følger rushet og en tydelig oversikt over personalkostnadene. Start med kassesystemet, og legg til mer når det lønner seg.",
+          "description": "Køen står ut døren klokka 8, og ved 11 er det stille. Caspeco gir kafeen din et raskt kassesystem for disken og takeaway, en vaktplan som følger rushet og en tydelig oversikt over personalkostnadene. Start med kassesystemet, og legg til mer når det lønner seg. Hvert sekund ved kassen teller når køen når døren. Gjestene bestiller på forhånd, med QR-kode eller via leveringsapper. Alt må havne et sted. En kaffe og en bolle gir ikke mye margin. Personalkostnadene avgjør måneden. Travle morgener, stille ettermiddager. Vaktplanen må følge gjestene, ikke vanen.",
+          "url": "https://www.caspeco.com/no/bransje/forfriskende-enkelt-cafe-administrasjon"
+        },
+        "fr": {
+          "name": "Cafés",
+          "summary": "La file d’attente déborde sur le trottoir à 8 h, tout est calme à 11 h. Caspeco donne à votre café une caisse rapide pour le comptoir et la vente à emporter, un planning qui suit l’affluence et une vision claire du coût du personnel.",
+          "description": "La file d’attente déborde sur le trottoir à 8 h, tout est calme à 11 h. Caspeco donne à votre café une caisse rapide pour le comptoir et la vente à emporter, un planning qui suit l’affluence et une vision claire du coût du personnel. Commencez par la caisse et ajoutez des modules quand cela devient rentable. Chaque seconde à la caisse compte quand la file arrive jusqu’à la porte. Les clients commandent à l’avance, par QR code ou via les applications de livraison. Toutes ces commandes doivent arriver quelque part. Un café et une viennoiserie ne laissent pas beaucoup de marge. C’est le coût du personnel qui fait le mois. Des matinées chargées, des après-midi calmes. Le planning doit suivre les clients, pas l’habitude.",
+          "url": "https://www.caspeco.com/fr/bransch/logiciel-gestion-cafe"
+        },
+        "frbg": {
+          "name": "Cafés",
+          "summary": "À 8 h, la file déborde sur le trottoir. À 11 h, c’est calme. Caspeco donne à votre café une caisse rapide pour le comptoir et la vente à emporter, un planning qui suit les pics d’affluence et une vue claire sur le coût du personnel.",
+          "description": "À 8 h, la file déborde sur le trottoir. À 11 h, c’est calme. Caspeco donne à votre café une caisse rapide pour le comptoir et la vente à emporter, un planning qui suit les pics d’affluence et une vue claire sur le coût du personnel. Commencez par la caisse et ajoutez d’autres modules à mesure que votre activité se développe. Chaque seconde à la caisse compte quand la file arrive jusqu’à la porte. Les clients commandent à l’avance, par QR code ou via des applications de livraison. Toutes ces commandes doivent arriver quelque part. Un café et une viennoiserie ne laissent pas beaucoup de marge. C’est le coût du personnel qui fait le mois. Des matinées chargées, des après-midi calmes. Le planning doit suivre les clients, pas les habitudes.",
+          "url": "https://www.caspeco.com/frbg/bransch/logiciel-gestion-cafe"
+        },
+        "nl": {
+          "name": "Cafés",
+          "summary": "Om 8 uur staat de rij tot buiten, om 11 uur is het rustig. Caspeco geeft je café een snelle kassa voor de toonbank en afhaal, een uurrooster dat de drukte volgt en een duidelijk zicht op je personeelskosten. Begin met de kassa en voeg meer toe naarmate je zaak groeit.",
+          "description": "Om 8 uur staat de rij tot buiten, om 11 uur is het rustig. Caspeco geeft je café een snelle kassa voor de toonbank en afhaal, een uurrooster dat de drukte volgt en een duidelijk zicht op je personeelskosten. Begin met de kassa en voeg meer toe naarmate je zaak groeit. Elke seconde aan de kassa telt wanneer de rij tot aan de deur staat. Gasten bestellen vooraf, via QR of via leveringsapps. Al die bestellingen moeten ergens terechtkomen. Een koffie en een broodje laten weinig marge over. Je personeelskosten bepalen de maand. Drukke ochtenden, rustige namiddagen. Je uurrooster moet de gasten volgen, niet de gewoonte.",
+          "url": "https://www.caspeco.com/nl/bransch/cafebeheersoftware"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/bransch/system-for-cafe",
+        "https://www.caspeco.com/en/industry/refreshingly-easy-cafe-managament",
+        "https://www.caspeco.com/no/bransje/forfriskende-enkelt-cafe-administrasjon",
+        "https://www.caspeco.com/fr/bransch/logiciel-gestion-cafe",
+        "https://www.caspeco.com/frbg/bransch/logiciel-gestion-cafe",
+        "https://www.caspeco.com/nl/bransch/cafebeheersoftware"
+      ],
+      "case_study_ids": [
+        "case-bake-me-up"
+      ]
+    },
+    {
+      "id": "industry-bars-nightclubs",
+      "order": 3,
+      "product_ids": [
+        "product-pos",
+        "product-staff",
+        "product-booking",
+        "product-analytics"
+      ],
+      "solution_ids": [
+        "solution-opening-soon",
+        "solution-levelling-up",
+        "solution-adding-locations",
+        "solution-operating-at-scale"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Barer och nattklubbar",
+          "summary": "Tre led vid bardisken, dricks att fördela och ett schema som måste matcha kvällarna som bär. Caspeco ger barer och nattklubbar snabba beställningar och betalningar, automatisk dricksfördelning och personalkostnaden bredvid försäljningen.",
+          "description": "Tre led vid bardisken, dricks att fördela och ett schema som måste matcha kvällarna som bär. Caspeco ger barer och nattklubbar snabba beställningar och betalningar, automatisk dricksfördelning och personalkostnaden bredvid försäljningen. När kön växer måste varje beställning och varje betalning gå snabbt. Lugna tisdagar, fullpackade lördagar. Se till att bemanningen följer trycket så du inte tappar marginalen. Att dela dricksen för hand vid stängning tar tid och ingen litar på uträkningen. Låt den fördelas automatiskt så fort sista notan är stängd. Drinkarna bär marginalen, så du behöver se vad varje kväll faktiskt ger och vilka era storsäljare är.",
+          "url": "https://www.caspeco.com/bransch/den-perfekta-mixen-for-barer-och-nattklubbar"
+        },
+        "en": {
+          "name": "Bars and nightclubs",
+          "summary": "Three deep at the bar, tips to share and a schedule that has to match the nights that pay. Caspeco gives bars and nightclubs fast orders and payments, automatic tip sharing and staff costs next to sales.",
+          "description": "Three deep at the bar, tips to share and a schedule that has to match the nights that pay. Caspeco gives bars and nightclubs fast orders and payments, automatic tip sharing and staff costs next to sales. Keep the bar moving. When the lines grow, every order and every payment has to be quick. Balance late-night staffing. Quiet Tuesdays, packed Saturdays. Overstaff one and the margin goes with it. Share tips fairly. Splitting tips by hand at closing time is slow and nobody trusts the math. Track margins for every pour. Drinks carry the margin, so you need to see what each night really earned.",
+          "url": "https://www.caspeco.com/en/industry/the-perfect-mix-for-bars-and-nightclubs"
+        },
+        "no": {
+          "name": "Barer og nattklubber",
+          "summary": "Tre dype ved baren, tips som skal fordeles og en vaktplan som må passe med kveldene som lønner seg. Caspeco gir barer og nattklubber rask bestilling og betaling, automatisk tipsfordeling og personalkostnadene ved siden av salget.",
+          "description": "Tre dype ved baren, tips som skal fordeles og en vaktplan som må passe med kveldene som lønner seg. Caspeco gir barer og nattklubber rask bestilling og betaling, automatisk tipsfordeling og personalkostnadene ved siden av salget. Når køen vokser, må hver bestilling og hver betaling gå raskt. Stille tirsdager, fullstappede lørdager. Bemanner du for mye én kveld, forsvinner marginen. Å fordele tips for hånd ved stengetid tar tid, og ingen stoler på regnestykket. Drikkevarene bærer marginen, så du må se hva hver kveld faktisk ga.",
+          "url": "https://www.caspeco.com/no/bransje/den-perfekte-mixen-for-barer-og-nattklubber"
+        },
+        "fr": {
+          "name": "Bars et discothèques",
+          "summary": "Trois rangs au comptoir, des pourboires à partager et un planning qui doit coller aux soirées qui rapportent. Caspeco donne aux bars et aux discothèques des commandes et des paiements rapides, un partage automatique des pourboires et le coût du personnel à côté des ventes.",
+          "description": "Trois rangs au comptoir, des pourboires à partager et un planning qui doit coller aux soirées qui rapportent. Caspeco donne aux bars et aux discothèques des commandes et des paiements rapides, un partage automatique des pourboires et le coût du personnel à côté des ventes. Quand la file s’allonge, chaque commande et chaque paiement doivent aller vite. Des mardis calmes, des samedis bondés. Trop de monde sur l’un, et la marge s’en va avec. Partager les pourboires à la main à la fermeture prend du temps, et personne ne fait confiance au calcul. Ce sont les boissons qui font la marge : vous devez voir ce que chaque soirée a vraiment rapporté.",
+          "url": "https://www.caspeco.com/fr/bransch/logiciel-gestion-bars-discotheques"
+        },
+        "frbg": {
+          "name": "Bars et discothèques",
+          "summary": "Trois rangs de clients au comptoir, des pourboires à partager et un planning qui doit coller aux soirées qui rapportent. Caspeco offre aux bars et aux discothèques des commandes et des paiements rapides, une répartition automatique des pourboires et le coût du personnel à côté des ventes.",
+          "description": "Trois rangs de clients au comptoir, des pourboires à partager et un planning qui doit coller aux soirées qui rapportent. Caspeco offre aux bars et aux discothèques des commandes et des paiements rapides, une répartition automatique des pourboires et le coût du personnel à côté des ventes. Quand la file s’allonge, chaque commande et chaque paiement doivent aller vite. Des mardis calmes, des samedis bondés. Trop de personnel un soir, et la marge s’envole. Partager les pourboires à la main à la fermeture prend du temps, et personne ne se fie aux calculs. Ce sont les boissons qui font la marge : vous devez voir ce que chaque soirée a vraiment rapporté.",
+          "url": "https://www.caspeco.com/frbg/bransch/logiciel-gestion-bars-discotheques"
+        },
+        "nl": {
+          "name": "Bars en nachtclubs",
+          "summary": "Drie rijen dik aan de toog, fooien om te verdelen en een uurrooster dat moet kloppen met de avonden die opbrengen. Caspeco geeft bars en nachtclubs snelle bestellingen en betalingen, automatische fooienverdeling en personeelskosten naast de omzet.",
+          "description": "Drie rijen dik aan de toog, fooien om te verdelen en een uurrooster dat moet kloppen met de avonden die opbrengen. Caspeco geeft bars en nachtclubs snelle bestellingen en betalingen, automatische fooienverdeling en personeelskosten naast de omzet. Wanneer de rij groeit, moet elke bestelling en elke betaling snel gaan. Rustige dinsdagen, volle zaterdagen. Plan je te veel personeel in, dan verdwijnt je marge. Fooien manueel verdelen bij sluitingstijd gaat traag en niemand vertrouwt de berekening. Drank draagt de marge, dus je moet zien wat elke avond echt heeft opgebracht.",
+          "url": "https://www.caspeco.com/nl/bransch/bar-en-nachtclubsoftware"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/bransch/den-perfekta-mixen-for-barer-och-nattklubbar",
+        "https://www.caspeco.com/en/industry/the-perfect-mix-for-bars-and-nightclubs",
+        "https://www.caspeco.com/no/bransje/den-perfekte-mixen-for-barer-og-nattklubber",
+        "https://www.caspeco.com/fr/bransch/logiciel-gestion-bars-discotheques",
+        "https://www.caspeco.com/frbg/bransch/logiciel-gestion-bars-discotheques",
+        "https://www.caspeco.com/nl/bransch/bar-en-nachtclubsoftware"
+      ],
+      "case_study_ids": [
+        "case-harlem",
+        "case-matmuren",
+        "case-stars-and-stripes"
+      ]
+    },
+    {
+      "id": "industry-fast-food",
+      "order": 4,
+      "product_ids": [
+        "product-pos",
+        "product-staff",
+        "product-booking",
+        "product-analytics"
+      ],
+      "solution_ids": [
+        "solution-opening-soon",
+        "solution-levelling-up",
+        "solution-adding-locations",
+        "solution-operating-at-scale"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Snabbmat och take away",
+          "summary": "Högt tempo, många beställningar och kö vid kiosken. Caspeco samlar beställningar från disk, QR, webb, självbetjäningskiosker och leveransappar i ett och samma kassasystem. Mindre administration, snabbare service och full koll på försäljning och personalkostnader.",
+          "description": "Högt tempo, många beställningar och kö vid kiosken. Caspeco samlar beställningar från disk, QR, webb, självbetjäningskiosker och leveransappar i ett och samma kassasystem. Mindre administration, snabbare service och full koll på försäljning och personalkostnader. För allt från enskilda restauranger till kedjor och franchiseverksamheter. Disk, kiosk, QR och tre leveransappar. Varje beställning måste hamna på ett ställe. Och det ska gå snabbt. Tjugo minuters lunchrusning avgör dagen. Kassan ska aldrig bli flaskhalsen. Små köp och stigande kostnader. Du behöver se vad varje enhet tjänar, varje dag. För många på plats klockan 15.00, för få klockan 12.00. Schemat måste följa kön.",
+          "url": "https://www.caspeco.com/bransch/system-med-plusmeny-for-snabbmat-och-take-away"
+        },
+        "en": {
+          "name": "Fast food and takeaway",
+          "summary": "Lunch rush, delivery tablets, a line at the kiosk. Caspeco brings counter, QR, web, kiosk and delivery orders into one POS, and shows sales and staff cost per unit every day. For single sites, chains and franchises.",
+          "description": "Lunch rush, delivery tablets, a line at the kiosk. Caspeco brings counter, QR, web, kiosk and delivery orders into one POS, and shows sales and staff cost per unit every day. For single sites, chains and franchises. All orders in one place. Counter, kiosk, QR and three delivery apps. Every order has to end up in one place. Fast service, even at peak. Twenty minutes of lunch rush decide the day. The POS can't be the bottleneck. See what each unit earns. Small baskets and rising costs. You need to see what each unit earns, every day. Right team for every rush. Too many people at 15:00, too few at 12:00. The schedule has to follow the lines.",
+          "url": "https://www.caspeco.com/en/industry/system-with-plus-menu-for-fast-food-and-take-away"
+        },
+        "no": {
+          "name": "Hurtigmat og takeaway",
+          "summary": "Lunsjrush, leveringsnettbrett og kø ved kiosken. Caspeco samler bestillinger fra disk, QR, nett, kiosk og levering i ett kassesystem, og viser salg og personalkostnader per enhet hver dag. For enkeltsteder, kjeder og franchiser.",
+          "description": "Lunsjrush, leveringsnettbrett og kø ved kiosken. Caspeco samler bestillinger fra disk, QR, nett, kiosk og levering i ett kassesystem, og viser salg og personalkostnader per enhet hver dag. For enkeltsteder, kjeder og franchiser. Disk, kiosk, QR og tre leveringsapper. Hver bestilling må havne på ett sted. Tjue minutter med lunsjrush avgjør dagen. Kassen kan ikke være flaskehalsen. Små handlekurver og økende kostnader. Du må se hva hver enhet tjener, hver dag. For mange folk klokka 15.00, for få klokka 12.00. Vaktplanen må følge køen.",
+          "url": "https://www.caspeco.com/no/bransje/system-med-plussmeny-for-hurtigmat-og-takeaway"
+        },
+        "fr": {
+          "name": "Restauration rapide",
+          "summary": "Le rush de midi, les tablettes de livraison, une file devant la borne. Caspeco réunit les commandes au comptoir, par QR code, sur le web, à la borne et en livraison dans une seule caisse, et affiche chaque jour les ventes et le coût du personnel par point de vente.",
+          "description": "Le rush de midi, les tablettes de livraison, une file devant la borne. Caspeco réunit les commandes au comptoir, par QR code, sur le web, à la borne et en livraison dans une seule caisse, et affiche chaque jour les ventes et le coût du personnel par point de vente. Pour les établissements indépendants, les chaînes et les franchises. Comptoir, borne, QR code et trois applications de livraison. Chaque commande doit arriver au même endroit. Vingt minutes de rush à midi font la journée. La caisse ne peut pas être le goulot d’étranglement. De petits paniers et des coûts en hausse. Vous devez voir ce que gagne chaque point de vente, chaque jour. Trop de monde à 15 h, pas assez à 12 h. Le planning doit suivre la file.",
+          "url": "https://www.caspeco.com/fr/bransch/logiciel-gestion-restauration-rapide"
+        },
+        "frbg": {
+          "name": "Restauration rapide",
+          "summary": "Le coup de feu de midi, les tablettes de livraison, la file devant la borne. Caspeco rassemble les commandes du comptoir, par QR code, sur le web, sur borne et de livraison dans une seule caisse, et affiche chaque jour les ventes et le coût du personnel par établissement.",
+          "description": "Le coup de feu de midi, les tablettes de livraison, la file devant la borne. Caspeco rassemble les commandes du comptoir, par QR code, sur le web, sur borne et de livraison dans une seule caisse, et affiche chaque jour les ventes et le coût du personnel par établissement. Pour les établissements indépendants, les chaînes et les franchises. Comptoir, borne, QR code et trois applications de livraison. Chaque commande doit arriver au même endroit. Vingt minutes de coup de feu à midi font la journée. La caisse ne peut pas être le goulet d’étranglement. Des petits paniers et des coûts en hausse. Vous devez voir chaque jour ce que rapporte chaque établissement. Trop de monde à 15 h, pas assez à 12 h. Le planning doit suivre la file.",
+          "url": "https://www.caspeco.com/frbg/bransch/logiciel-gestion-restauration-rapide"
+        },
+        "nl": {
+          "name": "Fastfood",
+          "summary": "Middagdrukte, tablets van leveringsplatformen, een rij aan de kiosk. Caspeco brengt bestellingen van de toonbank, via QR, het web, de kiosk en leveringsplatformen samen in één kassa en toont elke dag omzet en personeelskosten per vestiging. Voor zelfstandige zaken, ketens en franchises.",
+          "description": "Middagdrukte, tablets van leveringsplatformen, een rij aan de kiosk. Caspeco brengt bestellingen van de toonbank, via QR, het web, de kiosk en leveringsplatformen samen in één kassa en toont elke dag omzet en personeelskosten per vestiging. Voor zelfstandige zaken, ketens en franchises. Toonbank, kiosk, QR en drie leveringsapps. Elke bestelling moet op één plek terechtkomen. Twintig minuten middagdrukte bepalen de dag. De kassa mag geen flessenhals zijn. Kleine bestellingen en stijgende kosten. Je moet elke dag zien wat elke vestiging opbrengt. Te veel mensen om 15.00 uur, te weinig om 12.00 uur. Je uurrooster moet de rij volgen.",
+          "url": "https://www.caspeco.com/nl/bransch/fastfoodrestaurantsoftware"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/bransch/system-med-plusmeny-for-snabbmat-och-take-away",
+        "https://www.caspeco.com/en/industry/system-with-plus-menu-for-fast-food-and-take-away",
+        "https://www.caspeco.com/no/bransje/system-med-plussmeny-for-hurtigmat-og-takeaway",
+        "https://www.caspeco.com/fr/bransch/logiciel-gestion-restauration-rapide",
+        "https://www.caspeco.com/frbg/bransch/logiciel-gestion-restauration-rapide",
+        "https://www.caspeco.com/nl/bransch/fastfoodrestaurantsoftware"
+      ],
+      "case_study_ids": [
+        "case-joys-foodbar"
+      ]
+    },
+    {
+      "id": "industry-hotels",
+      "order": 5,
+      "product_ids": [
+        "product-pos",
+        "product-staff",
+        "product-booking",
+        "product-analytics"
+      ],
+      "solution_ids": [
+        "solution-opening-soon",
+        "solution-levelling-up",
+        "solution-adding-locations",
+        "solution-operating-at-scale"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Hotell och hotellkedjor",
+          "summary": "Frukosten, baren, restaurangen och konferenslunchen, var och en med sitt eget team och sina egna siffror. Caspeco kopplar ihop kassa, bokning, personal och lön för alla dina serveringsställen och fungerar tillsammans med ditt hotellsystem.",
+          "description": "Frukosten, baren, restaurangen och konferenslunchen, var och en med sitt eget team och sina egna siffror. Caspeco kopplar ihop kassa, bokning, personal och lön för alla dina serveringsställen och fungerar tillsammans med ditt hotellsystem. Frukost, bar, restaurang och rumsservice behöver var sitt upplägg och egna siffror. Restaurangnotor som inte når rumsräkningen betyder manuellt arbete och förlorade intäkter. Tidiga frukostar, sena barkvällar och konferensdagar. Det ska vara enkelt att lägga schema och lön som matchar verksamheten. Rummen mäts med decimaler. Det borde mat och dryck också göra. Upptäck möjligheterna till större marginaler så tidigt som möjligt.",
+          "url": "https://www.caspeco.com/bransch/ett-komplett-system-for-hotell-och-hotellkedjor"
+        },
+        "en": {
+          "name": "Hotels and hotel chains",
+          "summary": "Breakfast, the bar, the restaurant and the conference lunch, each with its own team and its own numbers. Caspeco connects POS, booking, staff and payroll across your outlets, and works alongside your hotel system.",
+          "description": "Breakfast, the bar, the restaurant and the conference lunch, each with its own team and its own numbers. Caspeco connects POS, booking, staff and payroll across your outlets, and works alongside your hotel system. All under one roof. Breakfast, bar, restaurant and room service all need their own setup and numbers. Room charges that land. Restaurant bills that don't reach the room bill mean manual work and lost revenue. Keep staffed, 24/7. Early breakfasts, late bars and conference days. Scheduling and payroll get complex. Make F&B margins count. Rooms are measured to the decimal. Food and beverage should be too.",
+          "url": "https://www.caspeco.com/en/industry/check-out-a-complete-system-for-hotels-and-hotel-chains"
+        },
+        "no": {
+          "name": "Hoteller og hotellkjeder",
+          "summary": "Frokosten, baren, restauranten og konferanselunsjen har hver sitt team og sine egne tall. Caspeco kobler sammen kasse, booking, personale og lønn på tvers av serveringsstedene dine, og fungerer sammen med hotellsystemet ditt.",
+          "description": "Frokosten, baren, restauranten og konferanselunsjen har hver sitt team og sine egne tall. Caspeco kobler sammen kasse, booking, personale og lønn på tvers av serveringsstedene dine, og fungerer sammen med hotellsystemet ditt. Frokost, bar, restaurant og romservice trenger hvert sitt oppsett og sine egne tall. Restaurantregninger som ikke havner på romregningen, gir manuelt arbeid og tapte inntekter. Tidlige frokoster, sene barkvelder og konferansedager. Vaktplanlegging og lønn blir fort komplisert. Rommene måles ned til desimalen. Det bør mat og drikke også.",
+          "url": "https://www.caspeco.com/no/bransje/sjekk-ut-et-komplett-system-for-hoteller-og-hotellkjeder"
+        },
+        "fr": {
+          "name": "Hôtels",
+          "summary": "Le petit-déjeuner, le bar, le restaurant et le déjeuner de séminaire, chacun avec son équipe et ses chiffres. Caspeco relie la caisse, les réservations, le personnel et la paie de tous vos points de restauration, et fonctionne aux côtés de votre logiciel hôtelier.",
+          "description": "Le petit-déjeuner, le bar, le restaurant et le déjeuner de séminaire, chacun avec son équipe et ses chiffres. Caspeco relie la caisse, les réservations, le personnel et la paie de tous vos points de restauration, et fonctionne aux côtés de votre logiciel hôtelier. Le petit-déjeuner, le bar, le restaurant et le room service ont tous besoin de leur propre configuration et de leurs propres chiffres. Les additions du restaurant qui n’arrivent pas sur la note de chambre, c’est du travail manuel et du chiffre d’affaires perdu. Petits-déjeuners matinaux, bars tardifs et journées de séminaire. Le planning et la paie se compliquent. Les chambres se mesurent à la décimale près. La restauration devrait l’être aussi.",
+          "url": "https://www.caspeco.com/fr/bransch/logiciel-gestion-hotels"
+        },
+        "frbg": {
+          "name": "Hôtels",
+          "summary": "Le petit-déjeuner, le bar, le restaurant et le lunch des séminaires, chacun avec sa propre équipe et ses propres chiffres. Caspeco relie la caisse, les réservations, le personnel et la paie de tous vos points de vente, et fonctionne avec votre logiciel hôtelier.",
+          "description": "Le petit-déjeuner, le bar, le restaurant et le lunch des séminaires, chacun avec sa propre équipe et ses propres chiffres. Caspeco relie la caisse, les réservations, le personnel et la paie de tous vos points de vente, et fonctionne avec votre logiciel hôtelier. Petit-déjeuner, bar, restaurant et room service ont chacun besoin de leur propre configuration et de leurs propres chiffres. Les additions du restaurant qui n’arrivent pas sur la note de chambre, c’est du travail manuel et du chiffre d’affaires perdu. Petits-déjeuners matinaux, bars qui ferment tard et journées de séminaire. Le planning et la paie se compliquent. Les chambres sont suivies à la décimale près. La restauration devrait l’être aussi.",
+          "url": "https://www.caspeco.com/frbg/bransch/logiciel-gestion-hotels"
+        },
+        "nl": {
+          "name": "Hotels",
+          "summary": "Het ontbijt, de bar, het restaurant en de conferentielunch, elk met een eigen team en eigen cijfers. Caspeco verbindt kassa, reservaties, personeel en loonadministratie over al je verkooppunten heen en werkt samen met je hotelsysteem.",
+          "description": "Het ontbijt, de bar, het restaurant en de conferentielunch, elk met een eigen team en eigen cijfers. Caspeco verbindt kassa, reservaties, personeel en loonadministratie over al je verkooppunten heen en werkt samen met je hotelsysteem. Ontbijt, bar, restaurant en roomservice hebben elk een eigen configuratie en eigen cijfers nodig. Restaurantrekeningen die niet op de kamerrekening belanden, betekenen manueel werk en gemiste omzet. Vroege ontbijten, late bars en conferentiedagen. Planning en loonadministratie worden complex. Kamers worden tot op de decimaal opgevolgd. Eten en drinken verdienen dat ook.",
+          "url": "https://www.caspeco.com/nl/bransch/hotelmanagementsoftware"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/bransch/ett-komplett-system-for-hotell-och-hotellkedjor",
+        "https://www.caspeco.com/en/industry/check-out-a-complete-system-for-hotels-and-hotel-chains",
+        "https://www.caspeco.com/no/bransje/sjekk-ut-et-komplett-system-for-hoteller-og-hotellkjeder",
+        "https://www.caspeco.com/fr/bransch/logiciel-gestion-hotels",
+        "https://www.caspeco.com/frbg/bransch/logiciel-gestion-hotels",
+        "https://www.caspeco.com/nl/bransch/hotelmanagementsoftware"
+      ],
+      "case_study_ids": [
+        "case-ess-group",
+        "case-radisson-blu-trysil",
+        "case-surflogiet"
+      ]
+    },
+    {
+      "id": "industry-amusement-parks-arenas",
+      "order": 6,
+      "product_ids": [
+        "product-pos",
+        "product-staff",
+        "product-booking",
+        "product-analytics"
+      ],
+      "solution_ids": [
+        "solution-opening-soon",
+        "solution-levelling-up",
+        "solution-adding-locations",
+        "solution-operating-at-scale"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Nöjesparker och arenor",
+          "summary": "Halvtidsvilan, pausen, kön innan start. När alla vill ha något att dricka samtidigt måste man lita på att kassorna hänga med och kunna planera för där trycket är som störst.",
+          "description": "Halvtidsvilan, pausen, kön innan start. När alla vill ha något att dricka samtidigt måste man lita på att kassorna hänga med och kunna planera för där trycket är som störst. Caspeco kopplar ihop fasta kassor, mobila enheter och kiosker med bemanning och lön och visar försäljningen per försäljningsställe. Femton minuters halvtidsvila kan ge dagens största försäljning. Kassorna måste hålla för trycket. Barer, kiosker, restauranger och stånd, var och en med sitt eget team och egna siffror. Resultatet måste visa helheten. Stora dagar kräver många händer, lugna dagar nästan inga. Schema och lön måste kunna följa verksamheten. Besökarna kommer för evenemanget. Vad de lägger på mat och dryck avgör marginalen. Se storsäljare och upptäck marginaltjuvar.",
+          "url": "https://www.caspeco.com/bransch/effektiv-hantering-av-nojesparker-och-arenor"
+        },
+        "en": {
+          "name": "Amusement parks and arenas",
+          "summary": "Half-time, intermission, the line at noon. When everyone wants a drink at once, every POS has to keep up. Caspeco connects fixed registers, handhelds and kiosks with staffing and payroll, and shows sales per outlet.",
+          "description": "Half-time, intermission, the line at noon. When everyone wants a drink at once, every POS has to keep up. Caspeco connects fixed registers, handhelds and kiosks with staffing and payroll, and shows sales per outlet. Serve the whole crowd, fast. Fifteen minutes of half-time can be the day's biggest sales. The POS has to hold. See many outlets in one. Bars, kiosks, restaurants and stands, each with its own team and numbers. Right team for every event. Big days need many hands, quiet days almost none. Shifts and payroll must keep up. Grow the average spend. Visitors come for the event. What they spend on food and drink decides the margin.",
+          "url": "https://www.caspeco.com/en/industry/effortless-management-for-amusement-parks-and-arenas"
+        },
+        "no": {
+          "name": "Fornøyelsesparker og arenaer",
+          "summary": "Pausen i kampen, pausen i forestillingen, køen midt på dagen. Når alle vil ha noe å drikke samtidig, må hver kasse holde følge. Caspeco kobler faste kasser, håndterminaler og kiosker med bemanning og lønn, og viser salget per salgssted.",
+          "description": "Pausen i kampen, pausen i forestillingen, køen midt på dagen. Når alle vil ha noe å drikke samtidig, må hver kasse holde følge. Caspeco kobler faste kasser, håndterminaler og kiosker med bemanning og lønn, og viser salget per salgssted. Femten minutter med pause kan gi dagens største salg. Kassene må tåle trykket. Barer, kiosker, restauranter og boder, hver med sitt eget team og sine egne tall. Store dager krever mange hender, rolige dager nesten ingen. Vaktplaner og lønn må holde følge. De besøkende kommer for arrangementet. Det de bruker på mat og drikke, avgjør marginen.",
+          "url": "https://www.caspeco.com/no/bransje/effektiv-handtering-av-fornoyelsesparker-og-arenaer"
+        },
+        "fr": {
+          "name": "Parcs d’attractions et arènes",
+          "summary": "La mi-temps, l’entracte, la file de midi. Quand tout le monde veut boire un verre au même moment, chaque caisse doit suivre. Caspeco relie caisses fixes, terminaux mobiles et bornes à la gestion du personnel et à la paie, et affiche les ventes par point de vente.",
+          "description": "La mi-temps, l’entracte, la file de midi. Quand tout le monde veut boire un verre au même moment, chaque caisse doit suivre. Caspeco relie caisses fixes, terminaux mobiles et bornes à la gestion du personnel et à la paie, et affiche les ventes par point de vente. Quinze minutes de mi-temps peuvent faire les plus grosses ventes de la journée. Les caisses doivent tenir. Bars, kiosques, restaurants et stands, chacun avec son équipe et ses chiffres. Les grands jours demandent beaucoup de bras, les jours calmes presque aucun. Les plannings et la paie doivent suivre. Les visiteurs viennent pour l’événement. Ce qu’ils dépensent en nourriture et en boissons fait la marge.",
+          "url": "https://www.caspeco.com/fr/bransch/logiciel-gestion-parcs-attractions"
+        },
+        "frbg": {
+          "name": "Parcs d’attractions et arènes",
+          "summary": "La mi-temps, l’entracte, la file de midi. Quand tout le monde veut boire un verre en même temps, chaque caisse doit suivre. Caspeco relie les caisses fixes, les terminaux mobiles et les bornes au planning et à la paie, et affiche les ventes par point de vente.",
+          "description": "La mi-temps, l’entracte, la file de midi. Quand tout le monde veut boire un verre en même temps, chaque caisse doit suivre. Caspeco relie les caisses fixes, les terminaux mobiles et les bornes au planning et à la paie, et affiche les ventes par point de vente. Quinze minutes de mi-temps peuvent faire les plus grosses ventes de la journée. Les caisses doivent tenir. Bars, kiosques, restaurants et stands, chacun avec sa propre équipe et ses propres chiffres. Les grands jours demandent beaucoup de bras, les jours calmes presque aucun. Le planning et la paie doivent suivre. Les visiteurs viennent pour l’événement. Ce qu’ils dépensent en nourriture et en boissons fait la marge.",
+          "url": "https://www.caspeco.com/frbg/bransch/logiciel-gestion-parcs-attractions"
+        },
+        "nl": {
+          "name": "Pretparken en arena’s",
+          "summary": "De rust, de pauze, de rij rond de middag. Wanneer iedereen tegelijk iets wil drinken, moet elke kassa volgen. Caspeco verbindt vaste kassa’s, handhelds en kiosken met personeelsplanning en loonadministratie en toont de omzet per verkooppunt.",
+          "description": "De rust, de pauze, de rij rond de middag. Wanneer iedereen tegelijk iets wil drinken, moet elke kassa volgen. Caspeco verbindt vaste kassa’s, handhelds en kiosken met personeelsplanning en loonadministratie en toont de omzet per verkooppunt. Vijftien minuten rust kunnen de grootste omzet van de dag opleveren. De kassa's moeten standhouden. Bars, kiosken, restaurants en kraampjes, elk met een eigen team en eigen cijfers. Grote dagen vragen veel handen, rustige dagen bijna geen. Uurroosters en loonadministratie moeten volgen. Bezoekers komen voor het evenement. Wat ze uitgeven aan eten en drinken bepaalt de marge.",
+          "url": "https://www.caspeco.com/nl/bransch/pretparkmanagementsoftware"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/bransch/effektiv-hantering-av-nojesparker-och-arenor",
+        "https://www.caspeco.com/en/industry/effortless-management-for-amusement-parks-and-arenas",
+        "https://www.caspeco.com/no/bransje/effektiv-handtering-av-fornoyelsesparker-og-arenaer",
+        "https://www.caspeco.com/fr/bransch/logiciel-gestion-parcs-attractions",
+        "https://www.caspeco.com/frbg/bransch/logiciel-gestion-parcs-attractions",
+        "https://www.caspeco.com/nl/bransch/pretparkmanagementsoftware"
+      ]
+    },
+    {
+      "id": "industry-seasonal",
+      "order": 7,
+      "product_ids": [
+        "product-pos",
+        "product-staff",
+        "product-booking",
+        "product-analytics"
+      ],
+      "solution_ids": [
+        "solution-opening-soon",
+        "solution-levelling-up",
+        "solution-adding-locations",
+        "solution-operating-at-scale"
+      ],
+      "locales": {
+        "sv": {
+          "name": "Säsongsverksamhet",
+          "summary": "En strandbar i juli, en fjällrestaurang i februari och lugnt däremellan. Caspeco får snabbt in ny personal i arbetet, planerar pass utifrån bokningar och prognoser och låter dig skala ner när säsongen tar slut.",
+          "description": "En strandbar i juli, en fjällrestaurang i februari och lugnt däremellan. Caspeco får snabbt in ny personal i arbetet, planerar pass utifrån bokningar och prognoser och låter dig skala ner när säsongen tar slut. Några intensiva månader ska bära hela året. Det finns ingen tid att förlora. Säsongspersonalen behöver avtal, schema och lön från första dagen, inte från tredje veckan. En regnig vecka förändrar allt. Bemanningen måste snabbt följa efterfrågan. När det blir lugnt ska du inte behöva betala för ett system anpassat för högsäsong.",
+          "url": "https://www.caspeco.com/bransch/sasongsverksamhet"
+        },
+        "en": {
+          "name": "Seasonal venues",
+          "summary": "A beach bar in July, a ski restaurant in February, quiet in between. Caspeco gets new staff onboarded fast, plans shifts on bookings and forecasts, and lets you scale down when the season ends.",
+          "description": "A beach bar in July, a ski restaurant in February, quiet in between. Caspeco gets new staff onboarded fast, plans shifts on bookings and forecasts, and lets you scale down when the season ends. Make every day count. A few busy months have to carry the whole year. There's no time to lose. Onboard staff in no time. Seasonal staff need contracts, schedules and pay from day one, not week three. Adjust for the day you get. A rainy week changes everything. Staffing has to follow demand, fast. Costs that follow the season. When it goes quiet, you shouldn't pay for a full-season setup.",
+          "url": "https://www.caspeco.com/en/industry/a-system-for-hot-summer-days-and-snow-covered-mountaintops"
+        },
+        "no": {
+          "name": "Sesongdrift",
+          "summary": "En strandbar i juli, en fjellrestaurant i februar og stille i mellomtiden. Caspeco får nye ansatte raskt i gang, planlegger vakter etter bestillinger og prognoser og lar deg skalere ned når sesongen er over.",
+          "description": "En strandbar i juli, en fjellrestaurant i februar og stille i mellomtiden. Caspeco får nye ansatte raskt i gang, planlegger vakter etter bestillinger og prognoser og lar deg skalere ned når sesongen er over. Noen travle måneder skal bære hele året. Det er ingen tid å miste. Sesongansatte trenger avtaler, vaktplaner og lønn fra første dag, ikke fra uke tre. En regnfull uke endrer alt. Bemanningen må følge etterspørselen raskt. Når det blir stille, bør du ikke betale for et oppsett dimensjonert for full høysesong.",
+          "url": "https://www.caspeco.com/no/bransje/a-system-for-hot-summer-days-and-snow-covered-mountaintops"
+        },
+        "fr": {
+          "name": "Établissements saisonniers",
+          "summary": "Un bar de plage en juillet, un restaurant de montagne en février et des périodes calmes entre les deux. Caspeco permet aux nouvelles recrues de prendre leur poste rapidement, planifie les services selon les réservations et les prévisions et vous laisse réduire le dispositif en fin de saison.",
+          "description": "Un bar de plage en juillet, un restaurant de montagne en février et des périodes calmes entre les deux. Caspeco permet aux nouvelles recrues de prendre leur poste rapidement, planifie les services selon les réservations et les prévisions et vous laisse réduire le dispositif en fin de saison. Quelques mois d’activité intense doivent financer toute l’année. Vous n’avez pas de temps à perdre. Les saisonniers ont besoin de contrats, de plannings et des informations dès le premier jour. Une semaine de pluie change tout. Les effectifs doivent suivre la demande, sans attendre. Quand l’activité ralentit, vous ne devriez pas payer pour un dispositif adapté à la pleine saison.",
+          "url": "https://www.caspeco.com/fr/bransch/logiciel-gestion-restaurant-saisonnier"
+        },
+        "frbg": {
+          "name": "Établissements saisonniers",
+          "summary": "Un bar de plage en juillet, un bar d’hiver en décembre et tout ce qu’il y a entre les deux. Caspeco vous aide à intégrer rapidement vos nouveaux collaborateurs, à planifier les services selon les réservations et les prévisions, et à réduire la voilure en fin de saison.",
+          "description": "Un bar de plage en juillet, un bar d’hiver en décembre et tout ce qu’il y a entre les deux. Caspeco vous aide à intégrer rapidement vos nouveaux collaborateurs, à planifier les services selon les réservations et les prévisions, et à réduire la voilure en fin de saison. Quelques mois d’activité intense doivent financer toute l’année. Vous n’avez pas de temps à perdre. Vos saisonniers doivent avoir un contrat, un planning et leur salaire dès le premier jour. Pas à partir de la troisième semaine. Une semaine de pluie change tout. Votre planning du personnel doit pouvoir s'adapter rapidement aux variations de la demande. Quand l'activité ralentit, vous ne voulez pas continuer à payer pour un système entièrement dimensionné pour la haute saison.",
+          "url": "https://www.caspeco.com/frbg/bransch/logiciel-gestion-restaurant-saisonnier"
+        },
+        "nl": {
+          "name": "Seizoensgebonden zaken",
+          "summary": "Een strandbar in juli, een winterbar in december en alles daartussen. Caspeco helpt je om nieuwe medewerkers snel in te werken, diensten te plannen op basis van reservaties en prognoses, en terug te schakelen wanneer het seizoen voorbij is.",
+          "description": "Een strandbar in juli, een winterbar in december en alles daartussen. Caspeco helpt je om nieuwe medewerkers snel in te werken, diensten te plannen op basis van reservaties en prognoses, en terug te schakelen wanneer het seizoen voorbij is. Enkele drukke maanden moeten voldoende opleveren om de rest van het jaar te overbruggen. Je hebt geen tijd te verliezen. Seizoensmedewerkers moeten vanaf dag één een contract, een uurrooster en hun loon hebben. Niet pas in week drie. Een regenweek verandert alles. Je personeelsplanning moet snel kunnen inspelen op veranderingen in de vraag. Wanneer het rustiger wordt, wil je niet blijven betalen voor een systeem dat volledig op het hoogseizoen is afgestemd.",
+          "url": "https://www.caspeco.com/nl/bransch/software-seizoensrestaurantbeheer"
+        }
+      },
+      "sources": [
+        "https://www.caspeco.com/bransch/sasongsverksamhet",
+        "https://www.caspeco.com/en/industry/a-system-for-hot-summer-days-and-snow-covered-mountaintops",
+        "https://www.caspeco.com/no/bransje/a-system-for-hot-summer-days-and-snow-covered-mountaintops",
+        "https://www.caspeco.com/fr/bransch/logiciel-gestion-restaurant-saisonnier",
+        "https://www.caspeco.com/frbg/bransch/logiciel-gestion-restaurant-saisonnier",
+        "https://www.caspeco.com/nl/bransch/software-seizoensrestaurantbeheer"
+      ]
+    }
+  ]
+}
