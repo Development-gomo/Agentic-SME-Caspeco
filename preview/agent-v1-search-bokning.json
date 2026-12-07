@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "dataset_version": "1.0.0",
+    "date_modified": "2026-12-07",
+    "generated_at": "2026-12-07T08:55:45Z",
+    "self": "https://www.caspeco.com/agent/v1/search.json?q=bokning&lang=sv&limit=10",
+    "openapi": "https://www.caspeco.com/openapi.json",
+    "agent_page": "https://www.caspeco.com/agent",
+    "terms": "https://www.caspeco.com/ai.txt"
+  },
+  "lang": "sv",
+  "available_languages": [
+    "sv",
+    "en",
+    "no",
+    "fr",
+    "frbg",
+    "nl"
+  ],
+  "count": 10,
+  "pagination": {
+    "total": 49,
+    "limit": 10,
+    "offset": 0,
+    "next": "https://www.caspeco.com/agent/v1/search.json?q=bokning&lang=sv&limit=10&offset=10"
+  },
+  "query": "bokning",
+  "items": [
+    {
+      "id": "product-activity-booking",
+      "type": "product",
+      "lang": "sv",
+      "title": "Aktivitetsbokning",
+      "url": "https://www.caspeco.com/aktivitetsbokning-restaurangbranschen",
+      "summary": "Med Caspecos aktivitetsbokning för restaurangbranschen samlar du hela gästresan. Oavsett om ni erbjuder bordsbokningar, vinprovningar, spelaktiviteter eller andra äventyr, kan vi skapa en skräddarsydd lösning för just er.",
+      "api_url": "https://www.caspeco.com/agent/v1/products/product-activity-booking.json",
+      "score": 1
+    },
+    {
+      "id": "product-booking",
+      "type": "product",
+      "lang": "sv",
+      "title": "Caspeco Bokning",
+      "url": "https://www.caspeco.com/produkt/bokningssystem-for-restaurang-hotell-och-barer",
+      "summary": "Bra service börjar långt innan gästerna kliver in genom dörren. Caspeco Bokning kopplar ihop bokningar, gästinformation och betalningar så att personalen kan skapa minnesvärda upplevelser medan du fyller borden och gör varje besök mer värdefullt.",
+      "api_url": "https://www.caspeco.com/agent/v1/products/product-booking.json",
+      "score": 1
+    },
+    {
+      "id": "product-booking-features",
+      "type": "product",
+      "lang": "sv",
+      "title": "Bokning: funktioner",
+      "url": "https://www.caspeco.com/bokningssystem-funktioner",
+      "summary": "Nedan listas alla funktioner som ingår i Bokning.",
+      "api_url": "https://www.caspeco.com/agent/v1/products/product-booking-features.json",
+      "score": 1
+    },
+    {
+      "id": "case-mando-steakhouse",
+      "type": "case-study",
+      "lang": "sv",
+      "title": "80 000 kr i nya bokningar – så lyckas Mando Steakhouse med AI-receptionist",
+      "url": "https://www.caspeco.com/case/mando-steakhouse",
+      "summary": "Sparar 27 timmar per månad med AI-receptionist kopplad till Caspeco.",
+      "api_url": "https://www.caspeco.com/agent/v1/case-studies/case-mando-steakhouse.json",
+      "score": 1
+    },
+    {
+      "id": "article-hur-valjer-man-bokningssystem",
+      "type": "article",
+      "lang": "sv",
+      "title": "Hur väljer man bokningssystem?",
+      "url": "https://www.caspeco.com/artiklar/hur-valjer-man-bokningssystem",
+      "summary": "Ert bokningssystem är såväl ett viktigt internt arbetsverktyg och ett ansikte utåt för verksamheten. Så här väljer ni rätt system.",
+      "score": 1
+    },
+    {
+      "id": "faq-industry-amusement-parks-arenas-4",
+      "type": "faq",
+      "lang": "sv",
+      "title": "Kan vi ta emot aktivitets- och gruppbokningar?",
+      "url": "https://www.caspeco.com/bransch/effektiv-hantering-av-nojesparker-och-arenor",
+      "summary": "Ja. Vi hanterar bords-, aktivitets- och konferensbokningar, kopplade till notan.",
+      "score": 1
+    },
+    {
+      "id": "faq-industry-hotels-3",
+      "type": "faq",
+      "lang": "sv",
+      "title": "Hanterar Caspeco konferensbokningar?",
+      "url": "https://www.caspeco.com/bransch/ett-komplett-system-for-hotell-och-hotellkedjor",
+      "summary": "Ja. Vi hanterar bords-, aktivitets- och konferensbokningar, kopplade till notan.",
+      "score": 1
+    },
+    {
+      "id": "faq-product-booking-1",
+      "type": "faq",
+      "lang": "sv",
+      "title": "Vad är Caspeco Bokning?",
+      "url": "https://www.caspeco.com/produkt/bokningssystem-for-restaurang-hotell-och-barer",
+      "summary": "Caspeco Bokning kopplar ihop bokningar, gästinformation och upplevelser så att du kan hantera bokningarna med minimal insats och ge gästerna ett mer personligt bemötande.",
+      "score": 1
+    },
+    {
+      "id": "faq-product-booking-3",
+      "type": "faq",
+      "lang": "sv",
+      "title": "Kan Bokning minska antalet uteblivna gäster?",
+      "url": "https://www.caspeco.com/produkt/bokningssystem-for-restaurang-hotell-och-barer",
+      "summary": "Ja. Använd bokningspåminnelser, kortregistrering och avgifter för uteblivna gäster för att skydda intäkterna och minska följderna av tomma bord.",
+      "score": 1
+    },
+    {
+      "id": "faq-product-booking-4",
+      "type": "faq",
+      "lang": "sv",
+      "title": "Kan Bokning kopplas ihop med Caspeco Kassa?",
+      "url": "https://www.caspeco.com/produkt/bokningssystem-for-restaurang-hotell-och-barer",
+      "summary": "Ja. Bokning kopplas till Caspeco Kassa, så att bokningsuppgifter, menyval och betalningar följer med till notan. All information om dina gäster, i handen på din personal.",
+      "score": 1
+    }
+  ]
+}

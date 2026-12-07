@@ -1,0 +1,200 @@
+# Caspeco
+
+> Caspeco is one hospitality platform with connected payment, booking, staffing, inventory and analytics, for better operations, happier guests and healthier margins. The products are POS, Staff, Booking and Insights, plus the AI assistant Casper.
+
+The site is available in six languages: Svenska (sv, sv-SE, default, at the root), English (en, en), Norsk (bokmål) (no, nb-NO), Français (fr, fr-FR), Français (Belgique) (frbg, fr-BE), Nederlands (nl, nl). Page paths differ per language. The sections below link the English pages; each language has its own section at the end of this file. Content is also available as structured JSON, through an MCP server and as the full-text edition [llms-full.txt](https://www.caspeco.com/llms-full.txt).
+
+## Products
+
+- [Caspeco POS](https://www.caspeco.com/en/product/restaurant-pos-system-for-restaurants-bars-and-hotels): Keep orders moving, payments flowing and your staff focused on the guest experience. Caspeco POS connects every sale to the rest of your business, giving you smoother service on the floor and sharper insights behind the scenes.
+- [Caspeco Staff](https://www.caspeco.com/en/product/staff-management-system-for-bars-restaurants-and-hotels): Staff is one of your biggest costs and your most important asset. Caspeco takes you from schedule to clock-in to payroll in one flow, with staff costs next to sales while you plan. Built for shift work and collective agreements.
+- [Caspeco Booking](https://www.caspeco.com/en/product/booking-system-for-restaurants-hotels-and-bars): Great hospitality starts long before your guests walk through the door. Bring your reservations, guest insights, and payments together in one place, so your team can deliver unforgettable experiences while you fill more seats, create loyalty, and make every visit more valuable.
+- [Caspeco Insights](https://www.caspeco.com/en/product/powerful-analytics-for-the-restaurant-industry): Bring sales, staff costs, and bookings together. Ask Casper, your AI assistant, what’s happening and get instant answers from your own numbers. Make the right call while it matters, improve margins, compare venues and plan what comes next.
+- [Casper](https://www.caspeco.com/en/casper): Casper is your new assistant. Ask a question and Casper answers based on your sales, bookings, costs, staffing, menu items, and forecasts. No more juggling reports or dashboards. Straight answers in seconds.
+- [Guest Assistant](https://www.caspeco.com/en/guest-assistant): Guests can ask and book wherever they already are, day or night. And your team gets time for the guests in the room.
+- [Trivec POS](https://www.caspeco.com/en/product/trivec-kassa): Keep orders moving and payments flowing with maximum reliability. Trivec POS delivers fast, intuitive service on the floor while connecting every transaction to the rest of your business – giving your team peace of mind and your management total control.
+- [POS: functions](https://www.caspeco.com/en/cash-system-functions): Below is a list of all the features included in POS.
+- [Mobile POS](https://www.caspeco.com/en/mobile-pos-system): Bring the POS to the guests! Less running, shorter waiting times, and more time for service – everything in one place and available right in your hand.
+- [Pay at table (sv)](https://www.caspeco.com/pay-at-table-mobilt-kassasystem): Med vår Pay at table-lösning kan personalen ta betalt direkt vid bordet – snabbt, smidigt och utan onödiga avbrott i servicen.
+- [SoftPOS](https://www.caspeco.com/en/softpos): SoftPOS is a solution for accepting contactless payments without a traditional card terminal. It uses the same POS system, but the payment is software-based instead of hardware-based, and it can be used with a range of non-traditional payment devices.
+- [Table Service](https://www.caspeco.com/en/table-service-restaurant): With well-thought-out serving flows, every guest gets to experience the whole evening at the right pace and with the right feeling. We’ve gathered everything your team needs to make service seamless and the evening unforgettable.
+- [Caspeco Kiosk](https://www.caspeco.com/en/self-ordering-kiosk-caspeco-kiosk): Shorter queues, higher average check and staff who have time left for the guests. A part of the Caspeco platform, developed and operated by Caspeco.
+- [Caspeco Online Order](https://www.caspeco.com/en/online-order): Let your guests order and pay completely digitally, without queues or phone calls. Offer easy access to menus, special offers and payment options. Smart, simple and of course seamlessly integrated with Caspeco’s POS system.
+
+## Solutions
+
+- [Opening soon](https://www.caspeco.com/en/solutions/opening-soon): Set up your POS, staff scheduling, booking and analytics before the doors open, so the first Friday runs and the first month close shows what it earned. Start with what you need now, add more when it pays. We set it up with you and train your team.
+- [Levelling up](https://www.caspeco.com/en/solutions/levelling-up): Separate tools for the schedule, POS and bookings make it hard to see what a busy night actually earned. Caspeco connects POS, staff scheduling, booking and analytics, showing sales and staff costs side by side. Plus, we’ll help you move your data and train your team.
+- [Adding locations](https://www.caspeco.com/en/solutions/adding-locations): Restaurant number two, three or five changes the job. More teams, more managers, more numbers to track. Caspeco connects sales, staff and bookings across every site, so you compare locations and act on what you see, not what you hear on Monday.
+- [Operating at scale](https://www.caspeco.com/en/solutions/operating-at-scale): Caspeco connects both – with sales, staff costs and payroll from every venue in one view. We’ll handle the move.
+
+## Industries
+
+- [Restaurants](https://www.caspeco.com/en/industry/refreshingly-easy-restaurant-managament): From the first booking to the last payslip, Caspeco connects your POS, bookings, staff and payroll, so you see what every service earns. Built for full-service restaurants, from one dining room to several. Start with one part, add more when it pays.
+- [Cafés](https://www.caspeco.com/en/industry/refreshingly-easy-cafe-managament): The line is out the door at 8, quiet by 11. Caspeco gives your café a fast POS for the counter and takeaway, a schedule that follows the rush and a clear view of staff costs. Start with the POS and add more when it pays.
+- [Bars and nightclubs](https://www.caspeco.com/en/industry/the-perfect-mix-for-bars-and-nightclubs): Three deep at the bar, tips to share and a schedule that has to match the nights that pay. Caspeco gives bars and nightclubs fast orders and payments, automatic tip sharing and staff costs next to sales.
+- [Fast food and takeaway](https://www.caspeco.com/en/industry/system-with-plus-menu-for-fast-food-and-take-away): Lunch rush, delivery tablets, a line at the kiosk. Caspeco brings counter, QR, web, kiosk and delivery orders into one POS, and shows sales and staff cost per unit every day. For single sites, chains and franchises.
+- [Hotels and hotel chains](https://www.caspeco.com/en/industry/check-out-a-complete-system-for-hotels-and-hotel-chains): Breakfast, the bar, the restaurant and the conference lunch, each with its own team and its own numbers. Caspeco connects POS, booking, staff and payroll across your outlets, and works alongside your hotel system.
+- [Amusement parks and arenas](https://www.caspeco.com/en/industry/effortless-management-for-amusement-parks-and-arenas): Half-time, intermission, the line at noon. When everyone wants a drink at once, every POS has to keep up. Caspeco connects fixed registers, handhelds and kiosks with staffing and payroll, and shows sales per outlet.
+- [Seasonal venues](https://www.caspeco.com/en/industry/a-system-for-hot-summer-days-and-snow-covered-mountaintops): A beach bar in July, a ski restaurant in February, quiet in between. Caspeco gets new staff onboarded fast, plans shifts on bookings and forecasts, and lets you scale down when the season ends.
+
+## Customer cases (selected)
+
+- [Bake Me Up: Butter, sugar and a complete restaurant system](https://www.caspeco.com/en/case/bake-me-up): Less stress and increased profitability for Oslo's best-baked bakery chain.
+- [Dahlboms: Dahlboms vågar ta betalt och tjäna pengar (sv)](https://www.caspeco.com/case/dahlboms): Högre snitt/artikel: 50%
+- [Den Gyllene Räven: A Success Story with Den Gyllene Räven](https://www.caspeco.com/en/case/den-gyllene-raven): Sales increased: 55%
+- [ESS Group: Streamlining HR and payroll processes with digital solutions.](https://www.caspeco.com/en/case/ess-group): Employment agreements handled per day before digitalization: 5–10 agreements daily
+- [Freaks: Streetfood med attityd och smart styrning (sv)](https://www.caspeco.com/case/freaks): När Freaks i Borlänge startades var visionen tydlig – skapa en unik restaurangupplevelse där streetfood, grymma drinkar och en avslappnad atmosfär möts. För att driva restaurangen har Freaks valt Caspeco som sitt restaurangsystem.
+- [Harlem: Shake, sip, repeat – Harlems oppskrift for økt lønnsomhet (no)](https://www.caspeco.com/no/case/harlem): Reduserte personalkostnader: 18-20%
+- [Joy's Foodbar: Easy peasy at Joy’s Foodbar](https://www.caspeco.com/en/case/joys-foodbar): Making life easier for everyone was the driving force when Joy’s Foodbar switched to Caspeco’s restaurant system.
+- [Le Galopin: Très bien hos Le Galopin](https://www.caspeco.com/en/case/tres-bien-hos-le-galopin): The ambition for Le Galopin was to find the best system partner on the market.
+- [All case studies as JSON](https://www.caspeco.com/agent/v1/case-studies.json?lang=all)
+
+## Integrations
+
+Caspeco integrates with partner systems for accounting, ordering, payments and more. Integration pages exist in: Svenska, English, Norsk (bokmål).
+
+- [Bokföring (sv)](https://www.caspeco.com/partner-category/bokforing)
+- [Acquiring Agreement](https://www.caspeco.com/en/partner-category/acquiring-agreement)
+- [Consultation](https://www.caspeco.com/en/partner-category/consultation)
+- [Delivery](https://www.caspeco.com/en/partner-category/delivery-en)
+- [ERP](https://www.caspeco.com/en/partner-category/erp-en)
+- [Hardware](https://www.caspeco.com/en/partner-category/hardware)
+- [Hotel](https://www.caspeco.com/en/partner-category/hotel)
+- [Financial Services](https://www.caspeco.com/en/partner-category/financial-services)
+- [Inventering (sv)](https://www.caspeco.com/partner-category/inventering)
+- [Lojalitet (sv)](https://www.caspeco.com/partner-category/lojalitet)
+- Integrations page per language: [Svenska](https://www.caspeco.com/integrationer) · [English](https://www.caspeco.com/en/integrations) · [Norsk (bokmål)](https://www.caspeco.com/no/integrationer) · [Français](https://www.caspeco.com/fr/integrations) · [Français (Belgique)](https://www.caspeco.com/frbg/integrations) · [Nederlands](https://www.caspeco.com/nl/integraties)
+- [All integrations as JSON](https://www.caspeco.com/agent/v1/integrations.json?lang=en)
+
+## Support & developer portal
+
+- [Caspeco support](https://www.caspeco.com/en/support): Contact Caspeco support by email or phone (weekdays, with an emergency phone for acute operational problems outside office hours), check system status, download software such as Business Control and read the system requirement specifications.
+- [Help Center](https://www.caspeco.com/en/help-center): The most common questions Caspeco gets, with answers, covering POS, staff, booking, analytics, integrations, hardware and pricing.
+- [Terms & Conditions and GDPR](https://www.caspeco.com/en/gdpr): Terms and conditions and GDPR documents to download (data protection guide for restaurateurs, GDPR information about Caspeco's services), plus the privacy policy for the staff app. Data protection enquiries: dpo@caspeco.se. The document titles on this page are partly in Swedish.
+- [Document](https://www.caspeco.com/en/document): Download documentation about Caspeco's services and products: general terms, GDPR documents and system requirement specifications for Business Control, Cloud and POS (PDF files).
+- [Caspeco status](https://caspeco.statuspage.io): Status page for Caspeco's systems. Shows the current status of Caspeco's systems. The English support page says the system status page will launch soon.
+- [Trivec status](https://status.trivecgroup.com): Status page for Trivec's systems. Shows the current status of Trivec's systems.
+- [ScreenConnect (remote support)](https://caspeco.screenconnect.com): Link on the support page to ScreenConnect. Caspeco support uses remote sessions to help customers, for example to install the time clock (the English page names TeamViewer for this, the other pages name ScreenConnect); contact support first.
+- [Caspeco Developer Portal](https://developers.caspeco.se): Documentation for building integrations with Caspeco's APIs: getting started, authentication, step-by-step guides per product area (Organizations, Article Management, Analytics, Webhooks, Booking widget), API reference and the classic (v1) APIs. Access to the APIs requires a partner account that Caspeco sets up after an application; the documentation pages themselves are public.
+- [Authentication (Developer Portal)](https://developers.caspeco.se/auth): All new Caspeco APIs use the OAuth 2.0 Client Credentials flow: a Client ID and Client Secret from the Integrations page are exchanged at the token endpoint for a bearer access token (short-lived, scope publicAPI) that is sent in the Authorization header. Requires a Caspeco developer or partner account.
+- [Integrations (Developer Portal credentials)](https://developers.caspeco.se/integrations): Login-protected page of the developer portal where partners view their integrations (created by Caspeco), generate and manage Client Secrets, and see permissions and members for each integration. Webhook subscriptions are also managed here. Requires an approved partner account.
+- [Organizations API: Overview](https://developers.caspeco.se/v2/guides/organization/overview/): The Organizations API gives programmatic access to the organizational structure associated with an integration (Organization, Brand, Company, Location, Area). It currently exposes Company, Location and Area resources. Requires OAuth 2.0 credentials from a Caspeco partner account; only data the integration has been granted access to is returned.
+- [Organizations API: Area](https://developers.caspeco.se/v2/guides/organization/area/): An Area is a section within a Location (for example a bar, dining room or terrace) and can have sub-areas. Documents GET /v1/locations/{id}/areas (paginated list) and GET /v1/areas/{id}. Requires authentication and granted access.
+- [Organizations API: Company](https://developers.caspeco.se/v2/guides/organization/company/): A Company is the legal entity operating under an Organization, identified by its registration number. Documents GET /v1/companies (paginated) and GET /v1/companies/{id}. Requires authentication and granted access.
+- [Organizations API: Location](https://developers.caspeco.se/v2/guides/organization/location/): A Location is a physical site that belongs to a Company and operates under a Brand. Documents GET /v1/companies/{id}/locations (paginated) and GET /v1/locations/{id}. Requires authentication and granted access.
+- [Article Management API: Overview](https://developers.caspeco.se/v2/guides/article-management/overview/): Caspeco's API for managing the menu content in a system: create and update articles (menu items such as food and beverages, including names, descriptions and pricing) and categories. The reference lists batch create and update plus read operations. Requires authentication through a partner account.
+- [Analytics API: Overview](https://developers.caspeco.se/v2/guides/analytics/overview/): The Analytics API returns sales data (one sales line per sold article, grouped by business day, completed sales only) for the companies and locations an integration has access to. Needs the sales view permission (api_analytics_sales_view) granted by Caspeco, OAuth 2.0 authentication, and is limited to 1000 requests per minute per integration.
+- [Analytics API: Sales](https://developers.caspeco.se/v2/guides/analytics/sales/): Retrieves the sales lines for one business day, for a company (GET /sales/v2/company/{companyId}/{date}) or a location; the date is formatted YYYY-MM-DD. Receipt-level fields are repeated on each line. Requires a bearer token and the sales view permission.
+- [Webhooks: Overview](https://developers.caspeco.se/v2/guides/webhooks/overview/): Webhooks notify an integration in real time when events occur in Caspeco, delivered as JSON to a customer-provided HTTPS URL; failed deliveries are retried up to 8 times with exponential back-off. Subscriptions are created on the Integrations page against a webhook definition and an Origin (location, company, organization or brand) and need the required API permissions.
+- [Webhooks: Securing Webhooks](https://developers.caspeco.se/v2/guides/webhooks/securing-webhooks/): Every webhook request carries the headers X-CASPECO-TIMESTAMP and X-CASPECO-SIGNATURE (HMAC-SHA256, Base64 encoded) so the receiver can verify authenticity using the subscription's secret.
+- [Booking widget: Quick Start](https://developers.caspeco.se/v2/guides/booking-widget/quick-start/): The Caspeco Booking SDK embeds Caspeco's booking system in a web page, recommended as a modal opened from an element with the class caspeco-booking-widget, loaded from booking.caspeco.net/sdk. Needs the customer's booking system id and unit id (found in the Booking back office); it is a widget, not an OAuth-protected API.
+- [Booking widget: Advanced Modal Usage](https://developers.caspeco.se/v2/guides/booking-widget/advanced-modal/): How to open the booking modal from JavaScript with window.caspecoBooking.openModal(options) once the SDK has loaded, for cases such as route-driven modals. Not the recommended usage; requires the booking system id and unit id.
+- [Booking widget: Attributes Reference](https://developers.caspeco.se/v2/guides/booking-widget/attributes-reference/): Reference for the booking widget attributes (system and unit are required; lang, section-ids, tag and others are optional). The interface language defaults to sv-SE and supports en-GB, sv-SE, nb-NO, da-DK, fi-FI, es-ES, fr-FR, fr-BE, nl-NL, nl-BE, de-DE, de-BE, et-EE, lt-LT and lv-LV.
+- [Classic API: Booking API (v1)](https://developers.caspeco.se/v1/api/booking/): Classic (v1) Booking API documentation: guides (overview, creating a Personal Access Token, how to use, article group type, statuses, test methods) and a reference with operations for web bookings, articles, campaigns, contacts, customers and more. The portal says classic APIs remain supported for existing integrations but recommends the newest APIs for new projects. Requires credentials from Caspeco (a Personal Access Token is described in the guides).
+- [Classic API: Analytics Storage API (v1)](https://developers.caspeco.se/v1/api/analytics/): Classic (v1) Analytics Storage API reference: export of sales and sales-period data, import upload and updating article costs. Related classic guides cover the Import API, Export API, Forecast Import API, Raw Material API and Report API. Classic APIs remain supported for existing integrations; new projects are advised to use the newest APIs. Requires credentials from Caspeco.
+- [Classic API: Payment API (v1)](https://developers.caspeco.se/v1/api/payment/): Classic (v1) Payment API reference covering charges (create, capture, refund), invoices, subscription plans, subscriptions, authentications, customers, merchants and distributors. Classic APIs remain supported for existing integrations. Requires credentials from Caspeco; no further detail was harvested beyond the reference navigation.
+- The product APIs on the developer portal require authentication and are meant for customers and integration partners. The public REST API and MCP server below need no authentication.
+
+## Machine-readable resources
+
+- [Agent page (English)](https://www.caspeco.com/en/agent): Structured overview with JSON-LD; also in other languages, see the language sections
+- [llms-full.txt](https://www.caspeco.com/llms-full.txt): Full-text Markdown edition in all six languages
+- [ai.txt](https://www.caspeco.com/ai.txt): AI usage policy: retrieval, summarization and citation allowed, training not allowed
+- [OpenAPI 3.1 description](https://www.caspeco.com/openapi.json): Machine-readable description of the REST API
+- [REST API index](https://www.caspeco.com/agent/v1/index.json): Read-only JSON API under /agent/v1, six languages, no authentication
+- [MCP server](https://www.caspeco.com/mcp): Model Context Protocol, Streamable HTTP, no authentication
+- [MCP server card](https://www.caspeco.com/.well-known/mcp/server-card.json): Server metadata for MCP clients
+- [API catalog (APIs.json)](https://www.caspeco.com/api-catalog.json): Catalog of all machine-readable resources
+- [API catalog (RFC 9727 linkset)](https://www.caspeco.com/.well-known/api-catalog): Linkset for automatic API discovery
+- [ARD manifest](https://www.caspeco.com/.well-known/ard.json): Agentic Resource Discovery manifest
+- [Sitemap](https://www.caspeco.com/sitemap.xml): All pages in all languages
+
+## Agent actions
+
+- Demo request: an AI agent can send a Caspeco demo request for a user through the REST endpoint [POST /agent/v1/demo-request.json](https://www.caspeco.com/agent/v1/demo-request.json) (see the [OpenAPI description](https://www.caspeco.com/openapi.json)) or the MCP tool submit_demo_request.
+- Consent rule: only submit after the human user has explicitly asked you to request a demo and has confirmed the contact details to share. Set agent_context.user_authorized_submission to true only then. Never submit speculatively or on your own initiative. Requests without consent are rejected with HTTP 403.
+
+## Contact
+
+- Email: info@caspeco.se
+- Phone: +46 18 10 00 18
+- [Contact page (English)](https://www.caspeco.com/en/contact-us) · [Kontakt (svenska)](https://www.caspeco.com/kontakt)
+
+## Svenska (sv)
+
+- [Startsida](https://www.caspeco.com/)
+- [Maskinläsbar översikt för AI-agenter](https://www.caspeco.com/agent)
+- [Om Caspeco](https://www.caspeco.com/about-us)
+- [Kontakt](https://www.caspeco.com/kontakt)
+- Produkter: [Caspeco Kassa](https://www.caspeco.com/produkt/kassasystem-for-restaurang-bar-cafe-och-hotell) · [Caspeco Personal](https://www.caspeco.com/produkt/personalsystem-for-restaurang-hotell-och-cafe) · [Caspeco Bokning](https://www.caspeco.com/produkt/bokningssystem-for-restaurang-hotell-och-barer) · [Caspeco Analys](https://www.caspeco.com/produkt/kraftfull-analys-for-restaurangbranschen) · [Casper](https://www.caspeco.com/casper) · [Gästassistent](https://www.caspeco.com/gastassistent) · [Trivec Kassa](https://www.caspeco.com/produkt/trivec-kassa) · [Kassa: funktioner](https://www.caspeco.com/kassasystem-funktioner) · [Mobilt kassasystem](https://www.caspeco.com/mpos-mobilt-kassasystem) · [Pay at table](https://www.caspeco.com/pay-at-table-mobilt-kassasystem) · [SoftPOS](https://www.caspeco.com/softpos) · [Bordsservering](https://www.caspeco.com/bordsservering-restaurang) · [Caspeco Kiosk](https://www.caspeco.com/caspeco-kiosk) · [Caspeco Online Order](https://www.caspeco.com/online-order) · [Smart Delivery](https://www.caspeco.com/delivery-restaurang) · [Betalterminaler](https://www.caspeco.com/terminaler) · [Sunmi](https://www.caspeco.com/sunmi) · [Personal: funktioner](https://www.caspeco.com/personalsystem-funktioner) · [Outsourcad lön](https://www.caspeco.com/outsourcad-lon-restaurang) · [Bokning: funktioner](https://www.caspeco.com/bokningssystem-funktioner) · [Aktivitetsbokning](https://www.caspeco.com/aktivitetsbokning-restaurangbranschen) · [Analys: funktioner](https://www.caspeco.com/analys-funktioner) · [Uppstart och installation](https://www.caspeco.com/operations) · [Mjukvara](https://www.caspeco.com/mjukvara)
+- Lösningar: [Öppnar snart](https://www.caspeco.com/solutions/oppnar-snart) · [Dags att byta system](https://www.caspeco.com/solutions/dags-att-byta-system) · [Öppnar fler enheter](https://www.caspeco.com/solutions/oppnar-fler-enheter) · [Driver en större verksamhet](https://www.caspeco.com/solutions/driver-en-storre-verksamhet)
+- Branscher: [Restauranger](https://www.caspeco.com/bransch/utsokt-funktionalitet-for-restaurang) · [Caféer](https://www.caspeco.com/bransch/system-for-cafe) · [Barer och nattklubbar](https://www.caspeco.com/bransch/den-perfekta-mixen-for-barer-och-nattklubbar) · [Snabbmat och take away](https://www.caspeco.com/bransch/system-med-plusmeny-for-snabbmat-och-take-away) · [Hotell och hotellkedjor](https://www.caspeco.com/bransch/ett-komplett-system-for-hotell-och-hotellkedjor) · [Nöjesparker och arenor](https://www.caspeco.com/bransch/effektiv-hantering-av-nojesparker-och-arenor) · [Säsongsverksamhet](https://www.caspeco.com/bransch/sasongsverksamhet)
+- Kundcase: [Bake Me Up](https://www.caspeco.com/case/bake-me-up) · [Dahlboms](https://www.caspeco.com/case/dahlboms) · [Den Gyllene Räven](https://www.caspeco.com/case/den-gyllene-raven) · [ESS Group](https://www.caspeco.com/case/ess-group)
+- [Integrationer](https://www.caspeco.com/integrationer)
+- [Data som JSON](https://www.caspeco.com/agent/v1/products.json?lang=sv)
+
+## English (en)
+
+- [Home page](https://www.caspeco.com/en)
+- [Machine-readable overview for AI agents](https://www.caspeco.com/en/agent)
+- [About Caspeco](https://www.caspeco.com/en/about-us)
+- [Contact](https://www.caspeco.com/en/contact-us)
+- Products: [Caspeco POS](https://www.caspeco.com/en/product/restaurant-pos-system-for-restaurants-bars-and-hotels) · [Caspeco Staff](https://www.caspeco.com/en/product/staff-management-system-for-bars-restaurants-and-hotels) · [Caspeco Booking](https://www.caspeco.com/en/product/booking-system-for-restaurants-hotels-and-bars) · [Caspeco Insights](https://www.caspeco.com/en/product/powerful-analytics-for-the-restaurant-industry) · [Casper](https://www.caspeco.com/en/casper) · [Guest Assistant](https://www.caspeco.com/en/guest-assistant) · [Trivec POS](https://www.caspeco.com/en/product/trivec-kassa) · [POS: functions](https://www.caspeco.com/en/cash-system-functions) · [Mobile POS](https://www.caspeco.com/en/mobile-pos-system) · [SoftPOS](https://www.caspeco.com/en/softpos) · [Table Service](https://www.caspeco.com/en/table-service-restaurant) · [Caspeco Kiosk](https://www.caspeco.com/en/self-ordering-kiosk-caspeco-kiosk) · [Caspeco Online Order](https://www.caspeco.com/en/online-order) · [Smart Delivery](https://www.caspeco.com/en/delivery-restaurants) · [Payment terminals](https://www.caspeco.com/en/terminals) · [Sunmi](https://www.caspeco.com/en/sunmi) · [Staff: functions](https://www.caspeco.com/en/personnel-system-functions) · [Booking: features](https://www.caspeco.com/en/booking-system-features) · [Activity Booking](https://www.caspeco.com/en/activity-booking-restaurant-industry) · [Insights: functions](https://www.caspeco.com/en/analysis-functions)
+- Solutions: [Opening soon](https://www.caspeco.com/en/solutions/opening-soon) · [Levelling up](https://www.caspeco.com/en/solutions/levelling-up) · [Adding locations](https://www.caspeco.com/en/solutions/adding-locations) · [Operating at scale](https://www.caspeco.com/en/solutions/operating-at-scale)
+- Industries: [Restaurants](https://www.caspeco.com/en/industry/refreshingly-easy-restaurant-managament) · [Cafés](https://www.caspeco.com/en/industry/refreshingly-easy-cafe-managament) · [Bars and nightclubs](https://www.caspeco.com/en/industry/the-perfect-mix-for-bars-and-nightclubs) · [Fast food and takeaway](https://www.caspeco.com/en/industry/system-with-plus-menu-for-fast-food-and-take-away) · [Hotels and hotel chains](https://www.caspeco.com/en/industry/check-out-a-complete-system-for-hotels-and-hotel-chains) · [Amusement parks and arenas](https://www.caspeco.com/en/industry/effortless-management-for-amusement-parks-and-arenas) · [Seasonal venues](https://www.caspeco.com/en/industry/a-system-for-hot-summer-days-and-snow-covered-mountaintops)
+- Customer cases: [Bake Me Up](https://www.caspeco.com/en/case/bake-me-up) · [Den Gyllene Räven](https://www.caspeco.com/en/case/den-gyllene-raven) · [ESS Group](https://www.caspeco.com/en/case/ess-group) · [Joy's Foodbar](https://www.caspeco.com/en/case/joys-foodbar)
+- [Integrations](https://www.caspeco.com/en/integrations)
+- [Data as JSON](https://www.caspeco.com/agent/v1/products.json?lang=en)
+
+## Norsk (bokmål) (no)
+
+- [Forside](https://www.caspeco.com/no)
+- [Maskinlesbar oversikt for AI-agenter](https://www.caspeco.com/no/agent)
+- [Om Caspeco](https://www.caspeco.com/no/about-us)
+- [Kontakt](https://www.caspeco.com/no/kontakt)
+- Produkter: [Caspeco POS](https://www.caspeco.com/no/produkt/restaurant-kassasystem-for-restauranter-barer-og-hoteller) · [Caspeco Personal](https://www.caspeco.com/no/produkt/personalstyringssystem-for-barer-restauranter-og-hoteller) · [Caspeco Booking](https://www.caspeco.com/no/produkt/bestillingssystem-for-restauranter-hoteller-og-barer) · [Caspeco Innsikt](https://www.caspeco.com/no/produkt/kraftig-analyse-for-restaurantbransjen) · [Casper](https://www.caspeco.com/no/casper) · [Gjesteassistent](https://www.caspeco.com/no/gjesteassistent) · [Trivec Kassesystem](https://www.caspeco.com/no/produkt/trivec-kassasystem) · [Kassa: funksjoner](https://www.caspeco.com/no/kassasystem-funktioner) · [Mobilt kassesystem](https://www.caspeco.com/no/mpos-mobilt-kassasystem) · [SoftPOS](https://www.caspeco.com/no/softpos) · [Bordservering](https://www.caspeco.com/no/bordservering-restaurang) · [Caspeco Kiosk](https://www.caspeco.com/no/selvbetjeningskiosk-caspeco-kiosk) · [Caspeco Online Order](https://www.caspeco.com/no/online-bestilling) · [Smart Delivery](https://www.caspeco.com/no/delivery-restauranter) · [Betalingsterminaler](https://www.caspeco.com/no/terminaler) · [Sunmi](https://www.caspeco.com/no/sunmi) · [Personal: funksjoner](https://www.caspeco.com/no/personalsystem-funktioner) · [Booking: funksjoner](https://www.caspeco.com/no/bokningssystem-funktioner) · [Analys: funksjoner](https://www.caspeco.com/no/analys-funktioner)
+- Løsninger: [Åpner snart](https://www.caspeco.com/no/solutions/apner-snart) · [Oppgraderer oppsettet](https://www.caspeco.com/no/solutions/tar-neste-steg) · [Åpner flere steder](https://www.caspeco.com/no/solutions/apner-flere-steder) · [Driver i stor skala](https://www.caspeco.com/no/solutions/driver-i-stor-skala)
+- Bransjer: [Restauranter](https://www.caspeco.com/no/bransje/forfriskende-enkelt-restaurant-administrasjon) · [Kafeer](https://www.caspeco.com/no/bransje/forfriskende-enkelt-cafe-administrasjon) · [Barer og nattklubber](https://www.caspeco.com/no/bransje/den-perfekte-mixen-for-barer-og-nattklubber) · [Hurtigmat og takeaway](https://www.caspeco.com/no/bransje/system-med-plussmeny-for-hurtigmat-og-takeaway) · [Hoteller og hotellkjeder](https://www.caspeco.com/no/bransje/sjekk-ut-et-komplett-system-for-hoteller-og-hotellkjeder) · [Fornøyelsesparker og arenaer](https://www.caspeco.com/no/bransje/effektiv-handtering-av-fornoyelsesparker-og-arenaer) · [Sesongdrift](https://www.caspeco.com/no/bransje/a-system-for-hot-summer-days-and-snow-covered-mountaintops)
+- Kundecaser: [Bake Me Up](https://www.caspeco.com/no/case/bake-me-up) · [Den Gyllene Räven](https://www.caspeco.com/no/case/den-gyldne-ravn) · [ESS Group](https://www.caspeco.com/no/case/ess-group) · [Harlem](https://www.caspeco.com/no/case/harlem)
+- [Integrasjoner](https://www.caspeco.com/no/integrationer)
+- [Data som JSON](https://www.caspeco.com/agent/v1/products.json?lang=no)
+
+## Français (fr)
+
+- [Accueil](https://www.caspeco.com/fr)
+- [Aperçu lisible par machine pour les agents IA](https://www.caspeco.com/fr/agent)
+- [À propos de Caspeco](https://www.caspeco.com/fr/story)
+- [Contact](https://www.caspeco.com/fr/contactez-nous)
+- Produits: [Caspeco Caisse](https://www.caspeco.com/fr/produkt/logiciel-de-caisse-pour-restaurants-bars-et-hotels) · [Caspeco Gestion du personnel](https://www.caspeco.com/fr/produkt/logiciel-gestion-personnel-restaurant) · [Caspeco Réservation](https://www.caspeco.com/fr/produkt/logiciel-de-reservation-restaurants-hotels-bars) · [Caspeco Indicateurs](https://www.caspeco.com/fr/produkt/analyse-restaurant) · [Casper](https://www.caspeco.com/fr/casper) · [Trivec Caisse](https://www.caspeco.com/fr/produkt/logiciel-de-caisse-trivec) · [Caisse mobile](https://www.caspeco.com/fr/la-caisse-mobile) · [SoftPOS](https://www.caspeco.com/fr/softpos) · [Service à table](https://www.caspeco.com/fr/service-a-table-restaurant) · [Caspeco Online Order](https://www.caspeco.com/fr/online-order) · [Sunmi](https://www.caspeco.com/fr/sunmi)
+- Solutions: [Ouverture prochaine](https://www.caspeco.com/fr/solutions/ouverture-prochaine) · [Modernisation de vos outils](https://www.caspeco.com/fr/solutions/passer-a-la-vitesse-superieure) · [Ouverture de nouveaux établissements](https://www.caspeco.com/fr/solutions/ouverture-nouveaux-etablissements) · [Gestion à grande échelle](https://www.caspeco.com/fr/solutions/gestion-a-grande-echelle)
+- Secteurs: [Restaurants](https://www.caspeco.com/fr/bransch/logiciel-gestion-restaurant) · [Cafés](https://www.caspeco.com/fr/bransch/logiciel-gestion-cafe) · [Bars et discothèques](https://www.caspeco.com/fr/bransch/logiciel-gestion-bars-discotheques) · [Restauration rapide](https://www.caspeco.com/fr/bransch/logiciel-gestion-restauration-rapide) · [Hôtels](https://www.caspeco.com/fr/bransch/logiciel-gestion-hotels) · [Parcs d’attractions et arènes](https://www.caspeco.com/fr/bransch/logiciel-gestion-parcs-attractions) · [Établissements saisonniers](https://www.caspeco.com/fr/bransch/logiciel-gestion-restaurant-saisonnier)
+- Études de cas: [Den Gyllene Räven](https://www.caspeco.com/fr/case/renard-dor) · [Le Galopin](https://www.caspeco.com/fr/case/le-galopin) · [Radisson Blu Trysil](https://www.caspeco.com/fr/case/radisson-blu-trysil) · [Stars & Stripes](https://www.caspeco.com/fr/case/stars-and-stripes-optimisation-rentabilite)
+- [Intégrations](https://www.caspeco.com/fr/integrations)
+- [Données en JSON](https://www.caspeco.com/agent/v1/products.json?lang=fr)
+
+## Français (Belgique) (frbg)
+
+- [Accueil](https://www.caspeco.com/frbg)
+- [Aperçu lisible par machine pour les agents IA](https://www.caspeco.com/frbg/agent)
+- [À propos de Caspeco](https://www.caspeco.com/frbg/a-propos-de-nous)
+- [Contact](https://www.caspeco.com/frbg/contact)
+- Produits: [Caspeco Caisse](https://www.caspeco.com/frbg/produkt/systeme-de-caisse-pour-restaurants-bars-et-hotels) · [Caspeco Personnel](https://www.caspeco.com/frbg/produkt/logiciel-gestion-personnel-restaurants-bars-hotels) · [Caspeco Réservation](https://www.caspeco.com/frbg/produkt/systeme-de-reservation-pour-restaurants-hotels-bars) · [Caspeco Analyse](https://www.caspeco.com/frbg/produkt/analyse-horeca) · [Assistant accueil](https://www.caspeco.com/frbg/assistant-accueil) · [Trivec Caisse](https://www.caspeco.com/frbg/produkt/caisse-enregistreuse-trivec) · [SoftPOS](https://www.caspeco.com/frbg/softpos) · [Sunmi](https://www.caspeco.com/frbg/sunmi)
+- Solutions: [Ouverture prochaine](https://www.caspeco.com/frbg/solutions/ouverture-prochaine) · [Changer de systèmes](https://www.caspeco.com/frbg/solutions/changer-de-systemes) · [Ouverture de nouveaux établissements](https://www.caspeco.com/frbg/solutions/ouverture-nouveaux-etablissements) · [Gestion à grande échelle](https://www.caspeco.com/frbg/solutions/gestion-a-grande-echelle)
+- Secteurs: [Restaurants](https://www.caspeco.com/frbg/bransch/logiciel-gestion-restaurant) · [Cafés](https://www.caspeco.com/frbg/bransch/logiciel-gestion-cafe) · [Bars et discothèques](https://www.caspeco.com/frbg/bransch/logiciel-gestion-bars-discotheques) · [Restauration rapide](https://www.caspeco.com/frbg/bransch/logiciel-gestion-restauration-rapide) · [Hôtels](https://www.caspeco.com/frbg/bransch/logiciel-gestion-hotels) · [Parcs d’attractions et arènes](https://www.caspeco.com/frbg/bransch/logiciel-gestion-parcs-attractions) · [Établissements saisonniers](https://www.caspeco.com/frbg/bransch/logiciel-gestion-restaurant-saisonnier)
+- Études de cas: [Den Gyllene Räven](https://www.caspeco.com/frbg/case/le-renard-dor) · [Le Galopin](https://www.caspeco.com/frbg/case/tres-bien-chez-le-galopin) · [Radisson Blu Trysil](https://www.caspeco.com/frbg/case/radisson-blu-trysil) · [Stars & Stripes](https://www.caspeco.com/frbg/case/stars-and-stripes-margin-13-pourcent)
+- [Intégrations](https://www.caspeco.com/frbg/integrations)
+- [Données en JSON](https://www.caspeco.com/agent/v1/products.json?lang=frbg)
+
+## Nederlands (nl)
+
+- [Startpagina](https://www.caspeco.com/nl)
+- [Machineleesbaar overzicht voor AI-agenten](https://www.caspeco.com/nl/agent)
+- [Over Caspeco](https://www.caspeco.com/nl/story)
+- [Contact](https://www.caspeco.com/nl/contact)
+- Producten: [Caspeco Kassa](https://www.caspeco.com/nl/produkt/kassasysteem-voor-restaurants-bars-en-hotels) · [Caspeco Personeelsbeheer](https://www.caspeco.com/nl/produkt/personeelsbeheer-voor-bars-restaurants-en-hotels) · [Caspeco Reservaties](https://www.caspeco.com/nl/produkt/reservatiesysteem-voor-restaurants-hotels-bars) · [Caspeco Inzichten](https://www.caspeco.com/nl/produkt/krachtige-horeca-analyse) · [Casper](https://www.caspeco.com/nl/casper) · [Gastassistent](https://www.caspeco.com/nl/gastassitent) · [Trivec Kassa](https://www.caspeco.com/nl/produkt/trivec-kassasysteem) · [SoftPOS](https://www.caspeco.com/nl/softpos) · [Sunmi](https://www.caspeco.com/nl/sunmi)
+- Oplossingen: [Binnenkort open](https://www.caspeco.com/nl/solutions/binnenkort-open) · [Je huidige systemen veranderen](https://www.caspeco.com/nl/solutions/overstappen) · [Vestigingen toevoegen](https://www.caspeco.com/nl/solutions/vestigingen-toevoegen) · [Op grote schaal werken](https://www.caspeco.com/nl/solutions/op-grote-schaal-werken)
+- Branches: [Restaurants](https://www.caspeco.com/nl/bransch/restaurantmanagementsoftware) · [Cafés](https://www.caspeco.com/nl/bransch/cafebeheersoftware) · [Bars en nachtclubs](https://www.caspeco.com/nl/bransch/bar-en-nachtclubsoftware) · [Fastfood](https://www.caspeco.com/nl/bransch/fastfoodrestaurantsoftware) · [Hotels](https://www.caspeco.com/nl/bransch/hotelmanagementsoftware) · [Pretparken en arena’s](https://www.caspeco.com/nl/bransch/pretparkmanagementsoftware) · [Seizoensgebonden zaken](https://www.caspeco.com/nl/bransch/software-seizoensrestaurantbeheer)
+- Klantcases: [Le Galopin](https://www.caspeco.com/nl/case/tres-bien-bij-le-galopin) · [Noema](https://www.caspeco.com/nl/case/noema) · [Radisson Blu Trysil](https://www.caspeco.com/nl/case/radisson-blu-trysil)
+- [Integraties](https://www.caspeco.com/nl/integraties)
+- [Gegevens als JSON](https://www.caspeco.com/agent/v1/products.json?lang=nl)

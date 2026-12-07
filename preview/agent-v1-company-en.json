@@ -1,0 +1,820 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "dataset_version": "1.0.0",
+    "date_modified": "2026-12-07",
+    "generated_at": "2026-12-07T08:55:43Z",
+    "self": "https://www.caspeco.com/agent/v1/company.json?lang=en",
+    "openapi": "https://www.caspeco.com/openapi.json",
+    "agent_page": "https://www.caspeco.com/en/agent",
+    "terms": "https://www.caspeco.com/ai.txt"
+  },
+  "lang": "en",
+  "available_languages": [
+    "sv",
+    "en",
+    "no",
+    "fr",
+    "frbg",
+    "nl"
+  ],
+  "item": {
+    "id": "caspeco",
+    "name": "Caspeco",
+    "legal_name": "Caspeco AB",
+    "url": "https://www.caspeco.com/",
+    "logo": "https://www.caspeco.com/assets/uploads/2026/09/caspeco-logo.png",
+    "founded": {
+      "year": 2006,
+      "source": "https://www.caspeco.com/fr/caspeco-press"
+    },
+    "hq": {
+      "street": "Stationsgatan 23",
+      "postal_code": "753 40",
+      "city": "Uppsala",
+      "country": "SE",
+      "source": "https://www.caspeco.com/"
+    },
+    "markets": [
+      {
+        "country": "SE",
+        "languages": [
+          "sv",
+          "en"
+        ],
+        "source": "https://www.caspeco.com/about-us"
+      },
+      {
+        "country": "NO",
+        "languages": [
+          "no"
+        ],
+        "source": "https://www.caspeco.com/no"
+      },
+      {
+        "country": "FR",
+        "languages": [
+          "fr"
+        ],
+        "source": "https://www.caspeco.com/fr"
+      },
+      {
+        "country": "BE",
+        "languages": [
+          "frbg",
+          "nl"
+        ],
+        "source": "https://www.caspeco.com/frbg"
+      },
+      {
+        "country": "NL",
+        "languages": [
+          "nl"
+        ],
+        "source": "https://www.caspeco.com/nl/caspeco-press"
+      }
+    ],
+    "offices": [
+      {
+        "id": "office-uppsala",
+        "kind": "headquarters",
+        "name": "HQ, Uppsala",
+        "address": {
+          "street": "Stationsgatan 23",
+          "postal_code": "753 40",
+          "city": "Uppsala",
+          "country": "SE"
+        },
+        "source": "https://www.caspeco.com/",
+        "phone": "+46 18 10 00 18",
+        "email": "info@caspeco.se"
+      },
+      {
+        "id": "office-stockholm-city",
+        "kind": "office",
+        "name": "Stockholm, City",
+        "address": {
+          "street": "Västmannagatan 4",
+          "postal_code": "111 24",
+          "city": "Stockholm",
+          "country": "SE"
+        },
+        "source": "https://www.caspeco.com/"
+      },
+      {
+        "id": "office-nacka",
+        "kind": "office",
+        "name": "Stockholm, Nacka",
+        "address": {
+          "street": "Hästholmsvägen 28",
+          "postal_code": "131 30",
+          "city": "Nacka",
+          "country": "SE"
+        },
+        "source": "https://www.caspeco.com/"
+      },
+      {
+        "id": "office-goteborg",
+        "kind": "office",
+        "name": "Göteborg",
+        "address": {
+          "street": "Johannefredsgatan 4",
+          "postal_code": "431 53",
+          "city": "Göteborg",
+          "country": "SE"
+        },
+        "source": "https://www.caspeco.com/"
+      },
+      {
+        "id": "office-malmo",
+        "kind": "office",
+        "name": "Malmö",
+        "address": {
+          "street": "Mäster Johansgatan 11",
+          "postal_code": "211 21",
+          "city": "Malmö",
+          "country": "SE"
+        },
+        "source": "https://www.caspeco.com/"
+      },
+      {
+        "id": "office-oslo",
+        "kind": "office",
+        "name": "Oslo",
+        "address": {
+          "street": "Munkedamsveien 67",
+          "postal_code": "0270",
+          "city": "Oslo",
+          "country": "NO"
+        },
+        "source": "https://www.caspeco.com/no",
+        "phone": "+47 239 66 800",
+        "email": "info@caspeco.se"
+      },
+      {
+        "id": "office-canejan",
+        "kind": "office",
+        "name": "Canéjan",
+        "address": {
+          "street": "22 Avenue Ferdinand de Lesseps",
+          "postal_code": "33610",
+          "city": "Canéjan",
+          "country": "FR"
+        },
+        "source": "https://www.caspeco.com/fr",
+        "phone": "+33 5 57 77 03 10",
+        "email": "contact@trivec.fr"
+      },
+      {
+        "id": "office-turnhout",
+        "kind": "office",
+        "name": "Turnhout",
+        "address": {
+          "street": "Slachthuisstraat 120 bus 11",
+          "postal_code": "2300",
+          "city": "Turnhout",
+          "country": "BE"
+        },
+        "source": "https://www.caspeco.com/nl",
+        "phone": "+32 14 42 32 37",
+        "email": "info@trivec.be"
+      },
+      {
+        "id": "office-sint-niklaas",
+        "kind": "office",
+        "name": "Sint-Niklaas",
+        "address": {
+          "street": "Koning Astridlaan 41",
+          "postal_code": "9100",
+          "city": "Sint-Niklaas",
+          "country": "BE"
+        },
+        "source": "https://www.caspeco.com/nl/caspeco-press"
+      },
+      {
+        "id": "office-paris",
+        "kind": "office",
+        "name": "Paris",
+        "address": {
+          "street": "29 rue des Peupliers, Parc d'Activités des Peupliers Bât D",
+          "city": "Paris",
+          "country": "FR"
+        },
+        "source": "https://www.caspeco.com/fr/caspeco-press"
+      },
+      {
+        "id": "office-lyon",
+        "kind": "office",
+        "name": "Lyon",
+        "address": {
+          "street": "4, Rue Roger Planchon, Bâtiment B8",
+          "city": "Lyon",
+          "country": "FR"
+        },
+        "source": "https://www.caspeco.com/fr/caspeco-press"
+      },
+      {
+        "id": "office-marseille",
+        "kind": "office",
+        "name": "Marseille",
+        "address": {
+          "street": "800 Avenue Château de Jouques",
+          "city": "Marseille",
+          "country": "FR"
+        },
+        "source": "https://www.caspeco.com/fr/caspeco-press"
+      },
+      {
+        "id": "office-nantes",
+        "kind": "office",
+        "name": "Nantes",
+        "address": {
+          "street": "23 rue Robert Schuman",
+          "city": "Nantes",
+          "country": "FR"
+        },
+        "source": "https://www.caspeco.com/fr/caspeco-press"
+      }
+    ],
+    "contact_channels": [
+      {
+        "id": "contact-se-general-email",
+        "market": "SE",
+        "purpose": "general",
+        "kind": "email",
+        "value": "info@caspeco.se",
+        "source": "https://www.caspeco.com/kontakt",
+        "label": "General enquiries (Sweden / Norway / Denmark)"
+      },
+      {
+        "id": "contact-se-general-phone",
+        "market": "SE",
+        "purpose": "general",
+        "kind": "phone",
+        "value": "+46 18 10 00 18",
+        "source": "https://www.caspeco.com/kontakt",
+        "label": "Phone, shown as 018-10 00 18 (Sweden / Norway / Denmark)",
+        "hours": "9:00-16:30 (weekdays); the Swedish page also lists 9:00-16:00 in summer"
+      },
+      {
+        "id": "contact-se-sales-form",
+        "market": "SE",
+        "purpose": "sales",
+        "kind": "form",
+        "value": "https://www.caspeco.com/kontakt",
+        "source": "https://www.caspeco.com/kontakt",
+        "label": "Kontaktformulär: Kom i kontakt med en expert / Boka en demo",
+        "untranslated": true
+      },
+      {
+        "id": "contact-se-support-email",
+        "market": "SE",
+        "purpose": "support",
+        "kind": "email",
+        "value": "info@caspeco.se",
+        "source": "https://www.caspeco.com/support",
+        "label": "Support, email"
+      },
+      {
+        "id": "contact-se-support-phone",
+        "market": "SE",
+        "purpose": "support",
+        "kind": "phone",
+        "value": "+46 18 10 00 18",
+        "source": "https://www.caspeco.com/support",
+        "label": "Support, phone, shown as 018-10 00 18 (Sweden / Norway / Denmark)",
+        "hours": "9:00-16:30 (weekdays)"
+      },
+      {
+        "id": "contact-se-support-phone-emergency",
+        "market": "SE",
+        "purpose": "support",
+        "kind": "phone",
+        "value": "+46 18 10 01 81",
+        "source": "https://www.caspeco.com/support",
+        "label": "Emergency phone, shown as 018-10 01 81: acute operational problems outside office hours only",
+        "hours": "outside office hours"
+      },
+      {
+        "id": "contact-se-support-web",
+        "market": "SE",
+        "purpose": "support",
+        "kind": "web",
+        "value": "https://www.caspeco.com/support",
+        "source": "https://www.caspeco.com/support",
+        "label": "Supportsida: kontaktformulär, systemstatus, nedladdningar",
+        "untranslated": true
+      },
+      {
+        "id": "contact-se-privacy-email",
+        "market": "SE",
+        "purpose": "privacy",
+        "kind": "email",
+        "value": "dpo@caspeco.se",
+        "source": "https://www.caspeco.com/gdpr",
+        "label": "Personal data and data protection (GDPR) enquiries"
+      },
+      {
+        "id": "contact-global-general-email",
+        "market": "global",
+        "purpose": "general",
+        "kind": "email",
+        "value": "info@caspeco.com",
+        "source": "https://www.caspeco.com/en",
+        "label": "General enquiries (shown in the English site footer)"
+      },
+      {
+        "id": "contact-global-sales-form-en",
+        "market": "global",
+        "purpose": "sales",
+        "kind": "form",
+        "value": "https://www.caspeco.com/en/contact-us",
+        "source": "https://www.caspeco.com/en/contact-us",
+        "label": "Contact form: Get in touch with an expert / Book a demo (English)"
+      },
+      {
+        "id": "contact-global-careers-web",
+        "market": "global",
+        "purpose": "careers",
+        "kind": "web",
+        "value": "https://caspecoab.teamtailor.com",
+        "source": "https://www.caspeco.com/en/about-us",
+        "label": "Careers at Caspeco (Teamtailor)"
+      },
+      {
+        "id": "contact-global-press-web",
+        "market": "global",
+        "purpose": "press",
+        "kind": "web",
+        "value": "https://www.caspeco.com/fr/caspeco-press",
+        "source": "https://www.caspeco.com/fr/caspeco-press",
+        "label": "Press and media newsroom with press kit and media contacts (also at /nl/caspeco-press; page text is in English)"
+      },
+      {
+        "id": "contact-global-partners-web",
+        "market": "global",
+        "purpose": "partners",
+        "kind": "web",
+        "value": "https://www.caspeco.com/support",
+        "source": "https://developers.caspeco.se",
+        "label": "Apply for a partner account to build integrations (the developer portal points to the support page)"
+      },
+      {
+        "id": "contact-no-general-email",
+        "market": "NO",
+        "purpose": "general",
+        "kind": "email",
+        "value": "info@caspeco.se",
+        "source": "https://www.caspeco.com/no/kontakt",
+        "label": "Kontakt",
+        "untranslated": true
+      },
+      {
+        "id": "contact-no-general-phone",
+        "market": "NO",
+        "purpose": "general",
+        "kind": "phone",
+        "value": "+47 239 66 800",
+        "source": "https://www.caspeco.com/no",
+        "label": "Telefon",
+        "hours": "9:00-16:30 (hverdager)",
+        "untranslated": true
+      },
+      {
+        "id": "contact-no-sales-form",
+        "market": "NO",
+        "purpose": "sales",
+        "kind": "form",
+        "value": "https://www.caspeco.com/no/kontakt",
+        "source": "https://www.caspeco.com/no/kontakt",
+        "label": "Ta kontakt med en ekspert!",
+        "untranslated": true
+      },
+      {
+        "id": "contact-no-support-email",
+        "market": "NO",
+        "purpose": "support",
+        "kind": "email",
+        "value": "info@caspeco.se",
+        "source": "https://www.caspeco.com/no/support",
+        "label": "Ta kontakt med support",
+        "untranslated": true
+      },
+      {
+        "id": "contact-no-support-phone",
+        "market": "NO",
+        "purpose": "support",
+        "kind": "phone",
+        "value": "+47 239 66 800",
+        "source": "https://www.caspeco.com/no/support",
+        "label": "Vil du ha hjelp?",
+        "hours": "9:00–16:30 (hverdager)",
+        "untranslated": true
+      },
+      {
+        "id": "contact-no-support-phone-emergency",
+        "market": "NO",
+        "purpose": "support",
+        "kind": "phone",
+        "value": "+47 236 534 31",
+        "source": "https://www.caspeco.com/no/support",
+        "label": "Nødtelefon",
+        "hours": "ved akutte driftsproblemer utenom kontortid",
+        "untranslated": true
+      },
+      {
+        "id": "contact-no-support-web",
+        "market": "NO",
+        "purpose": "support",
+        "kind": "web",
+        "value": "https://www.caspeco.com/no/support",
+        "source": "https://www.caspeco.com/no/support",
+        "label": "Caspeco support",
+        "untranslated": true
+      },
+      {
+        "id": "contact-fr-general-email",
+        "market": "FR",
+        "purpose": "general",
+        "kind": "email",
+        "value": "contact@trivec.fr",
+        "source": "https://www.caspeco.com/fr/contactez-nous",
+        "label": "Contactez-nous",
+        "untranslated": true
+      },
+      {
+        "id": "contact-fr-general-phone",
+        "market": "FR",
+        "purpose": "general",
+        "kind": "phone",
+        "value": "+33 5 57 77 03 10",
+        "source": "https://www.caspeco.com/fr/contactez-nous",
+        "label": "Téléphone",
+        "hours": "9h00–18h00 (du lundi au jeudi), 9h00–17h00 (le vendredi)",
+        "untranslated": true
+      },
+      {
+        "id": "contact-fr-sales-form",
+        "market": "FR",
+        "purpose": "sales",
+        "kind": "form",
+        "value": "https://www.caspeco.com/fr/contactez-nous",
+        "source": "https://www.caspeco.com/fr/contactez-nous",
+        "label": "Contactez-nous",
+        "untranslated": true
+      },
+      {
+        "id": "contact-fr-support-email",
+        "market": "FR",
+        "purpose": "support",
+        "kind": "email",
+        "value": "info@caspeco.se",
+        "source": "https://www.caspeco.com/fr/assistance",
+        "label": "Contactez l’assistance",
+        "untranslated": true
+      },
+      {
+        "id": "contact-fr-support-phone",
+        "market": "FR",
+        "purpose": "support",
+        "kind": "phone",
+        "value": "+33 5 57 77 03 10",
+        "source": "https://www.caspeco.com/fr/assistance",
+        "label": "Besoin d’assistance ?",
+        "hours": "9h00–18h00 (du lundi au jeudi), 9h00–17h00 (le vendredi)",
+        "untranslated": true
+      },
+      {
+        "id": "contact-fr-support-phone-emergency",
+        "market": "FR",
+        "purpose": "support",
+        "kind": "phone",
+        "value": "+33 5 57 77 03 10",
+        "source": "https://www.caspeco.com/fr/assistance",
+        "label": "Téléphone d’urgence",
+        "hours": "pour les problèmes opérationnels en dehors des heures d’ouverture",
+        "untranslated": true
+      },
+      {
+        "id": "contact-fr-support-web",
+        "market": "FR",
+        "purpose": "support",
+        "kind": "web",
+        "value": "https://www.caspeco.com/fr/assistance",
+        "source": "https://www.caspeco.com/fr/assistance",
+        "label": "Caspeco support",
+        "untranslated": true
+      },
+      {
+        "id": "contact-be-general-email",
+        "market": "BE",
+        "purpose": "general",
+        "kind": "email",
+        "value": "info@trivec.be",
+        "source": "https://www.caspeco.com/frbg/contact",
+        "label": "Contact",
+        "untranslated": true
+      },
+      {
+        "id": "contact-be-general-phone",
+        "market": "BE",
+        "purpose": "general",
+        "kind": "phone",
+        "value": "+32 14 42 32 37",
+        "source": "https://www.caspeco.com/frbg/contact",
+        "label": "Téléphone",
+        "hours": "9:00–17:00 (jours ouvrables)",
+        "untranslated": true
+      },
+      {
+        "id": "contact-be-sales-form",
+        "market": "BE",
+        "purpose": "sales",
+        "kind": "form",
+        "value": "https://www.caspeco.com/frbg/contact",
+        "source": "https://www.caspeco.com/frbg/contact",
+        "label": "Contactez un expert!",
+        "untranslated": true
+      },
+      {
+        "id": "contact-be-sales-form-nl",
+        "market": "BE",
+        "purpose": "sales",
+        "kind": "form",
+        "value": "https://www.caspeco.com/nl/contact",
+        "source": "https://www.caspeco.com/nl/contact",
+        "label": "Neem contact op met een expert!",
+        "untranslated": true
+      },
+      {
+        "id": "contact-be-support-email",
+        "market": "BE",
+        "purpose": "support",
+        "kind": "email",
+        "value": "support@trivec.be",
+        "source": "https://www.caspeco.com/frbg/support",
+        "label": "Contactez l’assistance",
+        "untranslated": true
+      },
+      {
+        "id": "contact-be-support-phone",
+        "market": "BE",
+        "purpose": "support",
+        "kind": "phone",
+        "value": "+32 14 42 32 37",
+        "source": "https://www.caspeco.com/frbg/support",
+        "label": "Besoin d’assistance ?",
+        "hours": "09h00–17h00 (jours ouvrables)",
+        "untranslated": true
+      },
+      {
+        "id": "contact-be-support-phone-emergency",
+        "market": "BE",
+        "purpose": "support",
+        "kind": "phone",
+        "value": "+32 14 42 32 37",
+        "source": "https://www.caspeco.com/frbg/support",
+        "label": "Service d’urgence",
+        "hours": "en cas de problèmes techniques urgents en dehors des heures d’ouverture",
+        "untranslated": true
+      },
+      {
+        "id": "contact-be-support-web",
+        "market": "BE",
+        "purpose": "support",
+        "kind": "web",
+        "value": "https://www.caspeco.com/frbg/support",
+        "source": "https://www.caspeco.com/frbg/support",
+        "label": "Caspeco support",
+        "untranslated": true
+      },
+      {
+        "id": "contact-be-support-web-nl",
+        "market": "BE",
+        "purpose": "support",
+        "kind": "web",
+        "value": "https://www.caspeco.com/nl/support",
+        "source": "https://www.caspeco.com/nl/support",
+        "label": "Caspeco support",
+        "untranslated": true
+      }
+    ],
+    "socials": [
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/company/caspeco",
+        "market": "SE"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/Caspeco",
+        "market": "SE"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/caspeco",
+        "market": "SE"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/company/caspeco-group",
+        "market": "global"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/people/Caspeco-Group/61582868834036/",
+        "market": "global"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/caspeco.group",
+        "market": "global"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/user/Caspeco",
+        "market": "global"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/company/caspeco-norge",
+        "market": "NO"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/people/CaspecoNorge/61583204664840/",
+        "market": "NO"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/caspeco.norge",
+        "market": "NO"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/company/trivecbycaspecofrance",
+        "market": "FR"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/TrivecbyCaspecoFrance",
+        "market": "FR"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/trivec_by_caspeco_france",
+        "market": "FR"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/TrivecbyCaspecoBenelux",
+        "market": "BE"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/trivec_by_caspeco_benelux",
+        "market": "BE"
+      }
+    ],
+    "facts": [
+      {
+        "id": "fact-employees",
+        "value": "280+",
+        "unit": "employees",
+        "source": "https://www.caspeco.com/about-us",
+        "statement": "280+ employees, the majority from the industry."
+      },
+      {
+        "id": "fact-offices",
+        "value": 17,
+        "unit": "offices",
+        "source": "https://www.caspeco.com/about-us",
+        "statement": "17 offices, in four countries."
+      },
+      {
+        "id": "fact-venues",
+        "value": "20 000+",
+        "unit": "venues",
+        "source": "https://www.caspeco.com/about-us",
+        "statement": "Caspeco is used across 20,000+ venues in Europe."
+      },
+      {
+        "id": "fact-customers",
+        "value": "6 500",
+        "unit": "customers",
+        "source": "https://www.caspeco.com/about-us",
+        "statement": "Today, Caspeco supports more than 6,500 customers across Europe."
+      },
+      {
+        "id": "fact-experience",
+        "value": "50+",
+        "unit": "years",
+        "source": "https://www.caspeco.com/about-us",
+        "statement": "50+ years of combined experience."
+      },
+      {
+        "id": "fact-trivec-acquisition",
+        "value": 2025,
+        "source": "https://www.caspeco.com/about-us",
+        "statement": "In 2025, two of the Nordic region’s leading restaurant technology companies – Caspeco and Trivec – joined forces."
+      },
+      {
+        "id": "fact-founded",
+        "value": 2006,
+        "source": "https://www.caspeco.com/fr/caspeco-press",
+        "statement": "Founded in Sweden in 2006, Caspeco Group has spent nearly two decades building technology for the people who run restaurants."
+      },
+      {
+        "id": "fact-customer-satisfaction",
+        "value": 94,
+        "unit": "%",
+        "source": "https://www.caspeco.com/",
+        "statement": "94 % customer satisfaction."
+      },
+      {
+        "id": "fact-trivec-by-caspeco",
+        "source": "https://www.caspeco.com/fr",
+        "statement": "In France, Belgium and the Netherlands the Caspeco social profiles carry the name Trivec by Caspeco (Trivec by Caspeco France, Trivec by Caspeco Benelux), and the Trivec POS is presented alongside the Caspeco modules."
+      }
+    ],
+    "leadership": [
+      {
+        "id": "person-mattias-laurentz-johansson",
+        "name": "Mattias Laurentz Johansson",
+        "role_note": "Media contact (newsroom)",
+        "source": "https://www.caspeco.com/fr/caspeco-press",
+        "title": "Chief Executive Officer"
+      },
+      {
+        "id": "person-kristina-alstermark",
+        "name": "Kristina Alstermark",
+        "role_note": "Media contact (newsroom)",
+        "source": "https://www.caspeco.com/fr/caspeco-press",
+        "title": "Chief Marketing Officer"
+      }
+    ],
+    "sources": [
+      "https://www.caspeco.com/",
+      "https://www.caspeco.com/en",
+      "https://www.caspeco.com/no",
+      "https://www.caspeco.com/fr",
+      "https://www.caspeco.com/frbg",
+      "https://www.caspeco.com/nl",
+      "https://www.caspeco.com/about-us",
+      "https://www.caspeco.com/en/about-us",
+      "https://www.caspeco.com/no/about-us",
+      "https://www.caspeco.com/fr/story",
+      "https://www.caspeco.com/frbg/a-propos-de-nous",
+      "https://www.caspeco.com/nl/story",
+      "https://www.caspeco.com/kontakt",
+      "https://www.caspeco.com/en/contact-us",
+      "https://www.caspeco.com/no/kontakt",
+      "https://www.caspeco.com/fr/contactez-nous",
+      "https://www.caspeco.com/frbg/contact",
+      "https://www.caspeco.com/nl/contact",
+      "https://www.caspeco.com/support",
+      "https://www.caspeco.com/en/support",
+      "https://www.caspeco.com/no/support",
+      "https://www.caspeco.com/fr/assistance",
+      "https://www.caspeco.com/frbg/support",
+      "https://www.caspeco.com/nl/support",
+      "https://www.caspeco.com/fr/caspeco-press",
+      "https://www.caspeco.com/nl/caspeco-press",
+      "https://www.caspeco.com/gdpr",
+      "https://www.caspeco.com/integritet",
+      "https://www.caspeco.com/hjalpcenter",
+      "https://www.caspeco.com/en/help-center",
+      "https://www.caspeco.com/no/hjalpcenter",
+      "https://www.caspeco.com/kassasystem-restaurang",
+      "https://www.caspeco.com/bokningssystem-restaurang",
+      "https://www.caspeco.com/no/kassesystem-restaurant"
+    ],
+    "tagline": "Make passion count.",
+    "description": "Caspeco is one hospitality platform with connected payment, booking, staffing, inventory and analytics, for better operations, happier guests and healthier margins. The products are POS, Staff, Booking and Insights, plus the AI assistant Casper. In 2025 Caspeco and Trivec joined forces with the ambition of creating Europe's most comprehensive and future-proof technology platform for the restaurant industry; Caspeco supports more than 6,500 customers across Europe. Caspeco was founded more than two decades ago and is headquartered in Uppsala, Sweden. Its solutions are used at 20,000+ venues across Europe. Mission: we make restaurants more profitable.",
+    "quick_answer": [
+      "Caspeco is a hospitality platform that connects payment, booking, staffing, inventory and analytics.",
+      "Products: POS, Staff, Booking and Insights, plus the AI assistant Casper.",
+      "Caspeco and Trivec joined forces in 2025; Caspeco supports more than 6,500 customers across Europe.",
+      "Headquartered in Uppsala, Sweden, with offices in Stockholm, Göteborg and Malmö.",
+      "Solutions are used at 20,000+ venues across Europe.",
+      "No standard price list: contact Caspeco or book a demo."
+    ],
+    "pricing_policy": {
+      "summary": "Caspeco says each solution is customized to the customer's needs, so it has no standard price list. Prices are adapted to the business and are better when several Caspeco systems are used; booking has only a fixed monthly fee, with no charge per booked guest. Contact Caspeco or book a demo.",
+      "url": "https://www.caspeco.com/en/contact-us"
+    },
+    "contact_url": "https://www.caspeco.com/en/contact-us",
+    "careers_url": "https://caspecoab.teamtailor.com",
+    "about_url": "https://www.caspeco.com/en/about-us",
+    "lang": "en",
+    "available_languages": [
+      "sv",
+      "en",
+      "no",
+      "fr",
+      "frbg",
+      "nl"
+    ],
+    "alternates": {}
+  }
+}

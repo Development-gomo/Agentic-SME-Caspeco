@@ -1,0 +1,119 @@
+# =============================================================================
+# robots.txt ADDITIONS for www.caspeco.com
+#
+# This file is ADDITIVE. It does not replace the live robots.txt.
+# Edit your robots.txt source: a static public/robots.txt or a route handler
+# (for example app/robots.txt/route.ts). It is not necessarily app/robots.ts:
+# the live file has comments and a Content-Signal line, which app/robots.ts
+# (MetadataRoute.Robots) cannot emit. Merge the lines below into that source.
+# Do not overwrite the existing file. The complete target file is in
+# docs/CHANGES-TO-EXISTING-CODE.md, patch 6.
+#
+# Checked against the live file: https://www.caspeco.com/robots.txt
+# =============================================================================
+
+
+# -----------------------------------------------------------------------------
+# 1. Discovery lines (not present in the live file; add as comments)
+# -----------------------------------------------------------------------------
+# LLM-Text: https://www.caspeco.com/llms.txt
+# LLM-Full: https://www.caspeco.com/llms-full.txt
+# AI-Policy: https://www.caspeco.com/ai.txt
+# API-Catalog: https://www.caspeco.com/.well-known/api-catalog
+# ARD: https://www.caspeco.com/.well-known/ard.json
+# OpenAPI: https://www.caspeco.com/openapi.json
+# MCP: https://www.caspeco.com/mcp
+# Agent page: https://www.caspeco.com/agent
+
+
+# -----------------------------------------------------------------------------
+# 2. Training decision: no AI training (PLAN: Allow-Training: no)
+# -----------------------------------------------------------------------------
+# Caspeco declares no AI training use of its content:
+#   search=yes, ai-input=yes, ai-train=no
+#
+# Two parts:
+#
+# (a) Disallow the training crawlers. Content-Signal is only a
+#     declaration; Disallow is the control that works. Put them all in their
+#     own group, separate from the retrieval bots (GPTBot must not share a
+#     group with ChatGPT-User or OAI-SearchBot; ClaudeBot not with Claude-User):
+#
+#   User-agent: GPTBot
+#   User-agent: ClaudeBot
+#   User-agent: anthropic-ai
+#   User-agent: Claude-Web
+#   User-agent: CCBot
+#   User-agent: Google-Extended
+#   User-agent: Applebot-Extended
+#   User-agent: Meta-ExternalAgent
+#   Content-Signal: search=yes, ai-input=yes, ai-train=no
+#   Disallow: /
+#
+# (b) Keep the retrieval, search and user-triggered bots allowed:
+#     OAI-SearchBot, ChatGPT-User, PerplexityBot, Perplexity-User,
+#     Claude-SearchBot, Claude-User, Bingbot, Applebot and the others.
+#
+# Named crawler groups do not inherit the "*" group, so EVERY group needs its own
+# Content-Signal line. Example for the Anthropic group:
+#
+#   User-agent: Claude-User
+#   User-agent: Claude-SearchBot
+#   Content-Signal: search=yes, ai-input=yes, ai-train=no
+#   Allow: /
+#   Disallow: /api/
+#
+# Repeat the Content-Signal line (and "Disallow: /api/" for allowed groups) in
+# each named group: OpenAI retrieval, Google (GoogleOther), Perplexity,
+# Microsoft, Apple (Applebot), and Others. The "*" group already has the signal.
+#
+# Note on Google-Extended: disallowing it does NOT affect Google Search or AI
+# Overviews (those use Googlebot, which stays unrestricted). It may reduce
+# grounding in Gemini apps. Caspeco can revisit this decision.
+#
+# Note on Anthropic and Meta: ClaudeBot, anthropic-ai, Claude-Web and
+# Meta-ExternalAgent are training crawlers, so they are in group (a).
+# Claude-SearchBot and Claude-User (retrieval) stay allowed.
+
+
+# -----------------------------------------------------------------------------
+# 3. Every named group gets "Disallow: /api/"
+# -----------------------------------------------------------------------------
+# Named groups do not inherit the "*" rules, so without this line they may crawl
+# /api/. Groups that already have "Disallow: /" need nothing more.
+
+
+# -----------------------------------------------------------------------------
+# 4. Optional: AI crawler user-agents missing from the allowlist
+# -----------------------------------------------------------------------------
+# Every other well-known AI crawler from the reference list is already in the
+# live file (cohere-ai is present as "Cohere-ai"; robots matching is case-insensitive).
+# The two below are missing. OPTIONAL: add them to the "Others" group if you
+# want them explicitly listed. Without them, the "*" group applies (Allow: /).
+#
+#   User-agent: Meta-ExternalFetcher    (optional, Meta)
+#   User-agent: DuckAssistBot           (optional, DuckDuckGo)
+#
+# Example:
+#   User-agent: Meta-ExternalFetcher
+#   Content-Signal: search=yes, ai-input=yes, ai-train=no
+#   Allow: /
+#   Disallow: /api/
+
+
+# -----------------------------------------------------------------------------
+# 5. Agent endpoints must stay crawlable
+# -----------------------------------------------------------------------------
+# Do NOT add any Disallow rule for these paths:
+#   /agent/v1/
+#   /mcp
+#   /.well-known/
+#
+# "Disallow: /api/" is fine. No agent endpoints live under /api/.
+
+
+# -----------------------------------------------------------------------------
+# 6. Sitemap
+# -----------------------------------------------------------------------------
+# Already present in the live file. Do not add a second copy:
+# Sitemap: https://www.caspeco.com/sitemap.xml

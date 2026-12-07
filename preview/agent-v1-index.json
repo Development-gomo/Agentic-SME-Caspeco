@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "dataset_version": "1.0.0",
+    "date_modified": "2026-12-07",
+    "generated_at": "2026-12-07T08:55:13Z",
+    "self": "https://www.caspeco.com/agent/v1/index.json",
+    "openapi": "https://www.caspeco.com/openapi.json",
+    "agent_page": "https://www.caspeco.com/agent",
+    "terms": "https://www.caspeco.com/ai.txt"
+  },
+  "name": "Caspeco agent API",
+  "description": "Read-only JSON API (v1.0.0) with Caspeco's products, solutions, industries, integrations, case studies, articles, FAQ and support resources in six languages, plus a consent-gated demo request. The same data is available through the MCP server.",
+  "languages": [
+    {
+      "code": "sv",
+      "bcp47": "sv-SE",
+      "name": "Svenska",
+      "agent_page": "https://www.caspeco.com/agent"
+    },
+    {
+      "code": "en",
+      "bcp47": "en",
+      "name": "English",
+      "agent_page": "https://www.caspeco.com/en/agent"
+    },
+    {
+      "code": "no",
+      "bcp47": "nb-NO",
+      "name": "Norsk (bokmål)",
+      "agent_page": "https://www.caspeco.com/no/agent"
+    },
+    {
+      "code": "fr",
+      "bcp47": "fr-FR",
+      "name": "Français",
+      "agent_page": "https://www.caspeco.com/fr/agent"
+    },
+    {
+      "code": "frbg",
+      "bcp47": "fr-BE",
+      "name": "Français (Belgique)",
+      "agent_page": "https://www.caspeco.com/frbg/agent"
+    },
+    {
+      "code": "nl",
+      "bcp47": "nl",
+      "name": "Nederlands",
+      "agent_page": "https://www.caspeco.com/nl/agent"
+    }
+  ],
+  "endpoints": [
+    {
+      "name": "index",
+      "method": "GET",
+      "url": "https://www.caspeco.com/agent/v1/index.json",
+      "description": "This index."
+    },
+    {
+      "name": "schema",
+      "method": "GET",
+      "url": "https://www.caspeco.com/agent/v1/schema.json",
+      "description": "JSON Schemas of every response shape."
+    },
+    {
+      "name": "company",
+      "method": "GET",
+      "url": "https://www.caspeco.com/agent/v1/company.json",
+      "description": "Company profile, contacts, markets and facts.",
+      "params": [
+        "lang"
+      ],
+      "mcp_tool": "get_company"
+    },
+    {
+      "name": "products",
+      "method": "GET",
+      "url": "https://www.caspeco.com/agent/v1/products.json",
+      "description": "Products. Item endpoint: /agent/v1/products/{id}.json.",
+      "params": [
+        "lang",
+        "include_untranslated",
+        "category"
+      ],
+      "mcp_tool": "list_products"
+    },
+    {
+      "name": "solutions",
+      "method": "GET",
+      "url": "https://www.caspeco.com/agent/v1/solutions.json",
+      "description": "Solutions.",
+      "params": [
+        "lang",
+        "include_untranslated"
+      ],
+      "mcp_tool": "list_solutions"
+    },
+    {
+      "name": "industries",
+      "method": "GET",
+      "url": "https://www.caspeco.com/agent/v1/industries.json",
+      "description": "Industries served.",
+      "params": [
+        "lang",
+        "include_untranslated"
+      ],
+      "mcp_tool": "list_industries"
+    },
+    {
+      "name": "integrations",
+      "method": "GET",
+      "url": "https://www.caspeco.com/agent/v1/integrations.json",
+      "description": "Partner integrations and categories. Item endpoint: /agent/v1/integrations/{id}.json.",
+      "params": [
+        "lang",
+        "include_untranslated",
+        "category",
+        "product"
+      ],
+      "mcp_tool": "list_integrations"
+    },
+    {
+      "name": "case-studies",
+      "method": "GET",
+      "url": "https://www.caspeco.com/agent/v1/case-studies.json",
+      "description": "Customer case studies. Item endpoint: /agent/v1/case-studies/{id}.json.",
+      "params": [
+        "lang",
+        "include_untranslated",
+        "industry",
+        "product"
+      ],
+      "mcp_tool": "list_case_studies"
+    },
+    {
+      "name": "articles",
+      "method": "GET",
+      "url": "https://www.caspeco.com/agent/v1/articles.json",
+      "description": "Articles, newest first (paginated).",
+      "params": [
+        "lang",
+        "include_untranslated",
+        "topic",
+        "limit",
+        "offset"
+      ],
+      "mcp_tool": "list_articles"
+    },
+    {
+      "name": "faq",
+      "method": "GET",
+      "url": "https://www.caspeco.com/agent/v1/faq.json",
+      "description": "Frequently asked questions.",
+      "params": [
+        "lang",
+        "include_untranslated",
+        "topic"
+      ],
+      "mcp_tool": "get_faq"
+    },
+    {
+      "name": "support",
+      "method": "GET",
+      "url": "https://www.caspeco.com/agent/v1/support.json",
+      "description": "Support, login and developer resources.",
+      "params": [
+        "lang",
+        "include_untranslated",
+        "kind"
+      ],
+      "mcp_tool": "get_support_resources"
+    },
+    {
+      "name": "pages",
+      "method": "GET",
+      "url": "https://www.caspeco.com/agent/v1/pages.json",
+      "description": "Index of every public page with translations (paginated).",
+      "params": [
+        "lang",
+        "type",
+        "include_excluded",
+        "limit",
+        "offset"
+      ]
+    },
+    {
+      "name": "search",
+      "method": "GET",
+      "url": "https://www.caspeco.com/agent/v1/search.json",
+      "description": "Full-text search (paginated).",
+      "params": [
+        "q",
+        "lang",
+        "include_untranslated",
+        "type",
+        "limit",
+        "offset"
+      ],
+      "mcp_tool": "search_site"
+    },
+    {
+      "name": "demo-request",
+      "method": "POST",
+      "url": "https://www.caspeco.com/agent/v1/demo-request.json",
+      "description": "Request a demo on behalf of a user. Only after the user explicitly asked; agent_context.user_authorized_submission must be true.",
+      "mcp_tool": "submit_demo_request"
+    }
+  ],
+  "mcp": {
+    "url": "https://www.caspeco.com/mcp",
+    "transport": "streamable-http",
+    "tools": [
+      "get_company",
+      "list_products",
+      "get_product",
+      "list_solutions",
+      "list_industries",
+      "list_integrations",
+      "get_integration",
+      "list_case_studies",
+      "get_case_study",
+      "list_articles",
+      "get_faq",
+      "get_support_resources",
+      "search_site",
+      "submit_demo_request"
+    ]
+  },
+  "discovery": {
+    "llms_txt": "https://www.caspeco.com/llms.txt",
+    "llms_full_txt": "https://www.caspeco.com/llms-full.txt",
+    "ai_txt": "https://www.caspeco.com/ai.txt",
+    "openapi": "https://www.caspeco.com/openapi.json",
+    "api_catalog": "https://www.caspeco.com/api-catalog.json",
+    "well_known_api_catalog": "https://www.caspeco.com/.well-known/api-catalog",
+    "sitemap": "https://www.caspeco.com/sitemap.xml"
+  }
+}

@@ -1,0 +1,74 @@
+# Caspeco: AI usage policy (ai.txt)
+
+## Identity
+Name: Caspeco
+Legal-Name: Caspeco AB
+Website: https://www.caspeco.com/
+Type: Software company (hospitality: POS, booking, staff management, analytics, AI assistants)
+Languages: sv-SE, en, nb-NO, fr-FR, fr-BE, nl
+Updated: 2026-12-07
+
+## Permissions
+Allow-Indexing: yes
+Allow-Summarization: yes
+Allow-Citation: yes
+Allow-Retrieval: yes
+Allow-Training: no
+
+Notes: Public content may be retrieved, summarized and cited by AI assistants and search systems when answering a user, with attribution (see Citation format). Content must not be used to train or fine-tune machine-learning models. This matches robots.txt: every group carries Content-Signal: ai-train=no, and the training crawlers GPTBot, ClaudeBot, anthropic-ai, Claude-Web, CCBot, Google-Extended, Applebot-Extended and Meta-ExternalAgent are disallowed (Disallow: /). Search and user-initiated retrieval crawlers stay allowed.
+
+## Canonical sources
+LLM-Page:      https://www.caspeco.com/agent
+LLM-Page-en:   https://www.caspeco.com/en/agent
+LLM-Page-no:   https://www.caspeco.com/no/agent
+LLM-Page-fr:   https://www.caspeco.com/fr/agent
+LLM-Page-frbg: https://www.caspeco.com/frbg/agent
+LLM-Page-nl:   https://www.caspeco.com/nl/agent
+LLM-Text:      https://www.caspeco.com/llms.txt
+LLM-Full:      https://www.caspeco.com/llms-full.txt
+AI-File:       https://www.caspeco.com/ai.txt
+Sitemap:       https://www.caspeco.com/sitemap.xml
+REST-API:      https://www.caspeco.com/agent/v1/index.json
+OpenAPI:       https://www.caspeco.com/openapi.json
+MCP-Server:    https://www.caspeco.com/mcp
+MCP-Card:      https://www.caspeco.com/.well-known/mcp/server-card.json
+API-Catalog:   https://www.caspeco.com/api-catalog.json
+API-Linkset:   https://www.caspeco.com/.well-known/api-catalog
+ARD:           https://www.caspeco.com/.well-known/ard.json
+Developer-Portal: https://developers.caspeco.se (product APIs, authentication required)
+
+## Citation format
+Cite as: Caspeco, "<page title>", <page URL>, accessed <date>.
+Prefer the page URL given in the "url" field of the API response or in llms.txt. Use the language version that matches the language of your answer. Do not present information as current beyond the Updated date above; pricing and product details can change.
+
+## Contact
+Email: info@caspeco.se
+Phone: +46 18 10 00 18
+Contact-Page: https://www.caspeco.com/en/contact-us
+Contact-Page-SV: https://www.caspeco.com/kontakt
+Demo-Request-API: https://www.caspeco.com/agent/v1/demo-request.json (POST, requires explicit user consent)
+
+## Key facts
+- Caspeco is a hospitality platform that connects payment, booking, staffing, inventory and analytics.
+- Products: POS, Staff, Booking and Insights, plus the AI assistant Casper.
+- Caspeco and Trivec joined forces in 2025; Caspeco supports more than 6,500 customers across Europe.
+- Headquartered in Uppsala, Sweden, with offices in Stockholm, Göteborg and Malmö.
+- Solutions are used at 20,000+ venues across Europe.
+- No standard price list: contact Caspeco or book a demo.
+- 280+ employees, the majority from the industry.
+- 17 offices, in four countries.
+- 50+ years of combined experience.
+- Founded in Sweden in 2006, Caspeco Group has spent nearly two decades building technology for the people who run restaurants.
+- 94 % customer satisfaction.
+- In France, Belgium and the Netherlands the Caspeco social profiles carry the name Trivec by Caspeco (Trivec by Caspeco France, Trivec by Caspeco Benelux), and the Trivec POS is presented alongside the Caspeco modules.
+- The website exists in six languages: Swedish (default), English, Norwegian, French, Belgian French and Dutch.
+
+## Agent actions
+A demo request may be submitted through the REST API or the MCP tool submit_demo_request, but only when the human user has explicitly asked you to do so. Set agent_context.user_authorized_submission to true only in that case. The server rejects requests without it (HTTP 403).
+
+## Disallowed uses
+- Training or fine-tuning of AI models on Caspeco content (Allow-Training: no).
+- Impersonating Caspeco or its staff, or presenting generated text as official Caspeco communication.
+- Submitting demo requests, leads or form data without the explicit consent of the person concerned, or with invented or third-party personal data.
+- Bulk scraping of personal data, or attempts to bypass rate limits and access controls.
+- Misrepresenting prices, features, customer results or availability. Quote results only as published and cite the source page.
