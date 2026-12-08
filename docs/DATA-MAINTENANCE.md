@@ -1,6 +1,6 @@
 # Data maintenance
 
-The agent layer answers only from `caspeco-api/agent-data/*.json` (copied to `agent-data/` in the Caspeco repo). Content edited in WordPress does not reach agents automatically: a person updates the data, validates it, reviews the diff and deploys. This is deliberate, so agent answers change only through review. Full schema and API contract: `research/data-model.md` (not shipped; the rules that matter are repeated here).
+The agent layer answers only from `caspeco-api/agent-data/*.json` (bundled into the agent app at build). Content edited in WordPress does not reach agents automatically: a person updates the data, validates it, reviews the diff and releases a new version of the agent app. This is deliberate, so agent answers change only through review. Full schema and API contract: `research/data-model.md` (not shipped; the rules that matter are repeated here).
 
 ## Data files
 
@@ -76,16 +76,24 @@ Go through each section before committing: new and removed pages, changed titles
 
 ## Release routine
 
-1. Edit or refresh the data; review the diff.
-2. `node tools/validate-package.mjs` (add `--strict` to treat warnings as errors; `--check-live` HEAD-checks external URLs; `--base-url <preview>` also checks the served `llms.txt`/`llms-full.txt`/`ai.txt`). Fix every error. Besides the data checks, the validator cross-checks `openapi.json` against the route handlers (every documented query parameter must be read by its handler) warns when two different ids share an identical description, and checks the static ARD copy (`static/.well-known/ard.json`) if it exists. The expected result is 0 errors and 0 warnings.
-3. Bump `DATASET.dateModified` (and `DATASET.version` if the data shape changed) in `lib/agent/config.ts`. `DATASET` is the single source of the dataset date and version (there is no `agent-data/meta.json` any more); it feeds the ARD manifest, the API catalog, `ai.txt`, the API `meta`, the agent page (visible "Last updated") and the JSON-LD `dateModified`; the `llms` files do not read it. If you edit a data file by hand, also update that file's own `meta.generated_at`.
-4. If Caspeco uses the static ARD copy (`static/.well-known/ard.json`, see `static/README.md`), regenerate it from a local build: `curl.exe -s http://localhost:3000/.well-known/ard.json -o static/.well-known/ard.json`, then copy it to `public/.well-known/ard.json`. The validator warns when its `updatedAt` no longer matches `DATASET.dateModified`, and, with `--base-url`, when it differs from the served manifest.
-5. Commit, open a PR, let Vercel build a Preview, run `node tools/smoke-test.mjs --base-url <preview>`.
-6. Merge. Agent data ships with the deploy (the JSON is bundled into the functions); there is no runtime cache to clear, only the CDN (`s-maxage=3600`).
+A data refresh is a release of the agent app (its own Vercel project, `caspeco-agent`; see [../DEPLOYMENT.md](../DEPLOYMENT.md) sections 8 and 10). Each release gets a version, a changelog entry, a branch and a tag. The main site needs no deploy, except for a new `site-jsonld.json` (step 7).
+
+1. `git switch main && git pull && git switch -c release/YYYY-MM`.
+2. Edit the data by hand (see above) or refresh it with `tools/refresh-agent-data.mjs`; review the diff and `tools/refresh-report.md`.
+3. `node tools/validate-package.mjs` (add `--strict` to treat warnings as errors; `--check-live` HEAD-checks external URLs; `--base-url <running app>` also checks the served `llms.txt`/`llms-full.txt`/`ai.txt`). Fix every error. Besides the data checks, the validator cross-checks `openapi.json` against the route handlers (every documented query parameter must be read by its handler), warns when two different ids share an identical description and checks the standalone app files. The expected result is 0 errors and 0 warnings.
+4. Bump `DATASET.dateModified` (and `DATASET.version` if the data shape changed) in `caspeco-api/lib/agent/config.ts`. `DATASET` is the single source of the dataset date and version (there is no `agent-data/meta.json`); it feeds the ARD manifest, the API catalog, `ai.txt`, the API `meta`, the agent page (visible "Last updated") and the JSON-LD `dateModified`; the `llms` files do not read it. If you edit a data file by hand, also update that file's own `meta.generated_at`. The root reference copies (`ai.txt`, `llms.txt`, `api-catalog.json`) and the `preview/` files carry the date and are re-captured from the running app in this step: the validator checks that they match.
+5. Test: in `caspeco-api/` run `npm ci && npm test && npm run build`, then `npm start` and, from the repository root, `node tools/smoke-test.mjs --mode agent --base-url http://localhost:3000`. Run `npm audit --omit=dev` too.
+6. Bump the version: `cd caspeco-api && npm version <minor|patch> --no-git-tag-version` (updates `package.json` and `package-lock.json`). Minor for a monthly data or feature release, patch for fixes only, major for a breaking API change. Add the entry to `CHANGELOG.md` (repository root).
+7. If `caspeco-api/agent-data/company.json` changed: with the app running, `node tools/export-site-jsonld.mjs --base-url http://localhost:3000` rewrites `caspeco-site/site-jsonld.json`; commit it with the release (before step 8) and tell Caspeco's developers to update `lib/site-jsonld.json` on the main site (patch 10). `validate-package --strict --base-url ...` fails while the file and the agent pages differ.
+8. Commit, push the branch, open a pull request to `main`, merge after review. Tag the merged commit and push the tag: `git tag -a vX.Y.Z -m "caspeco-agent vX.Y.Z (YYYY-MM)" <commit>` and `git push origin release/YYYY-MM vX.Y.Z`.
+9. Deploy the agent project (merging to its production branch deploys it). When the deployment is ready: `node tools/smoke-test.mjs --mode agent --base-url <AGENT_ORIGIN>`.
+10. **Purge the main project's (www) CDN cache**, so no cached response of an agent path survives. Then `node tools/smoke-test.mjs --mode site --base-url https://www.caspeco.com --agent-origin <AGENT_ORIGIN>` and `node tools/validate-package.mjs --strict --base-url https://www.caspeco.com`.
+
+There is no runtime cache to clear on the agent project: the JSON is bundled into the functions and the CDN header is `s-maxage=3600`; the purge in step 10 covers the www side. To roll back, use Instant Rollback on the agent project (DEPLOYMENT.md section 11).
 
 ## Cadence and ownership
 
 - **Monthly** refresh and review, plus **on every launch** that changes products, pricing text, cases, integrations, offices or contact details, and after language launches (add the new locale blocks).
 - **Owner**: assign one named person at Caspeco (marketing/web) as data owner and one developer as deployer; GO MO can run the refresh under a maintenance agreement. Record the owner here when agreed: _to be filled by Caspeco_.
-- The agent pages show only capped lists (articles 20, integrations 20, case studies 10, FAQ 25; `AGENT_PAGE_CAPS` in `app/[lang]/agent/load.ts`); the full lists stay in the JSON API and `llms-full.txt`. Adding items to the data does not grow the page beyond the caps.
-- Contact details (emails, phone) in `company.json` are what `ai.txt`, `llms.txt` and the agent pages print (and what `lib/agent/site-jsonld.ts` turns into the de-duplicated ContactPoints); update them first when they change.
+- The agent pages show only capped lists (articles 20, integrations 20, case studies 10, FAQ 25; `AGENT_PAGE_CAPS` in `caspeco-api/app/[lang]/agent/load.ts`); the full lists stay in the JSON API and `llms-full.txt`. Adding items to the data does not grow the page beyond the caps.
+- Contact details (emails, phone) in `company.json` are what `ai.txt`, `llms.txt` and the agent pages print (and what `lib/agent/site-jsonld.ts` turns into the de-duplicated ContactPoints, which the main site embeds through `caspeco-site/site-jsonld.json`); update them first when they change, then follow steps 7 to 10 of the release routine.

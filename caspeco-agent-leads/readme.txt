@@ -30,7 +30,7 @@ The plugin has no database tables. Lead data is never stored in WordPress and pe
 3. Enter a default recipient email. There is no built-in default; the endpoint stays off until you set one.
 4. Click "Generate / rotate secret" and copy the shown value. It is displayed once. If an error notice says the secret could not be saved, do not use the value: check the database and object cache, or define the secret in `wp-config.php` (see Configuration).
 5. Tick "Enable" and save.
-6. In the Next.js project set `AGENT_LEADS_WP_ENDPOINT` to the endpoint URL shown on the settings page and `AGENT_LEADS_HMAC_SECRET` to the secret.
+6. In the agent app's Vercel project (`caspeco-agent`) set `AGENT_LEADS_WP_ENDPOINT` to the endpoint URL shown on the settings page and `AGENT_LEADS_HMAC_SECRET` to the secret.
 7. Click "Send test email" to confirm that your site can deliver mail.
 8. Optional end-to-end check from a developer machine: `node tools/sign-test-request.mjs <endpoint-url> --send` from the agent package repository (not shipped in this plugin), with `AGENT_LEADS_HMAC_SECRET` set in the environment. Expect `HTTP 202`. It sends a real email.
 

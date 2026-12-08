@@ -1,28 +1,44 @@
 # Testing
 
-Set a base URL once. Use the Vercel Preview URL before launch and `https://www.caspeco.com` after. On Windows use Git Bash for the curl examples, or `curl.exe` in PowerShell with the quoting adjusted.
+Set a base URL once: `http://localhost:3000` for a local run, the agent project's domain (`<AGENT_ORIGIN>`) to test the agent app directly, or `https://www.caspeco.com` (or a www Preview) to test through the proxy. On Windows use Git Bash for the curl examples, or `curl.exe` in PowerShell with the quoting adjusted.
 
 ```bash
-BASE=https://<preview-host>        # or http://localhost:3000, or https://www.caspeco.com
+BASE=http://localhost:3000        # or <AGENT_ORIGIN>, or https://www.caspeco.com
 ```
 
 ## 1. Local test
 
-Caspeco's repo is not needed to test the package. The package was verified in a scaffold that mimics the site:
-
-1. Create a Next.js app (`create-next-app`, App Router, TypeScript) at 15.5.x or 16.x.
-2. Copy `caspeco-api/app`, `caspeco-api/lib`, `caspeco-api/agent-data` in as siblings; run `npm install --save-exact mcp-handler@2.4.0 @modelcontextprotocol/server@2.4.0 zod@4.6.7`.
-3. Add what Caspeco's app provides: an `app/[lang]/layout.tsx` (with `<html lang>`, validates `lang`), `app/[lang]/[slug]/page.tsx` and `[...rest]`, and a `middleware.ts` (Next 15) or `proxy.ts` (Next 16) that rewrites non-prefixed paths to `/sv/...` but returns `NextResponse.next()` when `isAgentPath()` is true (patch 1).
-4. Static `public/robots.txt` and `public/sitemap.xml` if you want the smoke test's two checks to pass (Caspeco serves its own).
-5. `npx tsc --noEmit`, `npx next build`, `npx next start -p 3000`, then:
+The app in `caspeco-api/` is standalone, so nothing from Caspeco's repository is needed.
 
 ```bash
-node tools/smoke-test.mjs --base-url http://localhost:3000
+cd caspeco-api
+npm ci
+npm test            # next typegen + tsc --noEmit, then validate-package --strict (offline); expect 0 errors, 0 warnings
+npm run build       # next build; 19 static pages, the six /[lang]/agent pages prerendered
+npm start           # http://localhost:3000   (npm run dev for development)
 ```
 
-Leave `AGENT_LEADS_*` unset locally: the demo endpoint answers 503 `not_configured` (expected) and the rest works. Copy `caspeco-api/.env.example` to `.env.local` to try the lead path against a WordPress test site.
+Then, from the repository root:
 
-Next 16 `next build` rewrites `tsconfig.json` (`jsx: react-jsx`, extra `include`); harmless.
+```bash
+node tools/smoke-test.mjs --mode agent --base-url http://localhost:3000
+node tools/validate-package.mjs --strict --base-url http://localhost:3000
+```
+
+Leave `AGENT_LEADS_*` unset locally: the demo endpoint answers 503 `not_configured` (expected) and the rest works. Copy `caspeco-api/.env.example` to `caspeco-api/.env.local` to try the lead path against a WordPress test site. `npm run smoke -- ...` and `npm run validate` run the same tools from `caspeco-api/`.
+
+`next build` may rewrite `tsconfig.json` (`jsx: react-jsx`, extra `include`); harmless. Node 22.x for the app, Node 20+ for the tools.
+
+### Testing the main-site side (simulated www)
+
+The proxy setup (main-site middleware passthrough, `beforeFiles` rewrites, `/agent-static`) cannot be tested with the agent app alone. The conversion was verified with a throwaway local Next.js 16.4.6 app that acts as "www": a Caspeco-like `proxy.ts` (locale rewrite to `/sv/...`, `/sv/*` 301), the kit's `isAgentPath()`, `next.config` `rewrites: { beforeFiles: agentRewrites('http://localhost:3917') }` and fake pages, robots and sitemap. It is not shipped. To repeat it, build such an app with the kit file from `caspeco-site/`, run the agent app on one port and the simulator on another, then:
+
+```bash
+node tools/smoke-test.mjs --mode site --base-url http://localhost:3918 --agent-origin http://localhost:3917 --allow-lead-test
+node tools/validate-package.mjs --strict --base-url http://localhost:3918
+```
+
+Against the real main site (Preview or production) use `--mode site --base-url <www URL> --agent-origin <AGENT_ORIGIN>`.
 
 ## 2. Smoke test
 
@@ -30,18 +46,25 @@ Next 16 `next build` rewrites `tsconfig.json` (`jsx: react-jsx`, extra `include`
 
 | Runner | Command |
 |---|---|
-| Node (any OS) | `node tools/smoke-test.mjs --base-url $BASE` |
-| sh / Git Bash | `tools/smoke-test.sh --base-url $BASE` |
-| PowerShell | `.\tools\smoke-test.ps1 -BaseUrl $BASE` |
+| Node (any OS) | `node tools/smoke-test.mjs --mode agent --base-url $BASE` |
+| sh / Git Bash | `tools/smoke-test.sh --mode agent --base-url $BASE` (passes all arguments through) |
+| PowerShell | `.\tools\smoke-test.ps1 -Mode agent -BaseUrl $BASE` |
+| npm (from `caspeco-api/`) | `npm run smoke -- --mode agent --base-url $BASE` |
 
-Flags (`.mjs`; the wrappers pass `--base-url` and `--allow-lead-test`, the PowerShell wrapper uses `-BaseUrl` and `-AllowLeadTest`):
+Flags (`.mjs`; the PowerShell wrapper uses `-BaseUrl`, `-Mode`, `-AgentOrigin`, `-AllowLeadTest`, `-Timeout`, `-VerboseOutput`):
 
 | Flag | Meaning |
 |---|---|
 | `--base-url URL` | Target (default `http://localhost:3000`) |
+| `--mode agent\|site` | `agent`: the standalone agent app is tested directly (its own deployment or `npm start`). `site`: www.caspeco.com (or a main-site simulator) proxying to the agent app. Default: `site` when the base origin is `https://www.caspeco.com`, otherwise `agent` |
+| `--agent-origin URL` | Origin of the agent deployment behind the proxy. Optional. That string must not appear in discovery bodies, agent HTML or `Location` headers (host-leak check) |
 | `--allow-lead-test` | Also sends **one real** demo request with test data. Without it no request that could create a lead is ever sent |
 | `--timeout ms` | Per-request timeout (default 20000) |
 | `--verbose` | Print detail for passing checks |
+
+**What differs by mode.** Agent mode skips `/sitemap.xml` (the agent project has none, by design: reported as skip), requires `Disallow: /` in `/robots.txt` and requires an unknown page to answer **404** (a failure otherwise). Site mode checks `/robots.txt` and `/sitemap.xml` of the main site, and an unknown page that is not 404 is only a warning (the main site's own soft 404 is patch 3).
+
+**Checks in both modes (new in 1.0.0).** The six agent pages have `<html lang="<BCP 47>">` (`sv-SE`, `en`, `nb-NO`, `fr-FR`, `fr-BE`, `nl`) and `<link rel="ard">`; `/sv/agent` answers 301 with a `Location` ending in `/agent`; the first `/agent-static/_next/...` asset in the `/agent` HTML returns 200; host-leak checks: no `*.vercel.app`, no `--agent-origin` string and, in agent mode, no base-origin string in the discovery bodies, the agent HTML or any `Location` header.
 
 With `--allow-lead-test` expect `real submission accepted` (202, `caspeco-lead-YYYY-XXXXXXXX`), or `503 not_configured` before WordPress is set up. Point the environment at a **test recipient** first.
 
@@ -63,9 +86,28 @@ Checks added in this version:
 
 `smoke-test.ps1` and `smoke-test.sh` only delegate to `smoke-test.mjs`, so all three run the same checks.
 
-Last verified run (2026-12-07, after the second-review fixes): 71/71 checks passed (0 warn, 0 skip) with `--allow-lead-test` on Next 16.4.6 in the scaffold, against an https mock WordPress that verifies the HMAC. (Previous run, 2026-12-04: 65/65 on Next 15.5.29 and 16.4.6.)
+Last verified runs (2026-12-08, standalone conversion, see section 2a): agent mode 74 pass, 0 fail, 0 warn, 1 skip; site mode through a simulated www 75 pass, 0 fail. Earlier: 2026-12-07 71/71 in the old scaffold; 2026-12-04 65/65 on Next 15.5.29 and 16.4.6.
 
 A second run with `--allow-lead-test` within 10 minutes still passes, but its real submission is answered from the Next.js dedupe (same lead id as the first run, nothing forwarded): see section 5.
+
+## 2a. Verification record: standalone conversion (2026-12-08)
+
+Run on a fresh copy made from `git ls-files` (no local files, no `node_modules`), Windows, Node 22, with a mock WordPress that verifies the HMAC.
+
+| Step | Result |
+|---|---|
+| `npm ci` in `caspeco-api/` | clean; one zod version (4.6.7) |
+| `npm audit --omit=dev` | 0 vulnerabilities |
+| `npm test` (`next typegen`, `tsc --noEmit`, `validate-package --strict`) | pass, 0 errors, 0 warnings |
+| `next build` | Next.js 16.4.6, no warnings; 19 static pages; the six `/[lang]/agent` pages are SSG |
+| Smoke, agent mode: `--mode agent --base-url http://localhost:3917 --allow-lead-test` | **74 pass, 0 fail, 0 warn, 1 skip** (the skip is `/sitemap.xml`, by design) |
+| `validate-package --strict --base-url http://localhost:3917` | 0 errors, 0 warnings; 12 of 12 JSON-LD nodes equal to `caspeco-site/site-jsonld.json` |
+| Simulated www (local Next.js 16.4.6 app with a Caspeco-like `proxy.ts`, the kit's `isAgentPath()` and `beforeFiles` `agentRewrites()`), smoke, site mode: `--mode site --base-url http://localhost:3918 --agent-origin http://localhost:3917 --allow-lead-test` | **75 pass, 0 fail** |
+| `validate-package --strict --base-url http://localhost:3918` (through the proxy) | 0 errors, 0 warnings |
+| Diagnostics headers (`GET /mcp`) | `X-Agent-*` headers only with the correct token; none without or with a wrong token |
+| `AGENT_CLIENT_IP_HEADER=x-real-ip` | only that header decides the client IP |
+
+Next.js 15 is no longer tested for the app (pinned 16.4.6). Not tested: a real Vercel deployment, the real main site, a real WordPress and the Upstash path against a live store (checks L1 to L3 in DEPLOYMENT.md cover these).
 
 ## 3. validate-package
 
@@ -79,11 +121,24 @@ node tools/validate-package.mjs --check-live              # HEAD-check external 
 node tools/validate-package.mjs --nextjs-dir <path> --data-dir <path> --quiet
 ```
 
-The OpenAPI check also **cross-checks the handlers**: every documented query parameter must be read by its route handler (a parameter that is documented but never read is an error), and the summary counts how many parameters were matched. A warning is raised when two different ids share an identical description (a copy-paste sign). If `static/.well-known/ard.json` exists, the validator checks that it is a well-formed ARD manifest (each entry has a `urn:air:www.caspeco.com:` identifier, `displayName`, `type` and exactly one of `url`/`data`) and warns when its `updatedAt` is not `DATASET.dateModified`; with `--base-url` it also warns when the copy differs from the served `/.well-known/ard.json`. `agent-data/meta.json` no longer exists and is not checked; the dataset date and version come from `DATASET` in `lib/agent/config.ts`.
+Besides the data checks it validates the standalone app (skipped when `caspeco-api/package.json` or `caspeco-site/` is absent): `caspeco-api/package.json` has exact pins (no `^` or `~`), no `@modelcontextprotocol/sdk`, `engines.node` and the `test`, `build` and `start` scripts; `caspeco-api/public` holds none of `llms.txt`, `ai.txt`, `api-catalog.json`, `openapi.json`, `sitemap.xml` or `.well-known`; `caspeco-site/agent-proxy.mjs` exposes every expected rewrite source (including `/agent-static`) and `isAgentPath()` answers correctly; `caspeco-api/next.config.mjs` has the `/agent-static` `assetPrefix` and the `/sv/agent` redirect; every name in the `ENV` object of `lib/agent/config.ts` is in `.env.example`. With `--base-url` it also deep-equals `caspeco-site/site-jsonld.json` with the Organization and WebSite JSON-LD nodes on the six agent pages (a missing file is a warning, so an error with `--strict`).
+
+The OpenAPI check also **cross-checks the handlers**: every documented query parameter must be read by its route handler (a parameter that is documented but never read is an error), and the summary counts how many parameters were matched. A warning is raised when two different ids share an identical description (a copy-paste sign). `agent-data/meta.json` no longer exists and is not checked; the dataset date and version come from `DATASET` in `lib/agent/config.ts`.
 
 It also checks that the package-root reference copies `ai.txt`, `llms.txt` and `api-catalog.json` are byte-identical to the copies in `preview/` and, with `--base-url`, to the served `/ai.txt`, `/llms.txt` and `/api-catalog.json`.
 
-Exit 0 = no errors, 1 = errors, 2 = bad usage. Current state: 0 errors, 0 warnings (confirmed in the final build on 2026-12-04, also with `--base-url`). Use `--nextjs-dir src` style paths when the files live under the repo's `src/`.
+Exit 0 = no errors, 1 = errors, 2 = bad usage. Current state: 0 errors, 0 warnings (2026-12-08, offline and with `--base-url`, also through the simulated www). `npm test` runs it offline with `--strict`.
+
+## 3a. export-site-jsonld
+
+`tools/export-site-jsonld.mjs` writes `caspeco-site/site-jsonld.json`: the Organization and WebSite JSON-LD nodes of each language, taken from the running agent pages (the single source; the main site embeds the file, patch 10). Run it whenever `agent-data/company.json` changes, then commit the file.
+
+```bash
+node tools/export-site-jsonld.mjs --base-url http://localhost:3000     # default --out ../caspeco-site/site-jsonld.json
+node tools/validate-package.mjs --strict --base-url http://localhost:3000   # fails when the file and the pages differ
+```
+
+The output has no timestamp, so re-running on unchanged data rewrites an identical file.
 
 ## 4. curl: discovery and API
 
@@ -130,7 +185,7 @@ curl -s -o /dev/null -w '%{http_code} %{redirect_url}\n' "$BASE/sv/agent"      #
 curl -s "$BASE/frbg/agent" | grep -oE '<html[^>]*lang="[^"]*"|hreflang="[^"]*"' | sort -u
 ```
 
-Notes: `/agent/v1` (no `index.json`) is an agent path; `app/agent/v1/route.ts` answers it with a 308 to `/agent/v1/index.json`. Unknown `lang` values return 400, never a silent fallback; `lang` accepts the six languages or `all` (the `LangOrAll` enum in the OpenAPI spec). 4xx error responses are cached `public, s-maxage=60`; 5xx are `no-store`:
+Notes: through www, `/agent/v1` (no `index.json`) is an agent path (proxied); `app/agent/v1/route.ts` answers it with a 308 to `/agent/v1/index.json`. Unknown `lang` values return 400, never a silent fallback; `lang` accepts the six languages or `all` (the `LangOrAll` enum in the OpenAPI spec). 4xx error responses are cached `public, s-maxage=60`; 5xx are `no-store`:
 
 ```bash
 curl -sI "$BASE/agent/v1/products.json?lang=de" | grep -i '^cache-control'      # public, s-maxage=60
@@ -263,7 +318,7 @@ The test email button on the plugin settings page checks mail delivery alone.
 curl -s "$BASE/.well-known/ard.json" | node -e "const j=JSON.parse(require('fs').readFileSync(0,'utf8'));console.log(Object.keys(j))"
 curl -sI "$BASE/.well-known/ard.json" | grep -i '^content-type'
 curl -s "$BASE/.well-known/ard.json" | head -c 1                              # must print {  (the old failure was an HTML page starting with <)
-curl -s "$BASE/" | grep -oE '<link rel="ard"[^>]*>'      # after patch 5
+curl -s "$BASE/agent" | grep -oE '<link rel="ard"[^>]*>'      # agent pages carry it themselves; main-site pages after patch 5
 
 # OpenAPI 3.1 (route files are checked against openapi.json by validate-package)
 curl -s "$BASE/openapi.json" -o /tmp/openapi.json
@@ -283,4 +338,4 @@ Pre-launch, `preview/*.json` and `preview/*.txt` are local renders of these same
 
 ## 10. Checks from the patch guide
 
-Each patch in `docs/CHANGES-TO-EXISTING-CODE.md` ends with a Verify block: passthrough (1), llms.txt (2), real 404 status (3, run with a Googlebot user agent too), Firewall (4, five invalid POSTs then 429), `<link>` tags (5), robots.txt counts (6: 9 `Content-Signal` lines, 24 `User-agent` lines, one `Disallow: /` group for the 8 training crawlers), FAQ answers in HTML (7), hreflang (8). Run them against the Preview before promoting.
+Each patch in `docs/CHANGES-TO-EXISTING-CODE.md` ends with a Verify block: rewrites (0), passthrough (1), llms.txt (2), real 404 status (3, run with a Googlebot user agent too), Firewall (4, five invalid POSTs then 429), `<link>` tags (5), robots.txt counts (6: 9 `Content-Signal` lines, 24 `User-agent` lines, one `Disallow: /` group for the 8 training crawlers), FAQ answers in HTML (7), hreflang (8). Run them against the Preview before promoting.

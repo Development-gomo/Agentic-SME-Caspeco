@@ -161,3 +161,44 @@ The package layout now mirrors the GO MO runbook's file set. No code or data cha
 | Paths updated | README (new "Package layout" section), DEPLOYMENT-CHECKLIST, ARCHITECTURE, CHANGES-TO-EXISTING-CODE, DATA-MAINTENANCE, TESTING, static/README, preview/README, `tools/refresh-agent-data.mjs`, `tools/validate-package.mjs`, and comments in `lib/agent/config.ts`, `app/[lang]/agent/page.tsx`, `app/[lang]/agent/README.md`. Entries above this section keep their original paths. |
 | Validator | Default app folder is now `caspeco-api/` (flag `--nextjs-dir` unchanged). New `reference` check: the three root copies must match `preview/`, carry `DATASET.dateModified`, and (with `--base-url`) match the served files. |
 | Re-test | Fresh `npm ci` scaffolds on Next.js 16.4.6 and 15.5.29: `tsc --noEmit` and `next build` clean; smoke tests **71/71** on both with `--allow-lead-test`; `validate-package --strict` PASS 0/0 offline and with `--base-url`. |
+
+## Standalone conversion (2026-12-08)
+
+The package changed from "copy files into Caspeco's Next.js repository and apply patches" to a standalone Next.js 16 app, version 1.0.0. `caspeco-api/` is the app and the Vercel Root Directory of the new project `caspeco-agent`; www.caspeco.com proxies the agent paths to it with `beforeFiles` rewrites, so every public URL stays `https://www.caspeco.com/...`. Agent data, text routes and JSON API contracts did not change: the root reference copies and all `preview/` files except the six agent pages are byte-identical.
+
+### What changed
+
+| Area | Change |
+|---|---|
+| App | `caspeco-api/` got its own `package.json` (exact pins, Node 22.x, scripts `dev`, `build`, `start`, `typecheck`, `test`, `validate`, `smoke`), regenerated `package-lock.json`, `tsconfig.json`, `next.config.mjs` (`assetPrefix` `/agent-static`, `/sv/agent` 301, `/agent` to `/sv/agent` rewrite, `Link` header on the six agent pages), `app/layout.tsx`, `app/[lang]/layout.tsx` (`<html lang>`, four discovery `<link>` tags, `<main>`), `app/not-found.tsx` and `public/robots.txt` (`Disallow: /`) |
+| Client IP | `AGENT_CLIENT_IP_HEADER` (optional), `x-vercel-forwarded-for` first on Vercel, IP validation; MCP tool code reuses `clientIp()` |
+| Diagnostics | `AGENT_DIAGNOSTICS_TOKEN` (optional, 32+ characters): `X-Agent-Client-IP`, `X-Agent-Client-IP-Source`, `X-Agent-Diag-Headers` on `GET /mcp`; timing-safe compare, never logged |
+| Main site | New kit `caspeco-site/` (`agent-proxy.mjs`, generated `site-jsonld.json`, README); new patch 0 (rewrites); patches 1, 2, 4, 5, 9, 10, 11 rewritten; snippets no longer import `@/lib/agent/*`; `AGENT_ORIGIN` is the only new main-site variable |
+| Tools | Smoke test `--mode agent\|site` and `--agent-origin` (new checks: `<html lang>`, `rel="ard"`, `/sv/agent` 301, `/agent-static` asset, host leaks); validator checks for the standalone app and for `site-jsonld.json`; new `tools/export-site-jsonld.mjs` |
+| Docs | New `DEPLOYMENT.md` and `CHANGELOG.md`; README, ARCHITECTURE, TESTING, DATA-MAINTENANCE, SECURITY-AND-PRIVACY, DEPENDENCIES, the agent page README, `preview/README.md` and the kit README updated; `preview/agent-page-*.html` re-rendered |
+| Removed | `lib/agent/passthrough.ts`, `static/`, `DEPLOYMENT-CHECKLIST.md` (merged into `DEPLOYMENT.md`), the copy-in and Next.js 15 install path |
+
+### Decisions
+
+| ID | Decision | Reason |
+|---|---|---|
+| D1 | Layout (b): `caspeco-api/` is the app and the Vercel Root Directory; the rest of the repository stays beside it | Keeps the runbook file set and paths; Vercel needs no custom build setup; tools and docs stay out of the build |
+| D4 | Next.js 15 is dropped for the app; Next.js is pinned to 16.4.6 | The app no longer shares a Next version with the main site. The main site may still run `middleware.ts` (15) or `proxy.ts` (16); the kit works in both |
+| D5 | Client IP behind the proxy is configurable and verifiable: `AGENT_CLIENT_IP_HEADER` plus a diagnostics token for a one-time check (L2 in `DEPLOYMENT.md`) | The agent app sits behind a rewrite; which header carries the visitor's IP cannot be known without testing on the real setup. Fallback R2 (middleware proxy with client-IP and shared-secret headers) is documented, not built |
+
+### Verification (2026-12-08, fresh `git ls-files` copy)
+
+| Check | Result |
+|---|---|
+| `npm ci` | clean; one zod version (4.6.7) |
+| `npm audit --omit=dev` | 0 vulnerabilities |
+| `npm test` (`next typegen`, `tsc --noEmit`, `validate-package --strict`) | pass, 0 errors, 0 warnings |
+| `next build` | Next.js 16.4.6, no warnings; 19 static pages; the six `/[lang]/agent` pages SSG |
+| Smoke, agent mode, `--base-url http://localhost:3917 --allow-lead-test` | 74 pass, 0 fail, 0 warn, 1 skip (`/sitemap.xml`, by design) |
+| `validate-package --strict --base-url http://localhost:3917` | 0 errors, 0 warnings; 12 of 12 JSON-LD nodes equal |
+| Simulated www (local Next.js 16.4.6 app with a Caspeco-like `proxy.ts`, the kit's `isAgentPath()` and `beforeFiles` rewrites), smoke, site mode, `--agent-origin` | 75 pass, 0 fail |
+| `validate-package --strict` through the simulated www (port 3918) | 0 errors, 0 warnings |
+| Diagnostics headers | present only with the correct token |
+| `AGENT_CLIENT_IP_HEADER=x-real-ip` | only that header decides the client IP |
+
+Not verified: a real Vercel deployment, the real main site, a real WordPress and the Upstash path against a live store. Checks L1 to L3 in `DEPLOYMENT.md` cover the real client IP, the shared store and the WordPress path before leads are switched on.

@@ -1,32 +1,147 @@
 # Changes to Caspeco's existing code
 
-Patches that Caspeco's developers apply to the **existing** Next.js app (and to WordPress content and Vercel settings) so the agentic web package works and the issues found in the 2026-12-02 audit are fixed.
+Patches that Caspeco's developers apply to the **existing** main site, www.caspeco.com (its Next.js app, WordPress content and Vercel settings), so the agent layer is reachable under www.caspeco.com and the issues found in the 2026-12-02 audit are fixed.
+
+The agent layer itself is **not** copied into Caspeco's repository. It is a standalone Next.js app (`caspeco-api/`, Vercel project `caspeco-agent`, see [../DEPLOYMENT.md](../DEPLOYMENT.md)). The main site proxies the agent paths to it with `beforeFiles` rewrites (patch 0), so every public URL stays `https://www.caspeco.com/...`. Nothing from `caspeco-api/` is imported by the main site: the only file Caspeco copies in is the zero-import kit `caspeco-site/agent-proxy.mjs` (plus the generated `caspeco-site/site-jsonld.json` for patch 10); see [../caspeco-site/README.md](../caspeco-site/README.md). Every snippet below is self-contained.
 
 We have no access to the Caspeco repository. File names below are inferred from live evidence (`X-Matched-Path`, `X-Nextjs-Rewritten-Path`, RSC payloads, HTML). Where a file name is a guess it says "likely". Evidence for every item is in [AUDIT-FINDINGS-2026-12-02.md](AUDIT-FINDINGS-2026-12-02.md); the request flow is in [ARCHITECTURE.md](ARCHITECTURE.md).
 
-Code targets **App Router on Next.js 15.5 and 16.x** (async `params`). Import paths use `@/` for the project root; change them if the app has no `@/*` alias or uses `src/`.
+Code targets the main site's **App Router on Next.js 15.5 and 16.x** (async `params`; `middleware.ts` on Next 15, `proxy.ts` on Next 16). Snippets assume the kit is copied to `lib/agent-proxy.mjs` at the project root and import it with a relative path; adjust the path if the app uses `src/` or prefers its `@/*` alias.
 
 ## Summary
 
 | # | Priority | Change | Area |
 |---|---|---|---|
+| 0 | **Blocker** | `beforeFiles` rewrites of the agent paths to the agent project (`agentRewrites()` from the kit) | `next.config.*` |
 | 1 | **Blocker** | Middleware/proxy: let agent paths through with `isAgentPath()`, stop rewriting file-like paths to `/sv` | `middleware.ts` / `proxy.ts` |
-| 2 | **Blocker** | Delete `public/llms.txt` | `public/` |
+| 2 | Cleanup | Delete `public/llms.txt` (shadowed by the patch 0 rewrite, never served) | `public/` |
 | 3 | High | Real 404 status (today: 200 + noindex soft 404) | `app/[lang]/…` pages, `loading.tsx`, layout |
-| 4 | High | Vercel Firewall: bypass bot challenges for agent paths, rate-limit demo POST | Vercel dashboard |
-| 5 | High | Discovery `<link>` tags in the root layout (`ard`, `api-catalog`, `service-desc`, llms.txt) | `app/[lang]/layout.tsx` |
+| 4 | High | Vercel Firewall on two projects: bypass bot challenges for agent paths, rate-limit demo POST | Vercel dashboard (www and `caspeco-agent`) |
+| 5 | High | Discovery `<link>` tags in the main site's root layout (`ard`, `api-catalog`, `service-desc`, llms.txt); site-wide `Link` header must skip agent paths | `app/[lang]/layout.tsx`, `next.config` `headers()` |
 | 6 | High | robots.txt: `Disallow: /` for the training crawlers, `Content-Signal` (ai-train=no) and `Disallow: /api/` in every group, discovery comments, keep retrieval bots allowed | robots source file (`public/robots.txt` or a route handler) |
 | 7 | High | FAQ answers in the initial HTML; decode entities in FAQPage JSON-LD | FAQ component |
 | 8 | High | hreflang in `generateMetadata` + `xhtml:link` alternates in the sitemap | page metadata, `app/sitemap.ts` |
-| 9 | Medium | `<html lang>` as BCP 47 (`frbg` → `fr-BE`, `no` → `nb-NO`) | `app/[lang]/layout.tsx` |
-| 10 | Medium | Organization + WebSite JSON-LD in the layout, Article JSON-LD with dates | layout, article template |
+| 9 | Medium | `<html lang>` as BCP 47 (`frbg` → `fr-BE`, `no` → `nb-NO`) on the main site's pages | `app/[lang]/layout.tsx` |
+| 10 | Medium | Organization + WebSite JSON-LD in the layout (from `site-jsonld.json`), Article JSON-LD with dates | layout, article template |
 | 11 | Medium | Add the six `/agent` URLs to the sitemap | `app/sitemap.ts` |
 | 12 | Medium | Link developers.caspeco.se from the six Integrations pages | WordPress content / template |
 | 13 | Medium | Fix the `/integrations` 301 link, 8 broken switcher alternates, `-2`/`-2-2` duplicates | WordPress, `next.config` redirects |
 | 14 | Medium | SEO hygiene: 81 articles with several `<h1>`, 62 pages without meta description, `og:type` | article renderer, WP, metadata |
 | 15 | Optional | WebMCP tool for the demo request (unscored Lighthouse audits) | client component |
 
-Ship **1 and 2 in the same deploy as the package** (`caspeco-api/app/**`, `caspeco-api/lib/agent/**`, `caspeco-api/agent-data/**`). Without patch 1 no agent route is reachable; without patch 2 the build fails.
+Ship **0 and 1 together**, in the main site's first deploy after the agent project is live ([../DEPLOYMENT.md](../DEPLOYMENT.md), release steps). Without patch 0 no request reaches the agent project; without patch 1 the locale middleware rewrites the agent paths to `/sv/...` before the patch 0 rewrites can match.
+
+---
+
+## 0. BLOCKER: `beforeFiles` rewrites to the agent project
+
+### Why
+
+The agent layer runs as its own Vercel project, `caspeco-agent`. The main site forwards the agent paths to it with Next.js rewrites to an external origin (the multi-zones pattern). Browsers, agents and crawlers talk only to `https://www.caspeco.com`; the response comes from the agent project. `beforeFiles` rewrites run before `public/` files and before the main site's pages, so they win over a stale `public/llms.txt` and over the `[lang]/[slug]` catch-all pages.
+
+Next.js routing order: `headers` → `redirects` → middleware/proxy → **`beforeFiles` rewrites** → `public/` files and pages → `afterFiles` rewrites → dynamic routes → `fallback` rewrites. Middleware runs before the rewrites, hence patch 1.
+
+### Where
+
+- `lib/agent-proxy.mjs`: a copy of `caspeco-site/agent-proxy.mjs`, unchanged (zero imports; works in `next.config`, in `middleware.ts` on the Edge runtime and in `proxy.ts`).
+- `next.config.ts` / `next.config.mjs` / `next.config.js`: `rewrites()`.
+- Vercel, main project, all environments (Preview included): environment variable **`AGENT_ORIGIN`** = the agent project's **production** domain, never a preview deployment URL. `next.config` reads it at build time: redeploy the main site after changing it.
+
+### Proxied paths
+
+Every rule keeps the path: the destination is `AGENT_ORIGIN` + the same path.
+
+| Rewrite source | What it is |
+|---|---|
+| `/agent` | Swedish agent page (the agent project maps it to its own `/sv/agent`) |
+| `/:lang(en\|no\|fr\|frbg\|nl)/agent` | the five other agent pages |
+| `/agent/v1`, `/agent/v1/:path*` | JSON API (`GET /agent/v1` answers 308 to `/agent/v1/index.json`) |
+| `/mcp`, `/mcp/:path*` | MCP server |
+| `/llms.txt`, `/llms-full.txt`, `/ai.txt`, `/api-catalog.json`, `/openapi.json` | discovery files |
+| `/.well-known/ard.json`, `/.well-known/api-catalog`, `/.well-known/mcp/server-card.json` | the only three agent `/.well-known` paths |
+| `/agent-static/:path+` | the agent project's JS and CSS (its `assetPrefix`) |
+
+`agentRewrites()` returns exactly these 15 rules, in this order. Not proxied: `/sv/agent` (the main middleware 301-redirects it to `/agent`, like every `/sv/*` URL), `/robots.txt` and `/sitemap.xml` (main site, patches 6 and 11), any other `/.well-known/*` file, everything else.
+
+### Code
+
+```ts
+// next.config.ts (or .mjs), excerpt
+import { agentRewrites } from './lib/agent-proxy.mjs';
+
+const nextConfig = {
+  // ...existing config...
+  async rewrites() {
+    return {
+      beforeFiles: [
+        ...agentRewrites(),        // first; reads AGENT_ORIGIN
+        // ...existing beforeFiles rules, if any...
+      ],
+      afterFiles: [
+        // ...existing afterFiles rules...
+      ],
+      fallback: [
+        // ...existing fallback rules...
+      ],
+    };
+  },
+};
+
+export default nextConfig;
+```
+
+**If `rewrites()` returns an array today, convert it to the object form.** Next applies a plain array as `afterFiles`, so move every existing entry, unchanged and in the same order, into `afterFiles`; the site's own behaviour does not change. Before:
+
+```ts
+async rewrites() {
+  return [
+    { source: '/some-path', destination: '/other-path' },     // existing
+  ];
+}
+```
+
+After:
+
+```ts
+async rewrites() {
+  return {
+    beforeFiles: [...agentRewrites()],
+    afterFiles: [
+      { source: '/some-path', destination: '/other-path' },   // existing, unchanged
+    ],
+    fallback: [],
+  };
+}
+```
+
+Notes:
+
+- `agentRewrites(origin = AGENT_ORIGIN)` strips a trailing slash and throws on anything that is not a bare `http(s)://host[:port]` origin, so a bad `AGENT_ORIGIN` fails the main site's build, not production. Without the variable it falls back to the placeholder `https://caspeco-agent.vercel.app`; set the variable anyway (the real production domain is listed in the agent project under Settings > Domains).
+- Redirects run before rewrites. Check that no existing `redirects()` entry, `vercel.json` rule or `trailingSlash` setting of the main site touches the 15 sources above (confirm with Caspeco).
+- The kit is plain ESM. `next.config.mjs` imports it directly. A `next.config.ts` is compiled by Next and may load the `.mjs` file with `require()`, which Node supports from 20.19 and 22.12 on; Vercel's Node 22.x qualifies, older local Node versions may not.
+- Proxied responses keep the agent project's headers (`Cache-Control`, `Link`, CORS). The main project's CDN may cache proxied responses that are publicly cacheable: purge the main project's CDN cache after each agent release ([../DEPLOYMENT.md](../DEPLOYMENT.md)).
+
+### Verify
+
+```bash
+for p in /agent /en/agent /no/agent /fr/agent /frbg/agent /nl/agent \
+         /agent/v1/index.json /mcp /llms.txt /llms-full.txt /ai.txt /api-catalog.json /openapi.json \
+         /.well-known/ard.json /.well-known/api-catalog /.well-known/mcp/server-card.json; do
+  printf '%-36s ' "$p"; curl -s -o /dev/null -w '%{http_code} %{content_type}\n' "https://www.caspeco.com$p"
+done
+# Expect 200 everywhere: text/html for the six pages; text/plain, application/json, application/linkset+json,
+# application/vnd.oai.openapi+json or application/mcp-server-card+json for the rest.
+
+# The agent page's JS and CSS load through /agent-static:
+a=$(curl -s https://www.caspeco.com/agent | grep -oE '/agent-static/_next/static/[^"]+' | head -1)
+curl -s -o /dev/null -w '%{http_code}\n' "https://www.caspeco.com$a"                         # 200
+
+# The agent project's host never shows:
+curl -s https://www.caspeco.com/llms.txt | grep -c 'vercel.app'                              # 0
+curl -s -o /dev/null -w '%{http_code} %{redirect_url}\n' https://www.caspeco.com/agent/v1    # 308 https://www.caspeco.com/agent/v1/index.json
+```
+
+`node tools/smoke-test.mjs --mode site --base-url https://www.caspeco.com --agent-origin <AGENT_ORIGIN>` runs the full set, including the host-leak checks.
 
 ---
 
@@ -44,27 +159,32 @@ X-Matched-Path: /[lang]/[slug]/[...rest]
 X-Nextjs-Rewritten-Path: /sv/.well-known/ard.json
 ```
 
-Same for `/llms-full.txt`, `/ai.txt`, `/openapi.json`, `/api-catalog.json`, `/.well-known/api-catalog`, `/mcp`, `/agent/v1/index.json`, `/does-not-exist.json`, `/.env`, `/wp-login.php` (all 200 `text/html`). This is why PageSpeed's `ard-schema` audit fails ("Malformed JSON … Unexpected token '<'"). After the package is deployed, the same rewrite would hide every package route behind `/sv/...`.
+Same for `/llms-full.txt`, `/ai.txt`, `/openapi.json`, `/api-catalog.json`, `/.well-known/api-catalog`, `/mcp`, `/agent/v1/index.json`, `/does-not-exist.json`, `/.env`, `/wp-login.php` (all 200 `text/html`). This is why PageSpeed's `ard-schema` audit fails ("Malformed JSON … Unexpected token '<'").
+
+Middleware runs **before** `beforeFiles` rewrites. Without this patch the middleware would rewrite `/llms.txt` to `/sv/llms.txt` and `/agent` to `/sv/agent` first, no patch 0 rule would match, and the agent layer would stay hidden behind soft 404s.
 
 Only `/llms.txt`, `/robots.txt`, `/sitemap.xml` and `/api/*` escape the rewrite today.
 
 ### Where
 
-`middleware.ts` (Next 15) or `proxy.ts` (Next 16) at the project root or in `src/`. The helper is in the package: `caspeco-api/lib/agent/passthrough.ts` (re-exports the lists from `lib/agent/config.ts`).
+`middleware.ts` (Next 15) or `proxy.ts` (Next 16) at the project root or in `src/`. `isAgentPath()` comes from the kit copied in patch 0 (`lib/agent-proxy.mjs`).
 
 ### Paths that must pass through untouched
 
+`isAgentPath()` matches exactly the patch 0 rewrite sources, with the same rules as Next's rewrite matcher (case-insensitive, one optional trailing slash):
+
 | Kind | Paths |
 |---|---|
-| Exact | `/llms.txt`, `/llms-full.txt`, `/ai.txt`, `/openapi.json`, `/api-catalog.json`, `/.well-known/ard.json`, `/.well-known/api-catalog`, `/agent/v1`, `/agent/v1/`, `/mcp` |
+| Agent pages | `/agent`, `/en/agent`, `/no/agent`, `/fr/agent`, `/frbg/agent`, `/nl/agent` |
+| Exact | `/llms.txt`, `/llms-full.txt`, `/ai.txt`, `/openapi.json`, `/api-catalog.json`, `/.well-known/ard.json`, `/.well-known/api-catalog`, `/.well-known/mcp/server-card.json`, `/agent/v1`, `/mcp` |
 | Prefix `/agent/v1/` | `index.json`, `schema.json`, `company.json`, `products.json`, `products/{id}.json`, `solutions.json`, `industries.json`, `integrations.json`, `integrations/{id}.json`, `case-studies.json`, `case-studies/{id}.json`, `articles.json`, `faq.json`, `support.json`, `pages.json`, `search.json`, `demo-request.json` (POST) |
 | Prefix `/mcp/` | any future path below `/mcp/` (the MCP server itself is the exact path `/mcp`) |
-| Prefix `/.well-known/mcp/` | `/.well-known/mcp/server-card.json` |
+| Prefix `/agent-static/` | the agent project's JS and CSS (`/agent-static/_next/static/...`) |
 | Already bypassed, keep as is | `/robots.txt`, `/sitemap.xml`, `/api/*` |
 
-The broad `/.well-known/` prefix is **not** passed through any more (review finding R-24). Only the three agent paths bypass the middleware: `/.well-known/ard.json`, `/.well-known/api-catalog` and `/.well-known/mcp/*`. Anything else under `/.well-known/` (for example `apple-app-site-association`, `assetlinks.json`, `security.txt`) keeps going through Caspeco's existing middleware logic. List what the site serves there today before deploying (see DEPLOYMENT-CHECKLIST.md).
+The broad `/.well-known/` prefix is **not** passed through (review finding R-24). Only the three agent paths bypass the middleware: `/.well-known/ard.json`, `/.well-known/api-catalog` and `/.well-known/mcp/server-card.json`. Anything else under `/.well-known/` (for example `apple-app-site-association`, `assetlinks.json`, `security.txt`) keeps going through Caspeco's existing middleware logic. List what the site serves there today before deploying ([../DEPLOYMENT.md](../DEPLOYMENT.md), main-site changes).
 
-**Not** passed through: the agent pages `/agent`, `/en/agent`, `/no/agent`, `/fr/agent`, `/frbg/agent`, `/nl/agent`. They are normal localized pages: `/agent` must keep being rewritten to `/sv/agent` (served by `app/[lang]/agent/page.tsx`), and `/sv/agent` must keep 301-redirecting to `/agent` like every other `/sv/*` path.
+**Not** passed through: `/sv/agent`. It must keep 301-redirecting to `/agent` like every other `/sv/*` path (the agent project redirects it too, for requests that reach it directly). Lookalikes such as `/agentx`, `/en/agent/x`, `/mcpfoo`, `/agent-staticx` or `/.well-known/mcp/other.json` are not agent paths either and keep the normal handling.
 
 ### Code
 
@@ -74,7 +194,7 @@ Next 15, `middleware.ts`:
 
 ```ts
 import { NextResponse, type NextRequest } from 'next/server';
-import { isAgentPath } from '@/lib/agent/passthrough';
+import { isAgentPath } from './lib/agent-proxy.mjs';   // patch 0 kit (from src/: '../lib/agent-proxy.mjs')
 
 /**
  * Last path segment contains a dot: /foo.json, /.env, /wp-login.php, /favicon.ico.
@@ -86,21 +206,27 @@ const FILE_LIKE = /\/[^/]*\.[^/]*$/;
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
-  // 1. Agent layer (discovery files, the three agent /.well-known paths, /mcp, /agent/v1): never localize, never rewrite.
+  // 1. Agent layer (six agent pages, /agent/v1, /mcp, discovery files, the three agent /.well-known paths,
+  //    /agent-static/*): never localize, never rewrite. The patch 0 beforeFiles rewrite sends it to the agent project.
   if (isAgentPath(pathname)) return NextResponse.next();
 
   // 2. File-like paths: never rewrite to /sv/... (today they become 200 HTML soft 404s).
   if (FILE_LIKE.test(pathname)) return NextResponse.next();
 
-  // 3. ...existing logic, unchanged: redirect /sv/* -> /*, rewrite /* -> /sv/*, etc.
+  // 3. ...existing logic, unchanged: redirect /sv/* -> /* (so /sv/agent -> /agent), rewrite /* -> /sv/*, etc.
 }
 
-// Keep the existing `export const config = { matcher: ... }` unchanged.
+// Keep the existing `export const config = { matcher: ... }` (see the matcher note below).
 ```
 
 Next 16, `proxy.ts`: identical body; the file is `proxy.ts` and the export is `proxy`:
 
 ```ts
+import { NextResponse, type NextRequest } from 'next/server';
+import { isAgentPath } from './lib/agent-proxy.mjs';
+
+const FILE_LIKE = /\/[^/]*\.[^/]*$/;
+
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   if (isAgentPath(pathname)) return NextResponse.next();
@@ -111,18 +237,17 @@ export function proxy(request: NextRequest) {
 
 Notes:
 
-- `proxy.ts` runs on the Node.js runtime in Next 16. `isAgentPath()` has no dependencies and works in both runtimes.
-- `config.matcher`: leave it as it is. If the matcher already excludes some of these paths, the middleware simply does not run for them, which is also fine. If you prefer to exclude them in the matcher instead of in code, use a negative lookahead, for example
-  `'/((?!_next|agent/v1(?:/|$)|mcp(?:/|$)|\\.well-known/(?:ard\\.json|api-catalog|mcp/)|llms\\.txt|llms-full\\.txt|ai\\.txt|openapi\\.json|api-catalog\\.json).*)'`, but keep the `isAgentPath()` check as well: it is the documented contract and the package's smoke test relies on it.
+- `isAgentPath()` has no dependencies and works in both runtimes (`middleware.ts` runs on the Edge runtime in Next 15, `proxy.ts` on Node.js in Next 16). It does not read `AGENT_ORIGIN`.
+- **`config.matcher`: keep it broad**, as the kit README recommends. The `isAgentPath()` check in code is the contract: it covers all 15 rewrite sources, including the six agent pages and `/agent-static/`, and follows the kit when the kit changes. A typical matcher such as `'/((?!api|_next/static|_next/image|favicon.ico).*)'` is fine: `/agent-static/_next/...` does not start with `_next`, so the middleware runs and `isAgentPath()` lets it through. If the matcher already excludes some agent paths, the middleware simply does not run for them, which is also fine (the patch 0 rewrite still applies). Do not replace the code check with matcher exclusions; a hand-written lookahead easily misses the agent pages or `/agent-static/`, and it must never exclude `/sv/agent`, which needs the middleware's 301.
 - Patch 1 (FILE_LIKE) needs patch 3c (validate `lang` in the layout). Without it, `/does-not-exist.json` would reach `app/[lang]/page.tsx` with `lang = "does-not-exist.json"`.
-- `/agent/v1` and `/agent/v1/` are agent paths too. The package ships `app/agent/v1/route.ts`, which answers `GET /agent/v1` with a 308 redirect to `/agent/v1/index.json` (the linkset anchor). No `next.config` redirect is needed.
+- `/agent/v1` itself is an agent path. The agent project answers `GET /agent/v1` with a 308 redirect to `/agent/v1/index.json` (relative `Location`, so it stays on www.caspeco.com). No main-site redirect is needed.
 
 ### Verify
 
 ```bash
 for p in /llms.txt /llms-full.txt /ai.txt /openapi.json /api-catalog.json \
          /.well-known/api-catalog /.well-known/ard.json /.well-known/mcp/server-card.json \
-         /mcp /agent/v1 /agent/v1/index.json /agent/v1/schema.json \
+         /mcp /agent/v1/index.json /agent/v1/schema.json \
          /agent/v1/products.json /agent/v1/faq.json?lang=en; do
   printf '%-40s ' "$p"
   curl -s -o /dev/null -w '%{http_code} %{content_type}\n' "https://www.caspeco.com$p"
@@ -130,8 +255,8 @@ done
 # Expect 200 and text/plain, application/json, application/linkset+json,
 # application/vnd.oai.openapi+json or application/mcp-server-card+json. Never text/html.
 
-curl -sI https://www.caspeco.com/.well-known/ard.json | grep -iE '^(x-matched-path|x-nextjs-rewritten-path)'
-# Expect: X-Matched-Path: /.well-known/ard.json and NO X-Nextjs-Rewritten-Path header.
+curl -s https://www.caspeco.com/.well-known/ard.json | head -c 1; echo
+# Expect "{" (JSON from the agent project), not "<" (the main site's HTML soft 404).
 
 for p in /agent /en/agent /no/agent /fr/agent /frbg/agent /nl/agent; do
   printf '%-12s ' "$p"; curl -s -o /dev/null -w '%{http_code} %{content_type}\n' "https://www.caspeco.com$p"
@@ -146,15 +271,17 @@ curl -s -X POST https://www.caspeco.com/mcp \
 # Expect a JSON-RPC result listing 14 tools.
 ```
 
-The package's `tools/smoke-test.sh` / `smoke-test.ps1` run the full set.
+The package's `tools/smoke-test.sh` / `smoke-test.ps1` (`--mode site` / `-Mode site`) run the full set.
 
 ---
 
-## 2. BLOCKER: delete `public/llms.txt`
+## 2. CLEANUP: delete `public/llms.txt`
 
 ### Why
 
-`https://www.caspeco.com/llms.txt` is a static file today (67 lines, English links only, `X-Matched-Path: /llms.txt`, `Etag` from the static file). The package serves `/llms.txt` from `app/llms.txt/route.ts` (six languages, generated from `agent-data`). Next.js refuses to build when a `public/` file and an app route resolve to the same path ("Conflicting public and page file").
+`https://www.caspeco.com/llms.txt` is a static file today (67 lines, English links only, `X-Matched-Path: /llms.txt`, `Etag` from the static file). After patch 0 the agent project serves `/llms.txt` (six languages, generated from `agent-data`). `beforeFiles` rewrites run before `public/` files, so the old file is shadowed: it is never served while the rewrite exists, and it does not break the build (the route lives in the other project). Delete it so nobody edits a file that is not served.
+
+Recommended, not a blocker. For rollback: if the patch 0 rewrites are ever removed, `/llms.txt` answers 404 until the file is restored from git.
 
 ### Where
 
@@ -259,7 +386,11 @@ export default function NotFound() {
 ```tsx
 // app/[lang]/layout.tsx (excerpt)
 import { notFound } from 'next/navigation';
-import { isLang } from '@/lib/agent/i18n';   // accepts sv | en | no | fr | frbg | nl
+
+/** The site's six path codes (Swedish is the unprefixed root). */
+const LANGS = ['sv', 'en', 'no', 'fr', 'frbg', 'nl'] as const;
+type Lang = (typeof LANGS)[number];
+const isLang = (v: string): v is Lang => (LANGS as readonly string[]).includes(v);
 
 export default async function LangLayout({ children, params }: {
   children: React.ReactNode; params: Promise<{ lang: string }>;
@@ -270,7 +401,7 @@ export default async function LangLayout({ children, params }: {
 }
 ```
 
-Do **not** use `dynamicParams = false` in the `[lang]` layout for this: route segment config in a layout is inherited by child segments and would stop new WordPress slugs from rendering on demand. If `[lang]/layout.tsx` is the root layout (it renders `<html>`), a 404 thrown there is rendered by `app/global-not-found.tsx` (Next 16, or Next 15.4+ with `experimental.globalNotFound`); without that file Next shows its default 404 body. The **status is 404 in both cases**, which is what matters.
+Do **not** use `dynamicParams = false` in the `[lang]` layout for this: route segment config in a layout is inherited by child segments and would stop new WordPress slugs from rendering on demand. (The agent project's own `[lang]` layout does use it: that app has only the six agent pages.) If `[lang]/layout.tsx` is the root layout (it renders `<html>`), a 404 thrown there is rendered by `app/global-not-found.tsx` (Next 16, or Next 15.4+ with `experimental.globalNotFound`); without that file Next shows its default 404 body. The **status is 404 in both cases**, which is what matters.
 
 ### Verify
 
@@ -281,7 +412,7 @@ for p in /this-page-does-not-exist-xyz /en/this-page-does-not-exist-xyz /artikla
          /.well-known/does-not-exist /agent/v1/does-not-exist.json; do
   printf '%-45s ' "$p"; curl -s -o /dev/null -A 'Mozilla/5.0 (compatible; Googlebot/2.1)' -w '%{http_code}\n' "https://www.caspeco.com$p"
 done
-# Expect 404 for every line (the last one is the package's JSON 404 envelope).
+# Expect 404 for every line (the last one is the agent project's JSON 404 envelope, through patch 0).
 
 # Real pages must stay 200:
 for p in / /en /kontakt /en/contact-us /artiklar/hur-valjer-man-kassasystem /integrationer; do
@@ -290,19 +421,21 @@ for p in / /en /kontakt /en/contact-us /artiklar/hur-valjer-man-kassasystem /int
 
 ---
 
-## 4. HIGH: Vercel Firewall rules for the agent layer
+## 4. HIGH: Vercel Firewall rules for the agent layer (two projects)
 
 ### Why
 
 AI agents and MCP clients are not browsers: they cannot solve a JavaScript challenge. Today no challenge is active (`GPTBot`, `ClaudeBot`, `curl` and an empty user agent all get 200 on `/llms.txt`, no `x-vercel-mitigated` header). The risk is that someone later switches on Bot Protection "Challenge", the AI Bots managed ruleset or Attack Challenge Mode, which would silently cut off every agent. The new `POST /agent/v1/demo-request.json` also needs an edge rate limit in front of the application-level one.
 
+A request for an agent path passes **two** Vercel projects, each with its own Firewall: first the main project (www.caspeco.com), then, through the patch 0 rewrite, the agent project `caspeco-agent`. The main project sees the visitor's real IP, so the IP rate limits belong there. The agent project's own production domain can also be called directly; that bypasses the main project's Firewall. That path is covered by the agent app's own limits (shared across instances when Upstash/KV is set, [SECURITY-AND-PRIVACY.md](SECURITY-AND-PRIVACY.md) section 3) and, once proven safe, by IP rules on the agent project (below).
+
 Vercel evaluates the firewall in this order: system bypass, system mitigations, **Attack Challenge Mode**, IP blocks, **custom rules** (in list order), **managed rulesets** (Bot Protection, AI Bots, OWASP). A custom rule with action **Bypass** therefore exempts matching requests from the managed rulesets, but **not** from Attack Challenge Mode.
 
 ### Where
 
-Vercel dashboard → Project → Firewall → Configure (or `vercel firewall …` CLI). Custom rules cannot be expressed with `bypass` or `rate_limit` in `vercel.json` (it only supports `challenge` and `deny`), so use the dashboard, CLI or API. Publish after editing.
+Vercel dashboard → Project → Firewall → Configure (or `vercel firewall …` CLI), once in the **main project** and once in the **agent project**. Custom rules cannot be expressed with `bypass` or `rate_limit` in `vercel.json` (it only supports `challenge` and `deny`), so use the dashboard, CLI or API. Publish after editing.
 
-### Rules (in this order)
+### Main project (www.caspeco.com): rules in this order
 
 **Rule A: "Agent demo request rate limit"** (must come before rule B, because a Bypass rule stops further custom-rule evaluation)
 
@@ -315,6 +448,8 @@ Vercel dashboard → Project → Firewall → Configure (or `vercel firewall …
 
 | Condition |
 |---|
+| Request Path **equals** `/agent`, `/en/agent`, `/no/agent`, `/fr/agent`, `/frbg/agent`, `/nl/agent` |
+| Request Path **starts with** `/agent-static/` |
 | Request Path **starts with** `/agent/v1/` |
 | Request Path **equals** `/mcp` |
 | Request Path **starts with** `/mcp/` |
@@ -329,7 +464,7 @@ Vercel dashboard → Project → Firewall → Configure (or `vercel firewall …
 - **Bot Protection**: Log or Challenge is fine for pages; rule B keeps the agent paths reachable.
 - **Attack Challenge Mode**: only during an actual attack, then switch it off again. While on, it challenges the agent endpoints too (it runs before custom rules).
 
-CLI sketch (check flag names with `vercel firewall rules add --help` for your CLI version; conditions use the JSON format shown in Vercel's docs):
+CLI sketch (run in the linked main project; check flag names with `vercel firewall rules add --help` for your CLI version; conditions use the JSON format shown in Vercel's docs):
 
 ```bash
 vercel firewall rules add --name "Agent demo request rate limit" \
@@ -338,6 +473,8 @@ vercel firewall rules add --name "Agent demo request rate limit" \
   --action rate_limit --rate-limit-window 60s --rate-limit-requests 5 \
   --rate-limit-keys ip --rate-limit-action deny
 vercel firewall rules add --name "Agent layer bypass" \
+  --condition '{"type":"path","op":"eq","value":"/agent"}' --or \
+  --condition '{"type":"path","op":"pre","value":"/agent-static/"}' --or \
   --condition '{"type":"path","op":"pre","value":"/agent/v1/"}' --or \
   --condition '{"type":"path","op":"eq","value":"/mcp"}' --or \
   --condition '{"type":"path","op":"pre","value":"/mcp/"}' --or \
@@ -347,68 +484,80 @@ vercel firewall rules add --name "Agent layer bypass" \
 vercel firewall publish
 ```
 
+(The sketch shows one condition per kind; add the other paths from the rule B table the same way.)
+
+### Agent project (`caspeco-agent`)
+
+| Setting | Value |
+|---|---|
+| Bot Protection | **Off** or **Log**. Every proxied request arrives here from the main project; a challenge would cut off every agent |
+| AI Bots managed ruleset | **Off** or **Log** |
+| Attack Challenge Mode | only during an actual attack |
+| IP rate-limit rules | **None at first.** Only after check L2 ([../DEPLOYMENT.md](../DEPLOYMENT.md)) has shown that the agent project sees the real client IP, add rules mirroring rule A and optional rule C (same paths, same numbers, key IP). Without that proof an IP rule may count the main project's proxy address and throttle all visitors together |
+
 ### Verify
 
 ```bash
-# No challenge for non-browser clients:
-for ua in 'curl/8.0' 'python-requests/2.32' 'GPTBot/1.3' 'ClaudeBot/1.0' ''; do
-  curl -s -o /dev/null -A "$ua" -w "%{http_code} " https://www.caspeco.com/.well-known/ard.json
-  curl -sI -A "$ua" https://www.caspeco.com/.well-known/ard.json | grep -i '^x-vercel-mitigated' ; echo
+# No challenge for non-browser clients, through www and directly on the agent project:
+for host in https://www.caspeco.com "$AGENT_ORIGIN"; do
+  for ua in 'curl/8.0' 'python-requests/2.32' 'GPTBot/1.3' 'ClaudeBot/1.0' ''; do
+    curl -s -o /dev/null -A "$ua" -w "%{http_code} " "$host/.well-known/ard.json"
+    curl -sI -A "$ua" "$host/.well-known/ard.json" | grep -i '^x-vercel-mitigated' ; echo
+  done
 done
 # Expect 200 and no x-vercel-mitigated header.
+curl -s -o /dev/null -A 'GPTBot/1.3' -w '%{http_code}\n' https://www.caspeco.com/en/agent    # 200
 
-# Rate limit (sends invalid bodies: no lead is created; expect 400/403 five times, then 429):
+# Rate limit on www (sends invalid bodies: no lead is created; expect 400/403 five times, then 429):
 for i in 1 2 3 4 5 6; do
   curl -s -o /dev/null -w '%{http_code}\n' -X POST https://www.caspeco.com/agent/v1/demo-request.json \
     -H 'Content-Type: application/json' -d '{}'
 done
 ```
 
+`$AGENT_ORIGIN` is the agent project's production domain (the value set on the main project).
+
 ---
 
-## 5. HIGH: discovery `<link>` tags in the root layout
+## 5. HIGH: discovery `<link>` tags in the main site's root layout
 
 ### Why
 
 The home page `<head>` has only `<link rel="canonical">`. Lighthouse's `ard-schema` audit looks for `/.well-known/ard.json` **or** `<link rel="ard">`; agents and RFC 9727 clients look for `rel="api-catalog"`; `rel="service-desc"` points to the OpenAPI description; `rel="alternate" type="text/plain"` advertises llms.txt. The site already sends an HTTP `Link` header with `rel="sitemap"` and `rel="robots"` on HTML pages (probably `next.config` `headers()`), so the pattern exists.
 
+The six agent pages already carry the same four tags (from the agent project's own `app/[lang]/layout.tsx`) and a matching `Link` header (from its `next.config.mjs`). This patch covers every other page of the main site.
+
 ### Where
 
-The root layout: `app/[lang]/layout.tsx` (it renders `<html lang>`, which varies per language, so it is the root layout). If the app also has `app/layout.tsx`, put the tags there.
+The main site's root layout: `app/[lang]/layout.tsx` (it renders `<html lang>`, which varies per language, so it is the root layout). If the app also has `app/layout.tsx`, put the tags there.
 
 ### Code
 
-Use JSX `<link>` elements, not the Metadata API: `metadata.alternates` set by a page **replaces** the layout's `alternates` object, so a layout-level `alternates.types` would disappear on every page that sets a canonical.
+Use JSX `<link>` elements, not the Metadata API: `metadata.alternates` set by a page **replaces** the layout's `alternates` object, so a layout-level `alternates.types` would disappear on every page that sets a canonical. The URLs are literal: the main site imports nothing from the agent project.
 
 ```tsx
 // app/[lang]/layout.tsx (excerpt, together with patches 3c, 9 and 10)
-import { URLS, absUrl } from '@/lib/agent/config';
-
-// Do not import ARD_URL from lib/agent/ard.ts here: that module pulls in mcp-tools (zod, demo-request)
-// and would add them to every page bundle. config.ts has no dependencies.
-const ARD_URL = absUrl('/.well-known/ard.json');
-
-// inside the returned JSX:
 <html lang={/* patch 9 */}>
   <head>
-    <link rel="ard" href={ARD_URL} type="application/json" />
-    <link rel="api-catalog" href={URLS.wellKnownApiCatalog} type="application/linkset+json" />
-    <link rel="service-desc" href={URLS.openapi} type="application/vnd.oai.openapi+json;version=3.1" />
-    <link rel="alternate" type="text/plain" href={URLS.llmsTxt} title="llms.txt" />
+    <link rel="ard" href="https://www.caspeco.com/.well-known/ard.json" type="application/json" />
+    <link rel="api-catalog" href="https://www.caspeco.com/.well-known/api-catalog" type="application/linkset+json" />
+    <link rel="service-desc" href="https://www.caspeco.com/openapi.json" type="application/vnd.oai.openapi+json;version=3.1" />
+    <link rel="alternate" type="text/plain" href="https://www.caspeco.com/llms.txt" title="llms.txt" />
     {/* patch 10: Organization + WebSite JSON-LD */}
   </head>
   <body>{children}</body>
 </html>
 ```
 
-Optional, the same for HTTP clients that do not parse HTML: extend the existing `Link` header in `next.config` `headers()` (keep the `sitemap` and `robots` entries that are already there):
+Optional, the same for HTTP clients that do not parse HTML: extend the existing `Link` header in `next.config` `headers()` (keep the `sitemap` and `robots` entries that are already there). `headers()` also applies to proxied responses, so the `source` **must exclude the agent paths**; otherwise the agent pages and API responses get a second `Link` header next to the agent project's own:
 
 ```ts
 // next.config.ts (excerpt)
 async headers() {
   return [
     {
-      source: '/((?!agent/v1/|mcp|\\.well-known/|_next/).*)',
+      // Every path except the agent layer (patch 0 sources), /.well-known/ and Next's own assets.
+      source: '/((?!agent(?:/|$)|agent-static/|(?:en|no|fr|frbg|nl)/agent/?$|mcp(?:/|$)|\\.well-known/|_next/|llms(?:-full)?\\.txt|ai\\.txt|openapi\\.json|api-catalog\\.json).*)',
       headers: [{
         key: 'Link',
         value: [
@@ -424,12 +573,15 @@ async headers() {
 }
 ```
 
+If the existing site-wide `Link` rule has a broader `source` today, narrow it the same way.
+
 ### Verify
 
 ```bash
 curl -s https://www.caspeco.com/ | grep -oE '<link rel="(ard|api-catalog|service-desc|alternate)"[^>]*>'
 curl -s https://www.caspeco.com/en/contact-us | grep -c 'rel="ard"'      # 1 on every page
 curl -sI https://www.caspeco.com/ | grep -i '^link'
+curl -sI https://www.caspeco.com/agent | grep -i '^link' | grep -c 'rel="sitemap"'   # 0 (only the agent project's Link)
 ```
 
 Then rerun PageSpeed Insights: Agentic Browsing should be 4/4 (`ard-schema` passes).
@@ -645,9 +797,17 @@ export function toPlainText(html: string): string {
 }
 ```
 
+```ts
+// lib/json-ld.ts — no dependencies (also used by patch 10)
+/** Serialise JSON-LD for an inline <script>: escapes "<" and U+2028/U+2029 so the payload can never close the tag. */
+export function jsonLdString(value: unknown): string {
+  return JSON.stringify(value).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
+}
+```
+
 ```tsx
 import { toPlainText } from '@/lib/decode-entities';
-import { jsonLdString } from '@/lib/agent/site-jsonld';   // package helper: escapes "<"
+import { jsonLdString } from '@/lib/json-ld';
 
 const faqLd = {
   '@context': 'https://schema.org',
@@ -699,11 +859,23 @@ Careful: pages also carry a second, generic `altLangUrls` that points every lang
 ### Code
 
 ```ts
-// lib/hreflang.ts
-import { absUrl } from '@/lib/agent/config';
-import { BCP47, isLang, localizePath, type Lang } from '@/lib/agent/i18n';
+// lib/hreflang.ts — no dependencies, nothing imported from the agent project
+const SITE_URL = 'https://www.caspeco.com';
+const LANGS = ['sv', 'en', 'no', 'fr', 'frbg', 'nl'] as const;
+export type Lang = (typeof LANGS)[number];
 
-const isHome = (l: Lang, path: string) => path === localizePath(l, '/');
+/** Path code -> BCP 47 tag (also for <html lang>, patch 9, and JSON-LD inLanguage, patch 10). */
+export const BCP47: Record<Lang, string> = {
+  sv: 'sv-SE', en: 'en', no: 'nb-NO', fr: 'fr-FR', frbg: 'fr-BE', nl: 'nl',
+};
+export const isLang = (v: unknown): v is Lang => typeof v === 'string' && (LANGS as readonly string[]).includes(v);
+
+/** '/en/about-us' -> 'https://www.caspeco.com/en/about-us'. */
+export const absUrl = (path: string) => `${SITE_URL}${path.startsWith('/') ? path : `/${path}`}`;
+
+/** Home path per language: '/' for sv (the unprefixed root), '/en', '/no', ... for the others. */
+const homePath = (l: Lang) => (l === 'sv' ? '/' : `/${l}`);
+const isHome = (l: Lang, path: string) => path === homePath(l);
 
 /**
  * hreflang map for Next's `alternates.languages`.
@@ -729,7 +901,8 @@ export function hreflangLanguages(
 ```
 
 ```ts
-// in generateMetadata (page), after the patch 3 lookup:
+// in generateMetadata (page), after the patch 3 lookup
+// (import { absUrl, hreflangLanguages, type Lang } from '@/lib/hreflang'):
 const path = /* public path of this page, e.g. '/en/about-us' or '/about-us' for sv */;
 const alt = await getAltLangUrls(lang, slug);   // the same cached function the header uses
 return {
@@ -785,6 +958,8 @@ curl -s https://www.caspeco.com/en/softpos | grep -c 'hreflang="nl" href="https:
 
 `<html lang>` uses the site's path codes: `sv`, `en`, `no`, `fr`, `frbg`, `nl`. `frbg` (54 pages) is not a valid language tag; screen readers, translation tools and Lighthouse `html-lang-valid` reject it. `no` is valid but `nb-NO` is more precise (the site is Bokmål).
 
+The agent pages already render BCP 47 tags (the agent project's own layout); this patch covers the main site's pages.
+
 ### Where
 
 `app/[lang]/layout.tsx`.
@@ -792,13 +967,17 @@ curl -s https://www.caspeco.com/en/softpos | grep -c 'hreflang="nl" href="https:
 ### Code
 
 ```tsx
-import { BCP47, isLang } from '@/lib/agent/i18n';
-// sv -> sv-SE, en -> en, no -> nb-NO, fr -> fr-FR, frbg -> fr-BE, nl -> nl
+// app/[lang]/layout.tsx (excerpt, with patch 3c; LANGS and isLang come from there)
+const BCP47: Record<Lang, string> = {
+  sv: 'sv-SE', en: 'en', no: 'nb-NO', fr: 'fr-FR', frbg: 'fr-BE', nl: 'nl',
+};
 
 const { lang } = await params;
 if (!isLang(lang)) notFound();          // patch 3c
 return <html lang={BCP47[lang]}> ... </html>;
 ```
+
+The same map is in `lib/hreflang.ts` (patch 8); if both patches are applied, import it from there instead of keeping two copies.
 
 Optional: `openGraph.locale` (`sv_SE`, `en_GB`/`en_US`, `nb_NO`, `fr_FR`, `fr_BE`, `nl_NL`) in the same layout's metadata.
 
@@ -820,32 +999,52 @@ The only structured data on the site is FAQPage (130 pages). There is no Organiz
 ### Where
 
 - `app/[lang]/layout.tsx` (Organization + WebSite, every page).
+- `lib/site-jsonld.json` (new): a copy of the package's `caspeco-site/site-jsonld.json`.
 - The article template (likely `app/[lang]/[slug]/[...rest]/page.tsx` when `slug` is `artiklar`/`articles`/`artikler`/`artikelen`).
 
 ### Code
 
-The package ships `lib/agent/site-jsonld.ts`. The agent page uses the same builders, so the site-wide JSON-LD and the agent page describe the same entities (`ORGANIZATION_ID`, `WEBSITE_ID`). Import it in the layout and render the graph:
+The six agent pages carry the Organization and WebSite nodes (`@id` `https://www.caspeco.com/#organization` and `https://www.caspeco.com/#website`), built in the agent project from `agent-data/company.json`. `caspeco-site/site-jsonld.json` is exported from those pages (`node tools/export-site-jsonld.mjs --base-url <agent or www origin>`), so the main site can embed exactly the same nodes without any agent code. Shape:
+
+```json
+{
+  "generatedFrom": "Organization and WebSite JSON-LD nodes of the agent pages /agent, /en/agent, ... (tools/export-site-jsonld.mjs)",
+  "languages": {
+    "sv": { "organization": { "@type": "Organization", "@id": "https://www.caspeco.com/#organization", "...": "..." },
+            "website":      { "@type": "WebSite",      "@id": "https://www.caspeco.com/#website",      "...": "..." } },
+    "en": { "organization": { "...": "..." }, "website": { "...": "..." } }
+  }
+}
+```
+
+One entry per site language (`sv`, `en`, `no`, `fr`, `frbg`, `nl`). The Organization's `description` is in that language; logo, `sameAs` profiles, headquarters address and the de-duplicated `ContactPoint`s (customer service, technical support, sales; 17 after de-duplication, down from 36) are the same in all.
 
 ```tsx
 // app/[lang]/layout.tsx (excerpt)
-import { buildSiteJsonLd, jsonLdString } from '@/lib/agent/site-jsonld';
+import siteJsonLd from '@/lib/site-jsonld.json';   // copy of caspeco-site/site-jsonld.json
+import { jsonLdString } from '@/lib/json-ld';       // patch 7 helper
 
-// in <head> (or at the end of <body>), `lang` is the layout's validated language:
-<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(buildSiteJsonLd(lang)) }} />
+// `lang` is the layout's validated language (patch 3c):
+const { organization, website } = siteJsonLd.languages[lang];
+const siteGraph = { '@context': 'https://schema.org', '@graph': [organization, website] };
+
+// in <head> (or at the end of <body>):
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(siteGraph) }} />
 ```
 
-`buildSiteJsonLd(lang = 'sv')` returns `{ '@context': 'https://schema.org', '@graph': [Organization, WebSite] }`. `buildOrganizationJsonLd(lang)` and `buildWebSiteJsonLd()` are exported separately if only one node is needed. The Organization carries the logo, `sameAs` profiles, the headquarters address and de-duplicated `ContactPoint`s (customer service, technical support, sales; 17 after de-duplication, down from 36).
-
-**Why this is safe for the layout (review finding R-07).** `site-jsonld.ts` imports only `agent-data/company.json`, `config`, `i18n` and `types`. It does not import `lib/agent/data.ts`, so the root layout no longer pulls the whole dataset (products, FAQ, articles and so on) into every page's server function. Do not replace it with `getCompany` from `data.ts`. If Caspeco prefers no dependency from the layout on `agent-data` at all, inline the same values.
+The file is static JSON bundled with the main site; the layout has no runtime dependency on the agent project. Re-copy it whenever the package re-exports it (it changes only when `agent-data/company.json` changes; see the monthly release in [../DEPLOYMENT.md](../DEPLOYMENT.md)). `node tools/validate-package.mjs --strict --base-url https://www.caspeco.com` fails when the package's copy differs from the live agent pages; compare the main site's copy with it after each release.
 
 Article template:
 
 ```tsx
 // article page (excerpt) — `post` is the WordPress post already fetched for the page
-import { ORGANIZATION_ID, WEBSITE_ID, jsonLdString } from '@/lib/agent/site-jsonld';
-import { absUrl } from '@/lib/agent/config';
-import { BCP47 } from '@/lib/agent/i18n';
+import { absUrl, BCP47, type Lang } from '@/lib/hreflang';     // patch 8 helper (or inline the same values)
 import { toPlainText } from '@/lib/decode-entities';          // patch 7 helper
+import { jsonLdString } from '@/lib/json-ld';                 // patch 7 helper
+
+// Same @id values as in site-jsonld.json, so the article points at the layout's nodes.
+const ORGANIZATION_ID = 'https://www.caspeco.com/#organization';
+const WEBSITE_ID = 'https://www.caspeco.com/#website';
 
 const url = absUrl(publicPath);                       // e.g. https://www.caspeco.com/artiklar/hur-valjer-man-kassasystem
 const iso = (gmt?: string) => (gmt ? `${gmt.replace(' ', 'T')}${gmt.endsWith('Z') ? '' : 'Z'}` : undefined);
@@ -860,12 +1059,15 @@ const articleLd = {
   ...(featuredImageUrl ? { image: [featuredImageUrl] } : {}),
   datePublished: iso(post.date_gmt),
   dateModified: iso(post.modified_gmt),
-  inLanguage: BCP47[lang],
+  inLanguage: BCP47[lang as Lang],
   mainEntityOfPage: { '@type': 'WebPage', '@id': url },
   author: { '@id': ORGANIZATION_ID },                 // or a Person when the post names one
   publisher: { '@id': ORGANIZATION_ID },
   isPartOf: { '@id': WEBSITE_ID },
 };
+
+// in the page JSX:
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(articleLd) }} />
 
 export async function generateMetadata(/* ... */): Promise<Metadata> {
   return {
@@ -894,7 +1096,7 @@ Validate one home page and one article with https://validator.schema.org/ and Go
 
 ### Why
 
-The agent pages are new and linked only from discovery files. Listing them in the sitemap (with hreflang alternates) gets them crawled.
+The agent pages are new and linked only from discovery files. Listing them in the sitemap (with hreflang alternates) gets them crawled. `/sitemap.xml` stays on the main site; the agent project does not serve one.
 
 ### Where
 
@@ -902,17 +1104,25 @@ The agent pages are new and linked only from discovery files. Listing them in th
 
 ### Code
 
-```ts
-import { AGENT_PAGE_URLS, DATASET } from '@/lib/agent/config';
-import { BCP47, LANGS, X_DEFAULT_LANG } from '@/lib/agent/i18n';
+Literal URLs; nothing is imported from the agent project.
 
-const agentLanguages = {
-  ...Object.fromEntries(LANGS.map((l) => [BCP47[l], AGENT_PAGE_URLS[l]])),
-  'x-default': AGENT_PAGE_URLS[X_DEFAULT_LANG],
-};
-const agentEntries: MetadataRoute.Sitemap = LANGS.map((l) => ({
-  url: AGENT_PAGE_URLS[l],                        // https://www.caspeco.com/agent, /en/agent, /no/agent, ...
-  lastModified: new Date(DATASET.dateModified),
+```ts
+// app/sitemap.ts (excerpt)
+import type { MetadataRoute } from 'next';
+
+/** The six agent pages, keyed by hreflang (BCP 47). */
+const AGENT_PAGES = {
+  'sv-SE': 'https://www.caspeco.com/agent',
+  en: 'https://www.caspeco.com/en/agent',
+  'nb-NO': 'https://www.caspeco.com/no/agent',
+  'fr-FR': 'https://www.caspeco.com/fr/agent',
+  'fr-BE': 'https://www.caspeco.com/frbg/agent',
+  nl: 'https://www.caspeco.com/nl/agent',
+} as const;
+
+const agentLanguages = { ...AGENT_PAGES, 'x-default': AGENT_PAGES['sv-SE'] };
+const agentEntries: MetadataRoute.Sitemap = Object.values(AGENT_PAGES).map((url) => ({
+  url,
   changeFrequency: 'weekly',
   priority: 0.5,
   alternates: { languages: agentLanguages },
@@ -920,6 +1130,8 @@ const agentEntries: MetadataRoute.Sitemap = LANGS.map((l) => ({
 
 // return [...existingEntries, ...agentEntries];
 ```
+
+`lastModified` is left out on purpose: the agent pages change with the agent project's releases, not with WordPress. If Caspeco wants it, set a literal date and update it with each agent release.
 
 ### Verify
 
@@ -1073,6 +1285,8 @@ A small client component rendered on the six contact pages (`/kontakt`, `/en/con
 
 ### Code (imperative registration, feature-detected; the tool calls the package's consent-gated endpoint)
 
+`/agent/v1/demo-request.json` is same-origin on www.caspeco.com (it reaches the agent project through the patch 0 rewrite), so the action's CORS rule, which allows only `https://www.caspeco.com`, lets the call through.
+
 ```tsx
 'use client';
 import { useEffect } from 'react';
@@ -1125,8 +1339,9 @@ Rerun PageSpeed Insights: the three WebMCP audits move from "not applicable" to 
 
 ## Rollout order
 
-1. Merge the package (`caspeco-api/**`), install the three dependencies (`caspeco-api/DEPENDENCIES.md`), set the env vars, apply **patches 1, 2, 3c** → deploy to a preview → run `tools/smoke-test.sh --base-url <preview-url>`.
-2. Apply **4** (firewall) before or together with the production deploy.
-3. **5, 6, 9, 11** (small, low risk) in the same release.
-4. **3a/3b** (404s) and **7, 8, 10** in the next release; verify with the curl checks above and a fresh PageSpeed run.
-5. **12, 13, 14** with the content team in WordPress. **15** only if Caspeco wants it.
+1. **Agent project first.** Deploy `caspeco-agent` to production and run `node tools/smoke-test.mjs --mode agent --base-url <agent production URL>` ([../DEPLOYMENT.md](../DEPLOYMENT.md)). Leads stay off until checks L1 to L3.
+2. **Main site, release 1, on a Preview:** copy the kit to `lib/agent-proxy.mjs`, set `AGENT_ORIGIN`, apply **patches 0, 1 and 3c** (the two blockers and the FILE_LIKE prerequisite) and **2** (cleanup) → run `node tools/smoke-test.mjs --mode site --base-url <www preview URL> --agent-origin <agent production URL>`.
+3. Apply **4** (Firewall on both projects) before or together with the main site's production deploy.
+4. **5, 6, 9, 11** (small, low risk) in the same release. After the production deploy: smoke test in site mode against `https://www.caspeco.com`, purge the main project's CDN cache, run check L2 (real client IP).
+5. **3a/3b** (404s) and **7, 8, 10** (with `site-jsonld.json`) in the next release; verify with the curl checks above and a fresh PageSpeed run.
+6. **12, 13, 14** with the content team in WordPress. **15** only if Caspeco wants it.
