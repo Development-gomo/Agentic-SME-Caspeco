@@ -11,9 +11,7 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "next typegen && tsc --noEmit",
-    "test": "npm run typecheck && node ../tools/validate-package.mjs --strict",
-    "validate": "node ../tools/validate-package.mjs",
-    "smoke": "node ../tools/smoke-test.mjs"
+    "test": "npm run typecheck"
   },
   "dependencies": {
     "@modelcontextprotocol/server": "2.4.0",

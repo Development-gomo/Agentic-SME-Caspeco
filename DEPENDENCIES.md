@@ -1,9 +1,8 @@
 # Dependencies of the agent app
 
-`caspeco-api/package.json` is the app's own manifest (`caspeco-agent` 1.0.0, private, Node 22.x). Install with `npm ci`; the lockfile is `package-lock.json`. Every version is pinned exactly (no `^` or `~`), and `tools/validate-package.mjs` checks that. Nothing from this folder is installed on the main site (www.caspeco.com).
+`package.json` (repository root) is the app's own manifest (`caspeco-agent` 1.0.0, private, Node 22.x). Install with `npm ci`; the lockfile is `package-lock.json`. Every version is pinned exactly (no `^` or `~`); the package validator in [tools/](https://github.com/Development-gomo/Agentic-SME-Caspeco/tree/release/2026-12/tools) checks that. Nothing from this repository is installed on the main site (www.caspeco.com).
 
 ```bash
-cd caspeco-api
 npm ci
 npm ls zod        # must show a single version (4.6.7, deduped)
 npm audit --omit=dev   # 0 vulnerabilities on 2026-12-08; check on every release
@@ -23,17 +22,19 @@ npm audit --omit=dev   # 0 vulnerabilities on 2026-12-08; check on every release
 | `@types/react` | **19.3.3** | devDependency | React types |
 | `@types/react-dom` | **19.3.0** | devDependency | React DOM types |
 
-No other runtime dependencies. Everything else uses Node built-ins (`node:crypto` for HMAC, lead ids, key hashing and the diagnostics-token compare; `node:net` for IP validation) and `fetch`. The tools in `../tools/` need Node 20+ and no packages.
+No other runtime dependencies. Everything else uses Node built-ins (`node:crypto` for HMAC, lead ids, key hashing and the diagnostics-token compare; `node:net` for IP validation) and `fetch`. The smoke test and validator in [tools/](https://github.com/Development-gomo/Agentic-SME-Caspeco/tree/release/2026-12/tools) (full package, branch `release/2026-12`) need Node 20+ and no packages.
 
 ## Scripts
 
 | Script | Runs |
 |---|---|
-| `npm run dev` / `build` / `start` | `next dev`, `next build`, `next start` |
+| `npm run dev` | `next dev` |
+| `npm run build` | `next build` |
+| `npm start` | `next start` |
 | `npm run typecheck` | `next typegen && tsc --noEmit` |
-| `npm test` | `npm run typecheck && node ../tools/validate-package.mjs --strict` (offline) |
-| `npm run validate` | `node ../tools/validate-package.mjs` |
-| `npm run smoke -- --mode agent --base-url <URL>` | `node ../tools/smoke-test.mjs` |
+| `npm test` | `npm run typecheck` only |
+
+The smoke test and the package validator are not part of this repository; they live in [tools/](https://github.com/Development-gomo/Agentic-SME-Caspeco/tree/release/2026-12/tools) on branch `release/2026-12`.
 
 ## Not needed (by design)
 
@@ -45,7 +46,7 @@ No other runtime dependencies. Everything else uses Node built-ins (`node:crypto
 
 ## Environment variables
 
-Set on the **agent** Vercel project (see `../DEPLOYMENT.md` section 4); `.env.example` is the complete template and `ENV` in `lib/agent/config.ts` is the only place the code reads them. The main site needs only `AGENT_ORIGIN`.
+Set on the **agent** Vercel project (see [DEPLOYMENT.md](https://github.com/Development-gomo/Agentic-SME-Caspeco/blob/release/2026-12/DEPLOYMENT.md) section 4); `.env.example` is the complete template and `ENV` in `lib/agent/config.ts` is the only place the code reads them. The main site needs only `AGENT_ORIGIN`.
 
 | Variable | Required | Purpose |
 |---|---|---|
@@ -61,8 +62,8 @@ Set on the **agent** Vercel project (see `../DEPLOYMENT.md` section 4); `.env.ex
 
 ## Next.js notes
 
-- `next.config.mjs` sets `assetPrefix: '/agent-static'` (the app is served behind www, whose own `/_next/static` must not clash), `poweredByHeader: false`, `outputFileTracingRoot` and `turbopack.root` to this folder (the repository root has other files), the `/sv/agent` 301, the `/agent` → `/sv/agent` rewrite and the discovery `Link` header on the six agent pages. `public/` holds only a `robots.txt` that disallows everything; never add `llms.txt`, `ai.txt`, `api-catalog.json`, `openapi.json`, `sitemap.xml` or `.well-known/*` there (the routes serve them).
+- `next.config.mjs` sets `assetPrefix: '/agent-static'` (the app is served behind www, whose own `/_next/static` must not clash), `poweredByHeader: false`, `outputFileTracingRoot` and `turbopack.root` to the repository root (the folder next.config.mjs is in), the `/sv/agent` 301, the `/agent` → `/sv/agent` rewrite and the discovery `Link` header on the six agent pages. `public/` holds only a `robots.txt` that disallows everything; never add `llms.txt`, `ai.txt`, `api-catalog.json`, `openapi.json`, `sitemap.xml` or `.well-known/*` there (the routes serve them).
 - The dynamic and JSON API routes (`mcp`, `demo-request.json`, `[resource]` and `[resource]/[id]`) use `export const runtime = 'nodejs'`. The discovery and `/.well-known` routes only export `dynamic = 'force-static'`.
 - `index.json`, `schema.json`, the `/agent/v1` redirect and the discovery files (including `/.well-known/mcp/server-card.json`) are prerendered (`dynamic = 'force-static'`, GET only: exporting any other method makes a route handler dynamic). Collection and item routes read the query string, so they render per request and are cached by the Vercel CDN through `Cache-Control: public, s-maxage=3600, stale-while-revalidate=86400` (they export no `revalidate`).
 - `lib/agent/data.ts` imports `agent-data/*.json` statically, which is what makes Vercel bundle the data.
-- Set the agent project's Function Region to an EU region, the same as the www project (`../DEPLOYMENT.md` section 3). The code sets no per-route `preferredRegion`.
+- Set the agent project's Function Region to an EU region, the same as the www project ([DEPLOYMENT.md](https://github.com/Development-gomo/Agentic-SME-Caspeco/blob/release/2026-12/DEPLOYMENT.md) section 3). The code sets no per-route `preferredRegion`.

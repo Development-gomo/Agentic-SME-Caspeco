@@ -7,7 +7,7 @@ Machine-readable summary of caspeco.com for AI agents, one page per language:
 | sv | `/agent` (the app's `next.config.mjs` rewrites it to `/sv/agent`; `/sv/agent` itself 301s to `/agent`) |
 | en, no, fr, frbg, nl | `/en/agent`, `/no/agent`, `/fr/agent`, `/frbg/agent`, `/nl/agent` |
 
-The page is rendered by the standalone app in `caspeco-api/` (its own Vercel project, proxied under www.caspeco.com), inside the
+The page is rendered by this standalone app (its own Vercel project, proxied under www.caspeco.com), inside the
 app's own `app/[lang]/layout.tsx`. That layout rejects an unknown `lang` with `notFound()` and renders `<html lang>` (BCP 47 from
 `lib/agent/i18n.ts`: `sv-SE`, `en`, `nb-NO`, `fr-FR`, `fr-BE`, `nl`), the four discovery `<link>` tags (`rel="ard"`,
 `api-catalog`, `service-desc`, an llms.txt `alternate`; URLs from `config.ts`) and `<body><main>`. Its JS and CSS load from

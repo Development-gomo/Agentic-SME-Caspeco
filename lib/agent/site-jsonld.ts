@@ -10,7 +10,7 @@
  * which have no data imports. Do not import lib/agent/data here: that would pull every agent-data file
  * (about 1.3 MB) into every page's server bundle.
  *
- * Usage inside THIS app only (`@/` is this app's tsconfig alias for caspeco-api/):
+ * Usage inside THIS app only (`@/` is this app's tsconfig alias for the repository root):
  *
  *   import { buildSiteJsonLd, jsonLdString } from '@/lib/agent/site-jsonld';
  *   // `lang` validated as a site language:
