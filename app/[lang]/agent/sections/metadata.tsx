@@ -1,4 +1,4 @@
-import { AGENT_PAGE_URLS, DATASET, API_VERSION, endpointUrl, URLS } from '../../../../lib/agent/config';
+import { AGENT_PAGE_PATHS, DATASET, API_VERSION, endpointPath, PATHS } from '../../../../lib/agent/config';
 import { agentSection, BCP47, LANG_NAMES, LANGS, ui, type Lang } from '../../../../lib/agent/i18n';
 import s from '../agent.module.css';
 import { Ext, Sec } from './shared';
@@ -24,14 +24,14 @@ export function Metadata({ lang }: { lang: Lang }) {
         </dd>
         <dt>Canonical</dt>
         <dd>
-          <Ext href={AGENT_PAGE_URLS[lang]} />
+          <Ext href={AGENT_PAGE_PATHS[lang]} />
         </dd>
         <dt>{t.labels.other_languages}</dt>
         <dd>
           {LANGS.filter((l) => l !== lang).map((l, i) => (
             <span key={l}>
               {i > 0 ? ' · ' : ''}
-              <a href={AGENT_PAGE_URLS[l]} hrefLang={BCP47[l]} lang={BCP47[l]}>
+              <a href={AGENT_PAGE_PATHS[l]} hrefLang={BCP47[l]} lang={BCP47[l]}>
                 {LANG_NAMES[l]}
               </a>
             </span>
@@ -39,15 +39,15 @@ export function Metadata({ lang }: { lang: Lang }) {
         </dd>
         <dt>{t.labels.json_endpoint}</dt>
         <dd>
-          <Ext href={`${endpointUrl('index')}?lang=${lang}`} />
+          <Ext href={`${endpointPath('index')}?lang=${lang}`}>{endpointPath('index')}</Ext>
           <br />
-          <Ext href={`${endpointUrl('company')}?lang=${lang}`} />
+          <Ext href={`${endpointPath('company')}?lang=${lang}`}>{endpointPath('company')}</Ext>
           <br />
-          <Ext href={`${endpointUrl('products')}?lang=${lang}`} />
+          <Ext href={`${endpointPath('products')}?lang=${lang}`}>{endpointPath('products')}</Ext>
         </dd>
         <dt>OpenAPI</dt>
         <dd>
-          <Ext href={URLS.openapi} />
+          <Ext href={PATHS.openapi} />
         </dd>
       </dl>
     </Sec>
