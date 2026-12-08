@@ -19,14 +19,26 @@
  * GET:  browsers / curl without `Accept: text/event-stream` get a small JSON description, sent with
  *       `Cache-Control: no-store` so a CDN never serves it to an MCP client's GET (fix-list 3 / R-10);
  *       MCP clients that open a GET stream are passed to the handler (which answers 405, stateless).
- * POST: JSON-RPC -> mcp-handler.
+ *       IP diagnostics (off by default, for the go-live IP check; remove the token afterwards): when
+ *       AGENT_DIAGNOSTICS_TOKEN (>= 32 chars) is set and the request's `x-agent-diagnostics-token` matches
+ *       (timing-safe compare of SHA-256 digests), that JSON description also carries X-Agent-Client-IP,
+ *       X-Agent-Client-IP-Source and X-Agent-Diag-Headers (lib/agent/http.ts clientIpDiagnosticHeaders).
+ *       A missing or wrong token leaves the response unchanged. Token and values are never logged.
+ * POST: JSON-RPC -> mcp-handler (never any diagnostics).
  * OPTIONS: CORS preflight (204 for allowed origins, 403 for others).
  * Every /mcp response is `no-store` and carries `Vary: Origin`.
  */
 
+import { createHash, timingSafeEqual } from 'node:crypto';
 import { createMcpHandler } from 'mcp-handler';
-import { API_VERSION, CORS_HEADERS, MCP_SERVER_NAME, isMcpOriginAllowed } from '../../lib/agent/config';
-import { jsonResponse } from '../../lib/agent/http';
+import {
+  API_VERSION,
+  CORS_HEADERS,
+  MCP_SERVER_NAME,
+  isMcpOriginAllowed,
+  readDiagnosticsToken,
+} from '../../lib/agent/config';
+import { clientIpDiagnosticHeaders, jsonResponse } from '../../lib/agent/http';
 import { mcpInfoDocument, registerCaspecoTools } from '../../lib/agent/mcp-tools';
 
 export const runtime = 'nodejs';
@@ -54,6 +66,8 @@ const handler = createMcpHandler(registerCaspecoTools, {
 });
 
 const ALLOW = ['GET', 'POST', 'DELETE', 'OPTIONS'];
+/** Request header carrying the diagnostics token (GET /mcp only). */
+const DIAGNOSTICS_TOKEN_HEADER = 'x-agent-diagnostics-token';
 
 /** Add `value` to a comma-separated Vary header without duplicating it. */
 function addVary(headers: Headers, value: string): void {
@@ -120,12 +134,33 @@ async function handle(request: Request): Promise<Response> {
   }
 }
 
+/** SHA-256 digest, so timingSafeEqual always compares 32 bytes and the token length does not leak. */
+function sha256(value: string): Buffer {
+  return createHash('sha256').update(value, 'utf8').digest();
+}
+
+/**
+ * True only when AGENT_DIAGNOSTICS_TOKEN is configured (>= 32 chars) and the request's
+ * `x-agent-diagnostics-token` matches it. Neither value is ever logged.
+ */
+function diagnosticsAllowed(request: Request): boolean {
+  const expected = readDiagnosticsToken();
+  if (!expected) return false;
+  const given = request.headers.get(DIAGNOSTICS_TOKEN_HEADER);
+  if (!given) return false;
+  return timingSafeEqual(sha256(given), sha256(expected));
+}
+
 export async function GET(request: Request): Promise<Response> {
   const accept = request.headers.get('accept') ?? '';
   if (accept.includes('text/event-stream')) return handle(request);
   const check = checkOrigin(request);
   if (!check.ok) return check.res;
-  return withCors(jsonResponse(mcpInfoDocument(), { cache: 'no-store', headers: { Vary: 'Accept' } }), check.origin);
+  const res = withCors(jsonResponse(mcpInfoDocument(), { cache: 'no-store', headers: { Vary: 'Accept' } }), check.origin);
+  if (!diagnosticsAllowed(request)) return res;
+  const headers = new Headers(res.headers);
+  for (const [k, v] of Object.entries(clientIpDiagnosticHeaders(request))) headers.set(k, v);
+  return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
 }
 
 export const POST = handle;

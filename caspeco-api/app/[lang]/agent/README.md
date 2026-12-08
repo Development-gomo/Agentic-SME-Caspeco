@@ -4,17 +4,20 @@ Machine-readable summary of caspeco.com for AI agents, one page per language:
 
 | Language | Public URL |
 |---|---|
-| sv | `/agent` (existing middleware rewrites to `/sv/agent`) |
+| sv | `/agent` (the app's `next.config.mjs` rewrites it to `/sv/agent`; `/sv/agent` itself 301s to `/agent`) |
 | en, no, fr, frbg, nl | `/en/agent`, `/no/agent`, `/fr/agent`, `/frbg/agent`, `/nl/agent` |
 
-It sits inside Caspeco's existing `app/[lang]/layout.tsx` (not part of this package), so no layout is added here.
-The page assumes the `[lang]` param is one of `sv|en|no|fr|frbg|nl`. It uses the Next.js 15 async `params` signature
-(`params: Promise<{ lang: string }>`).
+The page is rendered by the standalone app in `caspeco-api/` (its own Vercel project, proxied under www.caspeco.com), inside the
+app's own `app/[lang]/layout.tsx`. That layout rejects an unknown `lang` with `notFound()` and renders `<html lang>` (BCP 47 from
+`lib/agent/i18n.ts`: `sv-SE`, `en`, `nb-NO`, `fr-FR`, `fr-BE`, `nl`), the four discovery `<link>` tags (`rel="ard"`,
+`api-catalog`, `service-desc`, an llms.txt `alternate`; URLs from `config.ts`) and `<body><main>`. Its JS and CSS load from
+`/agent-static` (`assetPrefix` in `next.config.mjs`). The HTTP `Link` header for the six pages is set in `next.config.mjs`.
+The page uses the async `params` signature (`params: Promise<{ lang: string }>`).
 
 ## How it renders
 
-- `page.tsx` is an async server component and renders an `<article id="agent-page" aria-label=...>` (the site layout already
-  provides `<main>`). None of its components is a client component (no `'use client'`, no hooks), so it adds no client
+- `page.tsx` is an async server component and renders an `<article id="agent-page" aria-label=...>` (the `[lang]` layout provides
+  `<main>`, so the article is not a second `<main>`). None of its components is a client component (no `'use client'`, no hooks), so it adds no client
   JavaScript of its own. The App Router still ships its runtime and inlines the RSC payload, a serialised copy of the rendered
   tree, so every item on the page costs roughly three times its HTML size. That is why the long lists are capped (below).
 - `generateStaticParams` lists the six languages, `dynamicParams = false`, and an unknown `lang` calls `notFound()`.
@@ -38,8 +41,8 @@ The page assumes the `[lang]` param is one of `sv|en|no|fr|frbg|nl`. It uses the
   product APIs live on developers.caspeco.se and need authentication.
 - FAQ answers are plain HTML inside `<details>`, so they are visible to crawlers without JavaScript.
 - `jsonld.ts` builds the `@graph` (Organization, WebSite, WebPage with `hasPart`, ItemList of SoftwareApplication, ItemList of
-  the shown case studies, FAQPage of the shown questions). Organization and WebSite come from `lib/agent/site-jsonld.ts`, the
-  same builder the root layout uses. The script is rendered at the end of the article, after the visible content, through
+  the shown case studies, FAQPage of the shown questions). Organization and WebSite come from `lib/agent/site-jsonld.ts`; the
+  main site embeds the same nodes from `caspeco-site/site-jsonld.json`, exported from these pages (patch 10). The script is rendered at the end of the article, after the visible content, through
   `jsonLdString()` (JSON with `<`, U+2028 and U+2029 written as Unicode escapes).
 - `agent.module.css` is a scoped CSS module (dark monospace "machine output" look, responsive, honours
   `prefers-reduced-motion`). No global CSS.

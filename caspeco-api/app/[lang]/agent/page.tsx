@@ -6,8 +6,9 @@
  * Content comes from agent-data via lib/agent/data (the same source as the /agent/v1 JSON API and
  * the MCP server). Update the data, not this page.
  *
- * Landmark: the page renders inside Caspeco's `[lang]` layout, which already provides `<main>`, so the page
- * itself is an `<article>` (a nested `<main>` is invalid HTML).
+ * Landmark: the page renders inside this app's own `app/[lang]/layout.tsx`, which provides `<html lang>`,
+ * `<main>` and the discovery `<link>` tags, so the page itself is an `<article>` (a nested `<main>` is
+ * invalid HTML).
  */
 
 import type { Metadata } from 'next';

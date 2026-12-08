@@ -60,7 +60,7 @@ export const WP_FORWARD_TIMEOUT_MS = 10_000;
 export interface DemoRequestContext {
   channel: 'rest' | 'mcp';
   /**
-   * Client IP (first X-Forwarded-For entry). Used for the per-IP ceiling and sent to WordPress inside
+   * Client IP (resolved by clientIp() in http.ts). Used for the per-IP ceiling and sent to WordPress inside
    * the signed body (`client_ip`). On MCP this is the AI platform's egress IP, not the user's. Never logged.
    */
   ip?: string;

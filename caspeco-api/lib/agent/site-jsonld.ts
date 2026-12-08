@@ -1,15 +1,19 @@
 /**
- * Site-wide JSON-LD (Organization + WebSite) for the root `[lang]` layout, and the shared helpers the agent
- * page reuses (app/[lang]/agent/jsonld.ts).
+ * Site-wide JSON-LD (Organization + WebSite) and the shared helpers the agent page uses
+ * (app/[lang]/agent/jsonld.ts).
+ *
+ * The main site (www.caspeco.com, a separate repo) does NOT import this module: it embeds the same nodes from
+ * caspeco-site/site-jsonld.json, which tools/export-site-jsonld.mjs exports from the running agent pages
+ * (docs/CHANGES-TO-EXISTING-CODE.md, patch 10). Re-export that file whenever company.json changes.
  *
  * Bundle weight: this module imports ONLY `agent-data/company.json` (about 45 KB) plus config.ts and i18n.ts,
  * which have no data imports. Do not import lib/agent/data here: that would pull every agent-data file
  * (about 1.3 MB) into every page's server bundle.
  *
- * Root layout usage (docs/CHANGES-TO-EXISTING-CODE.md, patch 10):
+ * Usage inside THIS app only (`@/` is this app's tsconfig alias for caspeco-api/):
  *
  *   import { buildSiteJsonLd, jsonLdString } from '@/lib/agent/site-jsonld';
- *   // inside <body> (or <head>) of app/[lang]/layout.tsx, `lang` validated as a site language:
+ *   // `lang` validated as a site language:
  *   <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(buildSiteJsonLd(lang)) }} />
  */
 
@@ -125,7 +129,8 @@ export function buildWebSiteJsonLd(): Record<string, unknown> {
 }
 
 /**
- * Organization + WebSite graph for the root layout. Accepts the raw `[lang]` route param; anything that is
+ * Organization + WebSite graph as one JSON-LD document (the agent page itself uses the two node builders
+ * above through app/[lang]/agent/jsonld.ts). Accepts the raw `[lang]` route param; anything that is
  * not a site language falls back to Swedish.
  */
 export function buildSiteJsonLd(lang: string = 'sv'): { '@context': string; '@graph': Record<string, unknown>[] } {

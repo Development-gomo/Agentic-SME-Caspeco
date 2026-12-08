@@ -156,9 +156,13 @@ export const WELL_KNOWN_ARD_PATH = '/.well-known/ard.json';
 export const WELL_KNOWN_MCP_PREFIX = '/.well-known/mcp/';
 
 /**
- * Paths the site middleware must NOT rewrite to `/sv/...` (today every unknown path is rewritten,
- * producing soft-404s). Agent pages (`/agent`, `/en/agent`, ...) are normal localized pages and
- * follow the existing locale routing, so they are not listed here.
+ * The agent layer's own non-page paths: discovery files, the agent `/.well-known/` files, `/mcp` and the
+ * JSON API. This app is its own Vercel project; www.caspeco.com proxies these paths to it with
+ * `beforeFiles` rewrites, and its locale middleware must NOT rewrite them to `/sv/...` first (every
+ * unknown path there becomes a soft-404). Nothing in this app imports these lists at runtime: they are
+ * the reference for the main-site kit `caspeco-site/agent-proxy.mjs`, which mirrors them (zero imports)
+ * and adds the six agent page paths (`/agent`, `/en/agent`, ...) and the `/agent-static/` asset prefix.
+ * Keep the two in sync (tools/validate-package.mjs checks the kit).
  *
  * Only the agent's own `/.well-known/` files pass through (R-24): `/.well-known/ard.json`,
  * `/.well-known/api-catalog` and everything under `/.well-known/mcp/`. Other `.well-known` files
@@ -179,6 +183,7 @@ export const AGENT_PASSTHROUGH_EXACT: readonly string[] = [
 ];
 export const AGENT_PASSTHROUGH_PREFIXES: readonly string[] = [`${API_BASE}/`, `${PATHS.mcp}/`, WELL_KNOWN_MCP_PREFIX];
 
+/** Reference check for the lists above (the kit's isAgentPath() also matches agent pages and /agent-static/). */
 export function isAgentPath(pathname: string): boolean {
   return (
     AGENT_PASSTHROUGH_EXACT.includes(pathname) ||
@@ -339,7 +344,8 @@ export const HUBSPOT = {
 
 /**
  * Environment variable NAMES (values live in Vercel / .env, never in code). This is the complete list
- * of variables lib/agent/* reads; code reads them only through these names. Keep `.env.example` in sync.
+ * of variables lib/agent/* reads (besides Vercel's own system variable VERCEL, see isVercel()); code reads
+ * them only through these names. Keep `.env.example` in sync.
  * There is deliberately no default lead recipient: without WP config the endpoint answers 503 `not_configured`.
  */
 export const ENV = {
@@ -360,6 +366,17 @@ export const ENV = {
   /** Vercel KV (same REST API as Upstash). */
   kvUrl: 'KV_REST_API_URL',
   kvToken: 'KV_REST_API_TOKEN',
+  /**
+   * Optional. Name of the ONE request header that carries the real client IP (case-insensitive, e.g.
+   * `x-real-ip`). When set, lib/agent/http.ts clientIp() trusts only that header; when unset it uses the
+   * Vercel defaults. Set it only if the go-live IP check (AGENT_DIAGNOSTICS_TOKEN) shows the defaults are wrong.
+   */
+  clientIpHeader: 'AGENT_CLIENT_IP_HEADER',
+  /**
+   * Optional, off by default. Shared token (>= 32 chars; shorter values are ignored) that makes GET /mcp
+   * answer the client-IP diagnostic headers. For the go-live IP check only: remove it afterwards.
+   */
+  diagnosticsToken: 'AGENT_DIAGNOSTICS_TOKEN',
 } as const;
 
 export type EnvKey = keyof typeof ENV;
@@ -368,4 +385,37 @@ export type EnvKey = keyof typeof ENV;
 export function readEnv(key: EnvKey): string | undefined {
   const v = process.env[ENV[key]]?.trim();
   return v ? v : undefined;
+}
+
+/**
+ * True when running on Vercel. `VERCEL` is a system variable that Vercel sets itself (not configuration,
+ * so it is not in ENV / .env.example).
+ */
+export function isVercel(): boolean {
+  return Boolean(process.env.VERCEL);
+}
+
+/** RFC 9110 field-name (token) characters, lower-case. */
+const HEADER_NAME_PATTERN = /^[!#$%&'*+.^_`|~0-9a-z-]+$/;
+
+export type ClientIpHeaderSetting = { mode: 'default' } | { mode: 'header'; name: string } | { mode: 'invalid' };
+
+/**
+ * AGENT_CLIENT_IP_HEADER, lower-cased: `{ mode: 'default' }` when unset, `{ mode: 'header', name }` when it
+ * is a valid header name, `{ mode: 'invalid' }` otherwise (then no header is trusted and the IP is unknown:
+ * fail closed rather than fall back to headers the operator chose not to trust).
+ */
+export function readClientIpHeader(): ClientIpHeaderSetting {
+  const v = readEnv('clientIpHeader')?.toLowerCase();
+  if (!v) return { mode: 'default' };
+  return HEADER_NAME_PATTERN.test(v) && v.length <= 100 ? { mode: 'header', name: v } : { mode: 'invalid' };
+}
+
+/** Minimum length of AGENT_DIAGNOSTICS_TOKEN; a shorter value is ignored (diagnostics stay off). */
+export const DIAGNOSTICS_TOKEN_MIN_LENGTH = 32;
+
+/** AGENT_DIAGNOSTICS_TOKEN when set and at least DIAGNOSTICS_TOKEN_MIN_LENGTH chars, else undefined. Never log it. */
+export function readDiagnosticsToken(): string | undefined {
+  const t = readEnv('diagnosticsToken');
+  return t && t.length >= DIAGNOSTICS_TOKEN_MIN_LENGTH ? t : undefined;
 }

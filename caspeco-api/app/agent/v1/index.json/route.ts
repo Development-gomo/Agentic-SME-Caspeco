@@ -21,7 +21,8 @@ import { MCP_TOOL_NAMES } from '../../../../lib/agent/mcp-catalog';
 import type { EndpointInfo, IndexResponse } from '../../../../lib/agent/types';
 
 export const runtime = 'nodejs';
-// No query parameters: rendered once at build time (remove if the app enables `cacheComponents`).
+// No query parameters: rendered once at build time. (This app does not enable `cacheComponents`; if it ever
+// does, remove this line, because route segment config `dynamic` is not allowed with it.)
 export const dynamic = 'force-static';
 
 const L = ['lang', 'include_untranslated'];

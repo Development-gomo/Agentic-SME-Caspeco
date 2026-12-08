@@ -1,0 +1,4 @@
+# The canonical robots.txt is https://www.caspeco.com/robots.txt (served by the main site).
+# This deployment only serves the agent paths behind that host; it is not a public site of its own.
+User-agent: *
+Disallow: /

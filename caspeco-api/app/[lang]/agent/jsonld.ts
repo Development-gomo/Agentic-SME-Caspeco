@@ -3,8 +3,9 @@
  * SoftwareApplication (products), ItemList of case studies, FAQPage. All @ids use the entity ids, so
  * `https://www.caspeco.com/agent#product-pos` is both the anchor and the node id.
  *
- * Organization and WebSite come from lib/agent/site-jsonld.ts, the same builder the root layout uses
- * (CHANGES-TO-EXISTING-CODE patch 10), so both emit identical nodes with the same @ids.
+ * Organization and WebSite come from lib/agent/site-jsonld.ts; the main site embeds the same nodes from
+ * caspeco-site/site-jsonld.json, exported from these pages (CHANGES-TO-EXISTING-CODE patch 10), so both
+ * emit identical nodes with the same @ids.
  * The case-study ItemList and the FAQPage list exactly the (capped) items shown on the page.
  */
 

@@ -3,8 +3,8 @@
  *
  * `/agent/v1/` (trailing slash) is first normalised by the site's own trailing-slash 308 to `/agent/v1`,
  * then lands here: two hops, both permanent. The Location is relative on purpose, so preview deployments
- * stay on their own host. The site middleware must let exact `/agent/v1` through (isAgentPath in
- * lib/agent/config.ts); otherwise it is rewritten to `/sv/agent/v1` and answers a soft 404.
+ * stay on their own host. On www.caspeco.com the main site's middleware must let exact `/agent/v1` through
+ * (isAgentPath in caspeco-site/agent-proxy.mjs); otherwise it is rewritten to `/sv/agent/v1` and soft-404s.
  */
 
 import { CACHE_CONTROL_PUBLIC, CORS_HEADERS, PATHS } from '../../../lib/agent/config';

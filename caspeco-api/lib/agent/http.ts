@@ -8,9 +8,11 @@
  *                  | no-store (POST, POST errors and 5xx)
  *   CORS_HEADERS, Link: LINK_HEADER, Content-Language: BCP47[lang] (omitted for 'all')
  *
- * Web-standard Request/Response only (works with Next 15 and 16 route handlers).
+ * Web-standard Request/Response; Node.js runtime (clientIp() validates with node:net). Also the client IP
+ * (clientIp, behind www.caspeco.com's rewrite) and its off-by-default diagnostics.
  */
 
+import { isIP } from 'node:net';
 import {
   CACHE_CONTROL_ERROR,
   CACHE_CONTROL_NO_STORE,
@@ -18,6 +20,8 @@ import {
   CORS_HEADERS,
   LINK_HEADER,
   LIMITS,
+  isVercel,
+  readClientIpHeader,
   type ErrorCode,
 } from './config';
 import { AgentError, errorBody, isAgentError } from './errors';
@@ -269,15 +273,83 @@ async function readTextCapped(req: Request, maxBytes: number): Promise<string> {
 /* Client info                                                                                 */
 /* ------------------------------------------------------------------------------------------ */
 
-/** Original client IP on Vercel: first x-forwarded-for entry, else x-real-ip. Never logged. */
-export function clientIp(req: Request | { headers: Headers }): string | undefined {
-  const xff = req.headers.get('x-forwarded-for');
-  if (xff) {
-    const first = xff.split(',')[0]?.trim();
-    if (first) return first;
+type HasHeaders = Request | { headers: Headers };
+
+/**
+ * Client-IP headers, in order, when AGENT_CLIENT_IP_HEADER is unset. This app runs as its own Vercel
+ * project behind www.caspeco.com's rewrite, so on Vercel `x-vercel-forwarded-for` comes first.
+ */
+const VERCEL_IP_HEADERS: readonly string[] = ['x-vercel-forwarded-for', 'x-forwarded-for', 'x-real-ip'];
+const DEFAULT_IP_HEADERS: readonly string[] = ['x-forwarded-for', 'x-real-ip'];
+/** Shown by the diagnostics only (never trusted unless named in AGENT_CLIENT_IP_HEADER). */
+const DIAGNOSTIC_EXTRA_HEADERS: readonly string[] = ['forwarded', 'cf-connecting-ip', 'true-client-ip'];
+
+/**
+ * First comma-separated entry of a header value as a bare IP address, or undefined when it is not one.
+ * Strips `[v6]`, `[v6]:port` and `v4:port` forms; everything else must pass node:net isIP() unchanged.
+ */
+export function parseIpEntry(value: string): string | undefined {
+  let v = value.split(',')[0]?.trim() ?? '';
+  if (v === '' || v.length > 64) return undefined;
+  const v6 = /^\[([0-9A-Fa-f:.]+)\](?::\d{1,5})?$/.exec(v);
+  const v4 = /^(\d{1,3}(?:\.\d{1,3}){3}):\d{1,5}$/.exec(v);
+  if (v6) v = v6[1] ?? '';
+  else if (v4) v = v4[1] ?? '';
+  return isIP(v) ? v : undefined;
+}
+
+/** `ip` (undefined when unknown) and `source`: the header it came from, 'none' or 'invalid-config'. */
+export interface ClientIpInfo {
+  ip: string | undefined;
+  source: string;
+}
+
+/**
+ * Original client IP and the header it came from.
+ * - AGENT_CLIENT_IP_HEADER set: only that header is trusted (an invalid header name trusts nothing).
+ * - else on Vercel: x-vercel-forwarded-for, then x-forwarded-for, then x-real-ip.
+ * - else: x-forwarded-for, then x-real-ip.
+ * Per header the first comma entry is taken; a value that is not an IP address moves on to the next header.
+ * Never logged.
+ */
+export function clientIpInfo(req: HasHeaders): ClientIpInfo {
+  const setting = readClientIpHeader();
+  if (setting.mode === 'invalid') return { ip: undefined, source: 'invalid-config' };
+  const names = setting.mode === 'header' ? [setting.name] : isVercel() ? VERCEL_IP_HEADERS : DEFAULT_IP_HEADERS;
+  for (const name of names) {
+    const raw = req.headers.get(name);
+    if (!raw) continue;
+    const ip = parseIpEntry(raw);
+    if (ip) return { ip, source: name };
   }
-  const real = req.headers.get('x-real-ip')?.trim();
-  return real || undefined;
+  return { ip: undefined, source: 'none' };
+}
+
+/** Original client IP (see clientIpInfo), undefined when unknown; callers use 'unknown' as the rate-limit key. */
+export function clientIp(req: HasHeaders): string | undefined {
+  return clientIpInfo(req).ip;
+}
+
+/**
+ * Response headers for the off-by-default IP diagnostics (GET /mcp with a valid AGENT_DIAGNOSTICS_TOKEN):
+ * the IP clientIp() picks, its source header, and the raw values of every candidate header as compact JSON
+ * (null = absent; each value cut to 200 printable ASCII chars). Callers must check the token first; never log.
+ */
+export function clientIpDiagnosticHeaders(req: HasHeaders): Record<string, string> {
+  const { ip, source } = clientIpInfo(req);
+  const setting = readClientIpHeader();
+  const names = new Set<string>([...VERCEL_IP_HEADERS, ...DIAGNOSTIC_EXTRA_HEADERS]);
+  if (setting.mode === 'header') names.add(setting.name);
+  const raw: Record<string, string | null> = {};
+  for (const name of names) {
+    const v = req.headers.get(name);
+    raw[name] = v === null ? null : v.replace(/[^\x20-\x7e]/g, '?').slice(0, 200);
+  }
+  return {
+    'X-Agent-Client-IP': ip ?? 'unknown',
+    'X-Agent-Client-IP-Source': source,
+    'X-Agent-Diag-Headers': JSON.stringify(raw),
+  };
 }
 
 export function userAgent(req: Request | { headers: Headers }): string | undefined {

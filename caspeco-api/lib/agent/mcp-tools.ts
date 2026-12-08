@@ -32,6 +32,7 @@ import {
 } from './data';
 import { submitDemoRequest } from './demo-request';
 import { errorBody, isAgentError } from './errors';
+import { clientIp, userAgent } from './http';
 import { parseLang, type LangOrAll } from './i18n';
 import { DemoRequestToolSchema, IdParam, IncludeUntranslatedParam, LangParam, SearchQueryParam } from './schemas';
 import { MCP_TOOL_CATALOG, MCP_TOOL_NAMES, SUBMIT_DEMO_REQUEST_DESCRIPTION, type McpToolInfo } from './mcp-catalog';
@@ -150,13 +151,11 @@ function meta(name: string) {
   };
 }
 
+/** Client IP (same rules as REST: http.ts clientIp()) and user agent of the MCP HTTP request. */
 function clientInfo(ctx: unknown): { ip?: string; userAgent?: string } {
   const req = (ctx as { http?: { req?: Request } } | undefined)?.http?.req;
   if (!req) return {};
-  const xff = req.headers.get('x-forwarded-for')?.split(',')[0]?.trim();
-  const ip = xff || req.headers.get('x-real-ip')?.trim() || undefined;
-  const ua = req.headers.get('user-agent')?.slice(0, 300) || undefined;
-  return { ip, userAgent: ua };
+  return { ip: clientIp(req), userAgent: userAgent(req) };
 }
 
 /** Register all 14 tools on an MCP server (mcp-handler `initializeServer` callback). */

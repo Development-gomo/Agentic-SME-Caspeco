@@ -2,7 +2,18 @@
 /**
  * smoke-test.mjs - black-box smoke test of the Caspeco agent layer against a running site.
  *
- * Usage: node tools/smoke-test.mjs [--base-url http://localhost:3000] [--allow-lead-test] [--timeout 20000] [--verbose]
+ * Usage: node tools/smoke-test.mjs [--base-url http://localhost:3000] [--mode agent|site] [--agent-origin URL]
+ *                                  [--allow-lead-test] [--timeout 20000] [--verbose]
+ *   --mode             agent = the standalone agent app is tested directly (its own deployment or `next start`);
+ *                      site  = www.caspeco.com (or a main-site simulator) proxying the agent paths to the agent app.
+ *                      Default: site when the base origin is https://www.caspeco.com, otherwise agent.
+ *                      Agent mode: /sitemap.xml is skipped, /robots.txt must contain "Disallow: /", an unknown page
+ *                      must be 404 (FAIL otherwise). Site mode: an unknown page that is not 404 is only a WARNING.
+ *   --agent-origin     origin of the agent deployment behind the proxy (e.g. https://caspeco-agent.vercel.app).
+ *                      Optional. Used by the host-leak checks: that string must not appear in any response.
+ *                      Host-leak checks in both modes: no "vercel.app" and no --agent-origin string in the discovery
+ *                      bodies, the six agent pages or any Location header; in agent mode the base origin must not
+ *                      appear there either.
  *   --allow-lead-test  also sends ONE real demo-request submission (test data, fake address). Without this flag no
  *                      request that could create a lead is ever sent. (The honeypot check always runs: a filled
  *                      honeypot is answered with a fake 202 and never forwarded, or 503 not_configured like a real
@@ -15,25 +26,31 @@
  * Secrets are never needed and never printed. Node 20+, ESM, no dependencies.
  */
 const LANGS = ['sv', 'en', 'no', 'fr', 'frbg', 'nl'];
+/** <html lang> per language (BCP47 in lib/agent/i18n.ts; keep in sync). */
+const BCP47 = { sv: 'sv-SE', en: 'en', no: 'nb-NO', fr: 'fr-FR', frbg: 'fr-BE', nl: 'nl' };
 /** The only origin allowed to POST demo requests from a browser (ACTION_CORS_ORIGIN in lib/agent/config.ts). */
 const ACTION_ORIGIN = 'https://www.caspeco.com';
 /** A third-party origin: /mcp must refuse it with 403 (MCP_ALLOWED_ORIGINS in lib/agent/config.ts, V-01). */
 const EVIL_ORIGIN = 'https://evil.example';
 const RATE_LIMITED_HINT = 'rate limited (429), rerun after 60 s';
-const opts = { baseUrl: 'http://localhost:3000', allowLead: false, timeout: 20000, verbose: false };
+const opts = { baseUrl: 'http://localhost:3000', mode: '', agentOrigin: '', allowLead: false, timeout: 20000, verbose: false };
 {
   const argv = process.argv.slice(2);
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     const val = () => { const v = argv[++i]; if (v === undefined) { console.error(`Missing value for ${a}`); process.exit(2); } return v; };
     if (a === '--base-url') opts.baseUrl = val().replace(/\/+$/, '');
+    else if (a === '--mode') { opts.mode = val(); if (!['agent', 'site'].includes(opts.mode)) { console.error('--mode must be "agent" or "site"'); process.exit(2); } }
+    else if (a === '--agent-origin') opts.agentOrigin = val().replace(/\/+$/, '');
     else if (a === '--allow-lead-test') opts.allowLead = true;
     else if (a === '--timeout') opts.timeout = Number(val()) || 20000;
     else if (a === '--verbose') opts.verbose = true;
-    else if (a === '-h' || a === '--help') { console.log('Usage: node smoke-test.mjs [--base-url URL] [--allow-lead-test] [--timeout ms] [--verbose]'); process.exit(0); }
+    else if (a === '-h' || a === '--help') { console.log('Usage: node smoke-test.mjs [--base-url URL] [--mode agent|site] [--agent-origin URL] [--allow-lead-test] [--timeout ms] [--verbose]'); process.exit(0); }
     else { console.error(`Unknown argument: ${a}`); process.exit(2); }
   }
+  if (!opts.mode) opts.mode = opts.baseUrl === ACTION_ORIGIN ? 'site' : 'agent';
 }
+const AGENT_MODE = opts.mode === 'agent';
 
 /* ------------------------------------------------------------------ harness */
 const results = { pass: 0, fail: 0, warn: 0, skip: 0 };
@@ -53,10 +70,20 @@ async function req(path, { method = 'GET', headers = {}, body, raw = false } = {
   try {
     const res = await fetch(url, { method, headers: { 'User-Agent': 'Caspeco-SmokeTest/1.0', ...headers }, body, redirect: 'manual', signal: AbortSignal.timeout(opts.timeout) });
     const text = await res.text();
+    const loc = res.headers.get('location');
+    if (loc) scanned.push({ name: `Location of ${path}`, text: loc });
     return { url, status: res.status, headers: res.headers, text, ms: Date.now() - t0, ct: (res.headers.get('content-type') || '').toLowerCase(), error: '' };
   } catch (e) {
     return { url, status: 0, headers: new Headers(), text: '', ms: Date.now() - t0, ct: '', error: e?.name === 'TimeoutError' ? 'timeout' : String(e?.cause?.code || e?.message || e) };
   }
+}
+/** Bodies (discovery files, agent pages) and Location headers that the host-leak check scans at the end. */
+const scanned = [];
+/** req() + remember the body for the host-leak check. */
+async function scan(path, init) {
+  const r = await req(path, init);
+  if (!r.error) scanned.push({ name: path, text: r.text });
+  return r;
 }
 const parseJson = (t) => { try { return JSON.parse(t); } catch { return undefined; } };
 
@@ -82,16 +109,22 @@ function check(name, r, { status = 200, ct, utf8 = false, json = false, minLen =
 async function discovery() {
   section('Discovery files');
   const txt = /^text\/plain/;
-  check('/llms.txt', await req('/llms.txt'), { ct: txt, utf8: true, minLen: 200, test: (r) => (/caspeco/i.test(r.text) ? (/\]\(\s*https?:\/\/www\.caspeco\.com\/sv\//.test(r.text) ? 'links contain /sv/ prefix' : '') : 'does not mention Caspeco') });
-  check('/llms-full.txt', await req('/llms-full.txt'), { ct: txt, utf8: true, minLen: 500 });
-  check('/ai.txt', await req('/ai.txt'), { ct: txt, utf8: true, minLen: 100, test: (r) => (/allow-training:\s*no/i.test(r.text) ? '' : 'no "Allow-Training: no" line') });
-  check('/openapi.json', await req('/openapi.json'), { ct: /application\/vnd\.oai\.openapi\+json/, json: true, test: (r, j) => (/^3\.1\./.test(j.openapi || '') && j.paths ? '' : 'not an OpenAPI 3.1 document with paths') });
-  check('/api-catalog.json', await req('/api-catalog.json'), { ct: /application\/json/, json: true });
-  check('/.well-known/api-catalog', await req('/.well-known/api-catalog'), { ct: /application\/linkset\+json/, json: true, test: (r, j) => (Array.isArray(j.linkset) ? '' : 'no "linkset" array') });
-  check('/.well-known/ard.json', await req('/.well-known/ard.json'), { ct: /application\/json/, json: true });
-  check('/.well-known/mcp/server-card.json', await req('/.well-known/mcp/server-card.json'), { ct: /application\/(mcp-server-card\+)?json/, json: true });
-  check('/robots.txt', await req('/robots.txt'), { ct: txt, minLen: 10 });
-  check('/sitemap.xml', await req('/sitemap.xml'), { ct: /xml/, minLen: 100 });
+  check('/llms.txt', await scan('/llms.txt'), { ct: txt, utf8: true, minLen: 200, test: (r) => (/caspeco/i.test(r.text) ? (/\]\(\s*https?:\/\/www\.caspeco\.com\/sv\//.test(r.text) ? 'links contain /sv/ prefix' : '') : 'does not mention Caspeco') });
+  check('/llms-full.txt', await scan('/llms-full.txt'), { ct: txt, utf8: true, minLen: 500 });
+  check('/ai.txt', await scan('/ai.txt'), { ct: txt, utf8: true, minLen: 100, test: (r) => (/allow-training:\s*no/i.test(r.text) ? '' : 'no "Allow-Training: no" line') });
+  check('/openapi.json', await scan('/openapi.json'), { ct: /application\/vnd\.oai\.openapi\+json/, json: true, test: (r, j) => (/^3\.1\./.test(j.openapi || '') && j.paths ? '' : 'not an OpenAPI 3.1 document with paths') });
+  check('/api-catalog.json', await scan('/api-catalog.json'), { ct: /application\/json/, json: true });
+  check('/.well-known/api-catalog', await scan('/.well-known/api-catalog'), { ct: /application\/linkset\+json/, json: true, test: (r, j) => (Array.isArray(j.linkset) ? '' : 'no "linkset" array') });
+  check('/.well-known/ard.json', await scan('/.well-known/ard.json'), { ct: /application\/json/, json: true });
+  check('/.well-known/mcp/server-card.json', await scan('/.well-known/mcp/server-card.json'), { ct: /application\/(mcp-server-card\+)?json/, json: true });
+  if (AGENT_MODE) {
+    // The standalone agent app must stay out of search indexes; the canonical robots.txt and sitemap.xml belong to www.
+    check('/robots.txt (agent app: Disallow: /)', await req('/robots.txt'), { ct: txt, minLen: 10, test: (r) => (/^\s*Disallow:\s*\/\s*$/im.test(r.text) ? '' : 'no "Disallow: /" line') });
+    record('skip', '/sitemap.xml', 'agent mode: the sitemap belongs to the main site');
+  } else {
+    check('/robots.txt', await req('/robots.txt'), { ct: txt, minLen: 10 });
+    check('/sitemap.xml', await req('/sitemap.xml'), { ct: /xml/, minLen: 100 });
+  }
 }
 
 async function api() {
@@ -145,18 +178,45 @@ async function api() {
 async function agentPages() {
   section('Agent pages');
   const paths = ['/agent', ...LANGS.filter((l) => l !== 'sv').map((l) => `/${l}/agent`)];
+  let svHtml = '';
   for (const p of paths) {
-    check(p, await req(p), { ct: /^text\/html/, minLen: 1000, test: (r) => {
+    const lang = p === '/agent' ? 'sv' : p.split('/')[1];
+    const page = await scan(p);
+    if (lang === 'sv') svHtml = page.text;
+    check(p, page, { ct: /^text\/html/, minLen: 1000, test: (r) => {
       const ld = [...r.text.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)];
       if (!ld.length) return 'no JSON-LD script';
       if (!ld.some((m) => parseJson(m[1]) !== undefined)) return 'JSON-LD is not valid JSON';
       if (!/hreflang=/i.test(r.text)) return 'no hreflang alternates';
+      const htmlLang = /<html\b[^>]*\slang=["']([^"']+)["']/i.exec(r.text)?.[1];
+      if (htmlLang !== BCP47[lang]) return `<html lang> is "${htmlLang}", expected "${BCP47[lang]}"`;
+      if (!/<link\b[^>]*\brel=["']ard["']/i.test(r.text)) return 'no <link rel="ard">';
       return '';
     } });
   }
+  // /sv/agent is a duplicate of /agent: the app (and the main site's middleware) answer 301 -> /agent.
+  check('/sv/agent -> 301 to /agent', await req('/sv/agent'), { status: 301, test: (r) => (/\/agent$/.test(r.headers.get('location') || '') ? '' : `Location is "${r.headers.get('location')}"`) });
+  // Static assets live under the assetPrefix, so the main site can proxy them without clashing with its own /_next.
+  const asset = /\/agent-static\/_next\/[^"'\s<>\\)]+/.exec(svHtml.replace(/&amp;/g, '&'))?.[0];
+  if (!asset) record('fail', '/agent-static/_next asset referenced by /agent', 'no /agent-static/_next/... URL found in the /agent HTML (assetPrefix not applied?)');
+  else check(`asset ${asset.length > 70 ? `${asset.slice(0, 67)}...` : asset} -> 200`, await req(asset), { status: 200 });
   const bad = await req('/this-should-404-xyz');
   if (bad.status === 404) record('pass', 'unknown page /this-should-404-xyz -> 404', `${bad.status} ${bad.ms}ms`);
+  else if (AGENT_MODE) record('fail', 'unknown page /this-should-404-xyz must be 404', `got ${bad.status}${bad.error ? ` ${bad.error}` : ''}`);
   else record('warn', 'unknown page /this-should-404-xyz should be 404', `got ${bad.status}${bad.error ? ` ${bad.error}` : ''} (soft-404 fix is a patch in the existing middleware, see docs/CHANGES-TO-EXISTING-CODE.md)`);
+}
+
+/** No internal hostnames in anything a crawler or agent can read: *.vercel.app, the agent origin, (agent mode) the base origin. */
+function hostLeaks() {
+  section('Host leaks');
+  const needles = [['vercel.app', 'vercel.app']];
+  if (opts.agentOrigin) needles.push([opts.agentOrigin, '--agent-origin']);
+  if (AGENT_MODE && !needles.some(([n]) => n === opts.baseUrl)) needles.push([opts.baseUrl, 'base origin']);
+  for (const [needle, label] of needles) {
+    const hits = scanned.filter((s) => s.text.toLowerCase().includes(needle.toLowerCase())).map((s) => s.name);
+    record(hits.length ? 'fail' : 'pass', `no ${label} ("${needle}") in discovery files, agent pages or Location headers`,
+      hits.length ? `found in: ${[...new Set(hits)].slice(0, 8).join(', ')}` : `${scanned.length} responses scanned`);
+  }
 }
 
 /** demo-request.json must answer the Caspeco origin only, with Vary: Origin (R-09). */
@@ -278,7 +338,7 @@ async function demoRequest() {
 }
 
 /* ------------------------------------------------------------------ run */
-console.log(`Caspeco agent smoke test against ${opts.baseUrl}${opts.allowLead ? ' (lead test ENABLED)' : ''}`);
+console.log(`Caspeco agent smoke test against ${opts.baseUrl} (mode: ${opts.mode}${opts.agentOrigin ? `, agent origin ${opts.agentOrigin}` : ''})${opts.allowLead ? ' (lead test ENABLED)' : ''}`);
 const probe = await req('/robots.txt');
 if (probe.status === 0) { console.error(`\nCannot reach ${opts.baseUrl}: ${probe.error}. Is the site running?`); process.exit(1); }
 await discovery();
@@ -286,6 +346,7 @@ await api();
 await agentPages();
 await mcp();
 await demoRequest();
+hostLeaks();
 
 console.log(`\nSUMMARY: ${results.pass} passed, ${results.fail} failed, ${results.warn} warning(s), ${results.skip} skipped`);
 if (failures.length) { console.log('\nFailed checks:'); for (const f of failures) console.log(`  - ${f}`); }
