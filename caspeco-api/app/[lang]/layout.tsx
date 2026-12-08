@@ -33,7 +33,7 @@ export default async function LangLayout({
         <link rel="service-desc" href={URLS.openapi} type="application/vnd.oai.openapi+json;version=3.1" />
         <link rel="alternate" type="text/plain" href={URLS.llmsTxt} title="llms.txt" />
       </head>
-      <body style={{ margin: 0 }}>
+      <body style={{ margin: 0, backgroundColor: '#0b0f14' }}>
         <main>{children}</main>
       </body>
     </html>
